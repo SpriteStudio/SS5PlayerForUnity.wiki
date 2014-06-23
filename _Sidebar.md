@@ -2,6 +2,8 @@
 
 ### [はじめに](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB)
 
+### [FAQ](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/FAQ)
+
 ### [SSPlayer for Unity との違い](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#ssplayer-for-unity-%E3%81%A8%E3%81%AE%E4%B8%BB%E3%81%AA%E9%81%95%E3%81%84)
 
 ### [更新履歴](https://github.com/SpriteStudio/SS5PlayerForUnity/blob/develop/CHANGELOG)
@@ -24,5 +26,3 @@
 - [当たり判定について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#%E5%BD%93%E3%81%9F%E3%82%8A%E5%88%A4%E5%AE%9A%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
 - [制御用プレハブの更新について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#%E5%88%B6%E5%BE%A1%E7%94%A8%E3%83%97%E3%83%AC%E3%83%8F%E3%83%96%E3%81%AE%E6%9B%B4%E6%96%B0%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
-
-### [FAQ](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/FAQ)
