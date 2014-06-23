@@ -574,6 +574,25 @@ https://github.com/SpriteStudio/SS5PlayerForUnity/issues?labels=bug&milestone=&p
 
 https://github.com/SpriteStudio/SS5PlayerForUnity/issues?&milestone=&page=&state=open
 
+不具合/要望のご報告
+-----------------
+1. [こちら](https://github.com/SpriteStudio/SS5PlayerForUnity/issues?state=open)で既に同じ内容のIssueが無いかご確認ください。  
+ その際にページ左の Labels で対象を絞り込めます。  
+ 各ラベルの意味は以下の通りです。  
+ #### 内容
+ - [bug] 不具合
+ - [improvement] 改善要望
+ - [enhancement] 機能追加要望
+ - [critical] 致命的なもの
+
+1. あった場合、何か追加情報がある場合はコメントに書いてください。
+
+1. ない場合、[New Issue]ボタンを押して新規作成して下さい。
+ - ページ右の [Add Labels] で該当するラベルを選択して下さい。
+ - 概要を Title に記入し、
+ - 詳細を Leave a comment に記入して、
+ - [Submit new issue] を押して完了です。
+
 ==============================================================================
 
 株式会社ウェブテクノロジ  
