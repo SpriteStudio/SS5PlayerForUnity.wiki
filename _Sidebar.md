@@ -14,8 +14,6 @@
 
 ### [SSPlayer for Unity との違い](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#ssplayer-for-unity-%E3%81%A8%E3%81%AE%E4%B8%BB%E3%81%AA%E9%81%95%E3%81%84)
 
-### [ダウンロード](https://github.com/SpriteStudio/SS5PlayerForUnity/blob/master/SS5PlayerForUnity.unitypackage?raw=true)
-
 ### 使い方
 
 - [インポート手順](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88%E6%89%8B%E9%A0%86)
@@ -38,3 +36,5 @@
 ### お問い合わせ
 
 - [不具合/要望のご報告](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#%E4%B8%8D%E5%85%B7%E5%90%88%E8%A6%81%E6%9C%9B%E3%81%AE%E3%81%94%E5%A0%B1%E5%91%8A)
+
+## [ダウンロード](https://github.com/SpriteStudio/SS5PlayerForUnity/blob/master/SS5PlayerForUnity.unitypackage?raw=true)
