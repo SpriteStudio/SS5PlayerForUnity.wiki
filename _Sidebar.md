@@ -1,3 +1,7 @@
+## ダウンロード
+- [安定版](https://github.com/SpriteStudio/SS5PlayerForUnity/blob/master/SS5PlayerForUnity.unitypackage?raw=true)
+- [最新の開発版](https://github.com/SpriteStudio/SS5PlayerForUnity/archive/develop.zip)
+
 ## 目次
 
 ### [はじめに](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB)
@@ -36,5 +40,3 @@
 ### お問い合わせ
 
 - [不具合/要望のご報告](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#%E4%B8%8D%E5%85%B7%E5%90%88%E8%A6%81%E6%9C%9B%E3%81%AE%E3%81%94%E5%A0%B1%E5%91%8A)
-
-## [ダウンロード](https://github.com/SpriteStudio/SS5PlayerForUnity/blob/master/SS5PlayerForUnity.unitypackage?raw=true)
