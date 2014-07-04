@@ -2,6 +2,8 @@
 
 ### [はじめに](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB)
 
+### [ライセンス](https://github.com/SpriteStudio/SS5PlayerForUnity/blob/master/LICENSE)
+
 ### [更新履歴](https://github.com/SpriteStudio/SS5PlayerForUnity/blob/develop/CHANGELOG)
 
 ### [FAQ](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/FAQ)
