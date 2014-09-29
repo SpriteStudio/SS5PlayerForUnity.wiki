@@ -3,9 +3,9 @@
 
 ### OPTPiX SpriteStudio Import-SettingsダイアログにImportボタンが表示されない。
 
-	・対応方法
-	OPTPiX SpriteStudio Import-SettingsダイアログにImportボタンが表示されない場合があります。
-	ボタンはダイアログのしたの方に隠れており、ダイアログの右下をドラッグしダイアログを広げることで表示されます。
+- 対応方法
+OPTPiX SpriteStudio Import-SettingsダイアログにImportボタンが表示されない場合があります。
+ボタンはダイアログのしたの方に隠れており、ダイアログの右下をドラッグしダイアログを広げることで表示されます。
 
 ### カラーブレンド値・不透明度値などのアトリビュート値の取得方法
 
