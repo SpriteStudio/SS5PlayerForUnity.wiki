@@ -8,6 +8,10 @@
   OPTPiX SpriteStudio Import-SettingsダイアログにImportボタンが表示されない場合があります。
   ボタンはダイアログのしたの方に隠れており、ダイアログの右下をドラッグし広げることで表示されます。
 
+### SpriteStudio本体とSS5PlayerForUnityで描画結果が異なる
+  SS5PlayerForUnityではSpriteStudio本体のVer.4との互換性に対応していません。
+  プロジェクト設定の互換性の項目にあります、Ver.4との互換性はすべてチェックを外した状態でデータを作成してください。
+
 ### アバターの着せ替のような、パーツの差し替えをしたい
 
 - SS5PU v1.1
