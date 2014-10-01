@@ -10,10 +10,12 @@ OPTPiX SpriteStudio Import-SettingsダイアログにImportボタンが表示さ
 ### アバターの着せ替のような、パーツの差し替えをしたい
 
 - SS5PU v1.1
+
 アバターの差し替え可能なパーツをインスタンスパーツとして作成・設定して、
 それを「Script_SpriteStudio_PartsInstanceのPrefabChangeInstance関数」などで差し替えます。
 
 - SS5PU v1.0
+
 A. 着せ替えのある箇所（例えば「髪」「服」など）を別のテクスチャ（セルマップ）
 　で作成する。（その際に、新しいセルマップは、大元のセルと同じ大きさ・同じ配置・
 　同じピボットでセルマップを作成する必要があります）
