@@ -50,7 +50,7 @@ Editor/Inspector_SpriteStudio_PartsInstance.cs
 可能になります。
 ```
 
-#### インスタンスオブジェクトのインスタンスオブジェクトの変更
+#### インスタンスオブジェクトの変更
 ```
 対象クラス: Script_SpriteStudio_PartsInstance
 対象関数: 
