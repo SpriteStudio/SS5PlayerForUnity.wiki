@@ -2,23 +2,25 @@
 - [安定版](https://github.com/SpriteStudio/SS5PlayerForUnity/blob/master/SS5PlayerForUnity.unitypackage?raw=true)
 - [最新の開発版](https://github.com/SpriteStudio/SS5PlayerForUnity/archive/develop.zip)
 
-## 目次
+## マニュアル
 
-### [はじめに](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB)
+- [はじめに](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB)
 
-### [ライセンス](https://github.com/SpriteStudio/SS5PlayerForUnity/blob/master/LICENSE)
+- [ライセンス](https://github.com/SpriteStudio/SS5PlayerForUnity/blob/master/LICENSE)
 
-### [更新履歴](https://github.com/SpriteStudio/SS5PlayerForUnity/blob/develop/CHANGELOG)
+- [更新履歴](https://github.com/SpriteStudio/SS5PlayerForUnity/blob/develop/CHANGELOG)
 
-### [FAQ](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/FAQ)
+- [FAQ](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/FAQ)
 
-### [既知の不具合](https://github.com/SpriteStudio/SS5PlayerForUnity/issues?labels=bug&page=1&state=open)
+- [既知の不具合](https://github.com/SpriteStudio/SS5PlayerForUnity/issues?labels=bug&page=1&state=open)
 
-### [未対応の課題](https://github.com/SpriteStudio/SS5PlayerForUnity/issues?state=open)
+- [未対応の課題](https://github.com/SpriteStudio/SS5PlayerForUnity/issues?state=open)
 
-### [SSPlayer for Unity との違い](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#ssplayer-for-unity-%E3%81%A8%E3%81%AE%E4%B8%BB%E3%81%AA%E9%81%95%E3%81%84)
+- [SSPlayer for Unity との違い](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#ssplayer-for-unity-%E3%81%A8%E3%81%AE%E4%B8%BB%E3%81%AA%E9%81%95%E3%81%84)
 
-### [v1.0からv1.1への移行マニュアル](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/v1.0--%E3%81%8B%E3%82%89--v1.1-%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB)
+- [v1.0からv1.1への移行マニュアル](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/v1.0--%E3%81%8B%E3%82%89--v1.1-%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB)
+
+- [実験機能について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#about_experimental_feature)
 
 ### 使い方
 
