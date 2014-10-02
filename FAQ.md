@@ -54,11 +54,11 @@ SSで作成したアニメーションをパーツ毎で描画するのではな
 
 ・解決方法：sseaの分割を行う
 
-間にNGUIやUnity-Nativeオブジェクトをはさむ位置でSS上でアニメーションオブジェクトを分割し、別々のsseaにします。
+  間にNGUIやUnity-Nativeオブジェクトをはさむ位置でSS上でアニメーションオブジェクトを分割し、別々のsseaにします。
 （同じSSAEの中で2つのアニメーションを作って分割する方法でも良いですが、格納データとしては無駄が多くなります。）
 
-この2オブジェクトを2つのViewに別々に配置し、ViewのDrawManagerの描画順設定を変更します。その際に両Viewの間に「Render-Queue Offset」を使用して、ある程度の「（描画Queueの）空き」を作っておきます。
-間に挟むNGUIやUnity-Nativeオブジェクトの描画Queueを、その「空き」の間に入るように設定します。
+  この2オブジェクトを2つのViewに別々に配置し、ViewのDrawManagerの描画順設定を変更します。その際に両Viewの間に「Render-Queue Offset」を使用して、ある程度の「（描画Queueの）空き」を作っておきます。
+  間に挟むNGUIやUnity-Nativeオブジェクトの描画Queueを、その「空き」の間に入るように設定します。
 
 ### インスタンスパーツの描画順序が OPTPiX SpriteStudio 5 と異なる
 
