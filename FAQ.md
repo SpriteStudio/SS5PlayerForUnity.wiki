@@ -37,6 +37,9 @@
 
 ### スクリプトからのアニメの切替時に再生フレームが０に戻らないようにする方法
 
+  Script_SpriteStudio_PartsRootの「AnimationPlay」関数の引数「FrameInitial」にあらかじめ読み出しておいた（同クラスの）FrameNoNowの値を設定することで可能です。
+  （ただし、ラベルなどで再生区間を規定していた場合には、FrameNoStart～FrameNoEndの間になるように配慮して値を与える必要があります）
+
 
 ### インスタンスパーツの描画順序が OPTPiX SpriteStudio 5 と異なる
 
