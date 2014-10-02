@@ -45,6 +45,8 @@
 
 ### NGUI 上のコントロールの間に挟みたい
 
+- 概要
+
   原則として「NG」となります。
 
   ドローコール削減の最適化と、マルチマテリアル使用の際の表示の厳密性を保つために次のような設計となっています。
@@ -79,18 +81,21 @@
 - 対応方法：SS5PUを改造する
 
   特定パーツのオーバーレイ色を動的に設定するためのSS5PUの改造方法になります。
-  （これを応用して、Script_SpriteStudio_PartsRootに動的オーバーレイ色を持つことで、各Script_SpriteStudio_Triangle2/4からScriptRootメンバを経由して、アニメーション全体の色を動的に変化させる方法にも転用可能です）
+
+  これを応用して、Script_SpriteStudio_PartsRootに動的オーバーレイ色を持つことで、各Script_SpriteStudio_Triangle2/4からScriptRootメンバを経由して、アニメーション全体の色を動的に変化させる方法にも転用可能です。
 
   パーツのインスタンス毎に存在しているScript_SpriteStudio_Triangle2/4.csのUpdate関数の中にある「SpriteStudioData.UpdateMesh」の処理の直後にdataMeshのcolor32メンバの値を書き換えます。
 
   安全なのは、別個に「Color32[] DataColor32 = new Color32[CountVertexData];」として希望するオーバーレイ色のテーブルを作成し、それをdataMeshのcolor32メンバに再割り当てする方法となります。
 
-  オーバーレイ色の合成オペレーション方法の設定は、dataMeshのuv2メンバの.yにオペレーション番号（Library_SpriteStudio.KindColorOperation列挙）を設定することで、設定可能です。
+  オーバーレイ色の合成オペレーション方法の設定は、dataMeshのuv2メンバの.yにオペレーション番号（Library_SpriteStudio.KindColorOperation列挙）を設定することで設定可能です。
+
   ただし、列挙の値をfloatにキャストしてそのまま与えてしまうと、浮動小数の丸め誤差が起こる可能性があるので、キャスト後に+0.01f程度の微小な値を加算しておくことを推奨します。
 
 - 注意点
 
   CountVertexDataの具体的な値については、呼び出すスプライトパーツのスクリプトが「～_Triangle2」「～_Triangle4」とで異なります。
+
   Color32のAの成分は、SS上でのカラーブレンドの「％」に対応している点です。SS上のカラーブレンドのAに対応しているのは、dataMeshのuv2メンバの.xになります。
   この値を変更するとパーツが透けてしまいますので、基本的には変更しないことを推奨します。
 
