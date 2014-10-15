@@ -220,12 +220,12 @@ __※保存されていない場合はConsoleを開いてエラー等が出て�
  - スクリプトのインスペクタの上の方にある「Execution Order」のボタンを押します。
  - インスペクタに「MonoManager」のインスペクタが開きますので、「＋」ボタンを押して、スクリプトを順次加えて・下記の設定を行ってください。
 
-　Script_SpriteStudio_PartsRoot : 1
-　Script_SpriteStudio_PartsNULL: 2
-　Script_SpriteStudio_PartsTriangle2: 3
-　Script_SpriteStudio_PartsTriangle4 : 4
-　Script_SpriteStudio_PartsInstance : 5
-　Script_SpriteStudio_DrawManagerView : 6
+  - Script_SpriteStudio_PartsRoot : 1
+  - Script_SpriteStudio_PartsNULL: 2
+  - Script_SpriteStudio_PartsTriangle2: 3
+  - Script_SpriteStudio_PartsTriangle4 : 4
+  - Script_SpriteStudio_PartsInstance : 5
+  - Script_SpriteStudio_DrawManagerView : 6
 
  - 設定が終わったら「Apply」ボタンを押す
 
