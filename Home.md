@@ -214,6 +214,23 @@ __※保存されていない場合はConsoleを開いてエラー等が出て�
 
 ### ご注意
 
+#### 必要な設定
+
+ - プロジェクトのウィンドウ上で、SpriteSrtudio/Scriptのフォルダ内にある、どれか一つスクリプトを選択状態にする。
+ - スクリプトのインスペクタの上の方にある「Execution Order」のボタンを押します。
+ - インスペクタに「MonoManager」のインスペクタが開きますので、「＋」ボタンを押して、スクリプトを順次加えて・下記の設定を行ってください。
+
+　Script_SpriteStudio_PartsRoot : 1
+　Script_SpriteStudio_PartsNULL: 2
+　Script_SpriteStudio_PartsTriangle2: 3
+　Script_SpriteStudio_PartsTriangle4 : 4
+　Script_SpriteStudio_PartsInstance : 5
+　Script_SpriteStudio_DrawManagerView : 6
+
+ - 設定が終わったら「Apply」ボタンを押す
+
+Unityの仕様として、「スクリプト」及び「シーン上の各ゲームオブジェクト」の実行順序については「親→子」の順序が保障されているわけではなく、「各スクリプトコンポーネント・各ゲームオブジェクトで、ランダム（正確にはUnity起動毎などでロードされたオブジェクト順）」となります。スクリプトの実行順序をMono（.NET Frameworks）に対して設定を行います。
+
 #### 当たり判定について
 
 インポートできるパーツの当たり判定の種類は下記になります。
