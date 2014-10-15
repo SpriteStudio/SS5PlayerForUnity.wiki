@@ -230,6 +230,7 @@ __※保存されていない場合はConsoleを開いてエラー等が出て�
  - 設定が終わったら「Apply」ボタンを押す
 
 Unityの仕様として、「スクリプト」及び「シーン上の各ゲームオブジェクト」の実行順序については「親→子」の順序が保障されているわけではなく、「各スクリプトコンポーネント・各ゲームオブジェクトで、ランダム（正確にはUnity起動毎などでロードされたオブジェクト順）」となります。スクリプトの実行順序をMono（.NET Frameworks）に対して設定を行う必要があります。
+Unityリファレンス：http://docs-jp.unity3d.com/Documentation/Components/class-ScriptExecution.html
 
 #### 当たり判定について
 
