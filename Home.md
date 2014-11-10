@@ -39,7 +39,7 @@
 
 本パッケージではアニメーションデータをプロジェクト単位でインポートします。
 
-まず、UnityのタイトルメニューのCustom→SpriteStudio→Import SS5(.sspj)を選択します。
+まず、Unityのタイトルメニューのtools→SpriteStudio→Import SS5(.sspj)を選択します。
 
 ※上記メニューが存在しない場合は Unityを再起動してみてください。  
 それでも変わらない場合はUnityの新規プロジェクトを作成し本パッケージを再インポートしてお試しください。
