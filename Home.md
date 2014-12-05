@@ -594,7 +594,7 @@ public bool AnimationCheckPause()
     本、コールバックはアニメーション処理とは非同期に行われます（Unity内の物理・接触
     処理と同期しています）。
 
-不具合/要望のご報告
+<a name="report_issue">不具合/要望のご報告
 -----------------
 1. [こちら](https://github.com/SpriteStudio/SS5PlayerForUnity/issues?state=open)で既に同じ内容のIssueが無いかご確認ください。  
  その際にページ左の Labels で対象を絞り込めます。  
