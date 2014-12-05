@@ -1,5 +1,5 @@
 ## ダウンロード
-- [安定版](https://github.com/SpriteStudio/SS5PlayerForUnity/blob/master/SS5PlayerForUnity_v1.1.unitypackage?raw=true)
+- [安定版](https://github.com/SpriteStudio/SS5PlayerForUnity/blob/master/SS5PlayerForUnity_v1.1.5.unitypackage?raw=true)
 - [最新の開発版](https://github.com/SpriteStudio/SS5PlayerForUnity/archive/develop.zip)
 
 ## マニュアル
