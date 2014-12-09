@@ -596,7 +596,7 @@ public bool AnimationCheckPause()
 
 <a name="report_issue">不具合報告/質問・要望の投稿方法
 -----------------
-1. [こちら](https://github.com/SpriteStudio/SS5PlayerForUnity/issues?state=open)で既に同じ内容のIssueが無いかご確認ください。  
+1. <a href="https://github.com/SpriteStudio/SS5PlayerForUnity/issues?state=open" target="_blank">こちら</a>で既に同じ内容のIssueが無いかご確認ください。  
  その際にページ左の Labels で対象を絞り込めます。  
  各ラベルの意味は以下の通りです。  
  #### 内容
