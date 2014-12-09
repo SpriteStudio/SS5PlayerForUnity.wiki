@@ -25,7 +25,7 @@
 - [安定版](https://github.com/SpriteStudio/SS5PlayerForUnity/blob/master/SS5PlayerForUnity_v1.1.5.unitypackage?raw=true)
 - [最新の開発版](https://github.com/SpriteStudio/SS5PlayerForUnity/archive/develop.zip)
 
-### <a name="inquiry">お問い合わせ
+### [お問い合わせ](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#inquiry)
 - <a href="https://github.com/SpriteStudio/SS5PlayerForUnity/labels/question" target="_blank">FAQ</a>
 - [不具合を報告する]
 (https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#report_issue_bug)
