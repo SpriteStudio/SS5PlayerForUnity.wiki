@@ -599,7 +599,7 @@ public bool AnimationCheckPause()
 ### <a href="https://github.com/SpriteStudio/SS5PlayerForUnity/labels/question" target="_blank">FAQ</a>
 
 ### <a name="report_issue_bug">不具合を報告する
-1. <a href="https://github.com/SpriteStudio/SS5PlayerForUnity/labels/bug" target="_blank">こちら</a>で既に同じ内容のIssueが無いかご確認ください。  
+1. <a href="https://github.com/SpriteStudio/SS5PlayerForUnity/labels/bug" target="_blank">こちら</a>で既に同じ内容の不具合が無いかご確認ください。  
 
 1. 同じ内容の報告があった場合
  - 何か追加情報がある場合はコメントに書いて下さい。
@@ -612,7 +612,7 @@ public bool AnimationCheckPause()
  - [Submit new issue] を押して完了です。
 
 ### <a name="report_issue_question">質問を投稿する
-1. <a href="https://github.com/SpriteStudio/SS5PlayerForUnity/labels/question" target="_blank">こちら</a>で既に同じ内容のIssueが無いかご確認ください。  
+1. <a href="https://github.com/SpriteStudio/SS5PlayerForUnity/labels/question" target="_blank">こちら</a>で既に同じ内容の質問が無いかご確認ください。  
 
 1. 同じ内容の質問があった場合
  - 何か追加情報がある場合はコメントに書いて下さい。
@@ -625,7 +625,7 @@ public bool AnimationCheckPause()
  - [Submit new issue] を押して完了です。
 
 ### <a name="report_issue_request">要望を投稿する
-1. <a href="https://github.com/SpriteStudio/SS5PlayerForUnity/labels/request" target="_blank">こちら</a>で既に同じ内容のIssueが無いかご確認ください。  
+1. <a href="https://github.com/SpriteStudio/SS5PlayerForUnity/labels/request" target="_blank">こちら</a>で既に同じ内容の要望が無いかご確認ください。  
 
 1. 同じ内容の要望があった場合
  - 何か追加情報がある場合はコメントに書いて下さい。
