@@ -594,24 +594,44 @@ public bool AnimationCheckPause()
     本、コールバックはアニメーション処理とは非同期に行われます（Unity内の物理・接触
     処理と同期しています）。
 
-<a name="report_issue">不具合報告/質問・要望の投稿方法
+<a name="report_issue_bug">不具合を報告する
 -----------------
-1. <a href="https://github.com/SpriteStudio/SS5PlayerForUnity/issues?state=open" target="_blank">こちら</a>で既に同じ内容のIssueが無いかご確認ください。  
- その際にページ左の Labels で対象を絞り込めます。  
- 各ラベルの意味は以下の通りです。  
- #### 内容
- - [bug] 不具合
- - [question] 質問
- - [improvement] 改善要望
- - [enhancement] 機能追加要望
- - [critical] 致命的なもの
+1. <a href="https://github.com/SpriteStudio/SS5PlayerForUnity/labels/bug" target="_blank">こちら</a>で既に同じ内容のIssueが無いかご確認ください。  
 
 1. 同じ内容の報告があった場合
  - 何か追加情報がある場合はコメントに書いて下さい。
 
 1. 同じ内容の報告がない場合
- - [New Issue]ボタンを押して新規作成して下さい。
- - ページ右の [Add Labels] で該当するラベルを選択して下さい。
+ - [New Issue]ボタンを押して新規作成します。
+ - ページ右の [Add Labels] で[bug]を選択します。
+ - 概要を Title に記入し、
+ - 詳細を Leave a comment に記入して、
+ - [Submit new issue] を押して完了です。
+
+<a name="report_issue_question">質問を投稿する
+-----------------
+1. <a href="https://github.com/SpriteStudio/SS5PlayerForUnity/labels/question" target="_blank">こちら</a>で既に同じ内容のIssueが無いかご確認ください。  
+
+1. 同じ内容の質問があった場合
+ - 何か追加情報がある場合はコメントに書いて下さい。
+
+1. 同じ内容の質問がない場合
+ - [New Issue]ボタンを押して新規作成します。
+ - ページ右の [Add Labels] で[question]を選択します。
+ - 概要を Title に記入し、
+ - 詳細を Leave a comment に記入して、
+ - [Submit new issue] を押して完了です。
+
+<a name="report_issue_request">要望を投稿する
+-----------------
+1. <a href="https://github.com/SpriteStudio/SS5PlayerForUnity/labels/request" target="_blank">こちら</a>で既に同じ内容のIssueが無いかご確認ください。  
+
+1. 同じ内容の要望があった場合
+ - 何か追加情報がある場合はコメントに書いて下さい。
+
+1. 同じ内容の要望がない場合
+ - [New Issue]ボタンを押して新規作成します。
+ - ページ右の [Add Labels] で[request]を選択します。
  - 概要を Title に記入し、
  - 詳細を Leave a comment に記入して、
  - [Submit new issue] を押して完了です。
