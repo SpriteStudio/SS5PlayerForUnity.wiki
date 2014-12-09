@@ -608,8 +608,15 @@ public bool AnimationCheckPause()
  - [New Issue]ボタンを押して新規作成します。
  - ページ右の [Add Labels] で[bug]を選択します。
  - 概要を Title に記入し、
- - 詳細を Leave a comment に記入して、
+ - 詳細を Leave a comment に記入します。
+  - 同じ欄に、ご利用のSS5Player のバージョンを記載(確認方法:UnityメニューのTools->SpriteStudio->About を選択)
+  - 同じ欄に、ご利用のUnity のバージョンを記載(確認方法:UnityメニューのHelp->About Unity...を選択)
  - [Submit new issue] を押して完了です。
+
+1. 再現データの添付が必要な場合
+ - メール添付にて送付してください。宛て先はウェブテクノロジの専用アドレス github-spritestudio@webtech.co.jp になります。
+ - 送信する前に上記アドレスと相違ないかご確認ください。
+ - <a href="mailto:github-spritestudio@webtech.co.jp?subject=[SS5PlayerForUnity]Inquiry&body=Issue%20のURL:%0d%0a※issue投稿後のURLをコピーペーストして下さい。">クリックするとメーラーが起動します。</a>
 
 ### <a name="report_issue_question">質問を投稿する
 1. <a href="https://github.com/SpriteStudio/SS5PlayerForUnity/labels/question" target="_blank">こちら</a>で既に同じ内容の質問が無いかご確認ください。  
