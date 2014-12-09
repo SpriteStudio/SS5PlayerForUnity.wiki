@@ -594,8 +594,11 @@ public bool AnimationCheckPause()
     本、コールバックはアニメーション処理とは非同期に行われます（Unity内の物理・接触
     処理と同期しています）。
 
-<a name="report_issue_bug">不具合を報告する
------------------
+## <a name="inquiry">お問い合わせ
+
+### <a href="https://github.com/SpriteStudio/SS5PlayerForUnity/labels/question" target="_blank">FAQ</a>
+
+### <a name="report_issue_bug">不具合を報告する
 1. <a href="https://github.com/SpriteStudio/SS5PlayerForUnity/labels/bug" target="_blank">こちら</a>で既に同じ内容のIssueが無いかご確認ください。  
 
 1. 同じ内容の報告があった場合
@@ -608,8 +611,7 @@ public bool AnimationCheckPause()
  - 詳細を Leave a comment に記入して、
  - [Submit new issue] を押して完了です。
 
-<a name="report_issue_question">質問を投稿する
------------------
+### <a name="report_issue_question">質問を投稿する
 1. <a href="https://github.com/SpriteStudio/SS5PlayerForUnity/labels/question" target="_blank">こちら</a>で既に同じ内容のIssueが無いかご確認ください。  
 
 1. 同じ内容の質問があった場合
@@ -622,8 +624,7 @@ public bool AnimationCheckPause()
  - 詳細を Leave a comment に記入して、
  - [Submit new issue] を押して完了です。
 
-<a name="report_issue_request">要望を投稿する
------------------
+### <a name="report_issue_request">要望を投稿する
 1. <a href="https://github.com/SpriteStudio/SS5PlayerForUnity/labels/request" target="_blank">こちら</a>で既に同じ内容のIssueが無いかご確認ください。  
 
 1. 同じ内容の要望があった場合
