@@ -7,7 +7,7 @@
 ### アップデート
 - [更新履歴](https://github.com/SpriteStudio/SS5PlayerForUnity/blob/develop/CHANGELOG)
 - [既知の不具合](https://github.com/SpriteStudio/SS5PlayerForUnity/issues?labels=bug&page=1&state=open)
-- [未対応の課題](https://github.com/SpriteStudio/SS5PlayerForUnity/issues?state=open)
+- [未対応の課題](https://github.com/SpriteStudio/SS5PlayerForUnity/issues?q=is%3Aopen+-label%3Aquestion+)
 
 ### 使い方
 - [インポート手順](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88%E6%89%8B%E9%A0%86)
