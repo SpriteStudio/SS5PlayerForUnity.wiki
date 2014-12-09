@@ -6,7 +6,7 @@
 - [はじめに](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB)
 - [ライセンス](https://github.com/SpriteStudio/SS5PlayerForUnity/blob/master/LICENSE)
 - [更新履歴](https://github.com/SpriteStudio/SS5PlayerForUnity/blob/develop/CHANGELOG)
-- [FAQ](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/FAQ)
+- [FAQ](https://github.com/SpriteStudio/SS5PlayerForUnity/labels/question)
 - [既知の不具合](https://github.com/SpriteStudio/SS5PlayerForUnity/issues?labels=bug&page=1&state=open)
 - [未対応の課題](https://github.com/SpriteStudio/SS5PlayerForUnity/issues?state=open)
 - [SSPlayer for Unity との違い](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#ssplayer-for-unity-%E3%81%A8%E3%81%AE%E4%B8%BB%E3%81%AA%E9%81%95%E3%81%84)
