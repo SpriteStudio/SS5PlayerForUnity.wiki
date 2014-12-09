@@ -27,5 +27,9 @@
 
 ### お問い合わせ
 - <a href="https://github.com/SpriteStudio/SS5PlayerForUnity/labels/question" target="_blank">FAQ</a>
-- [不具合報告/質問・要望の投稿]
-(https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#report_issue)
+- [不具合のご報告]
+(https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#report_issue_bug)
+- [質問の投稿]
+(https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#report_issue_question)
+- [要望の投稿]
+(https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#report_issue_request)
