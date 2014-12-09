@@ -26,6 +26,6 @@
 - [最新の開発版](https://github.com/SpriteStudio/SS5PlayerForUnity/archive/develop.zip)
 
 ### お問い合わせ
-- [FAQ](https://github.com/SpriteStudio/SS5PlayerForUnity/labels/question)
+- <a href="https://github.com/SpriteStudio/SS5PlayerForUnity/labels/question" target="_blank">FAQ</a>
 - [不具合報告/質問・要望の投稿]
 (https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#report_issue)
