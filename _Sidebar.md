@@ -22,7 +22,7 @@
 - [制御用プレハブの更新について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#%E5%88%B6%E5%BE%A1%E7%94%A8%E3%83%97%E3%83%AC%E3%83%8F%E3%83%96%E3%81%AE%E6%9B%B4%E6%96%B0%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
 ### ダウンロード
-- [安定版](https://github.com/SpriteStudio/SS5PlayerForUnity/blob/master/SS5PlayerForUnity_v1.1.5.unitypackage?raw=true)
+- [安定版](https://github.com/SpriteStudio/SS5PlayerForUnity/blob/master/SS5PlayerForUnity_v1.1.6.unitypackage?raw=true)
 - [最新の開発版](https://github.com/SpriteStudio/SS5PlayerForUnity/archive/develop.zip)
 
 ### [お問い合わせ](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#inquiry)
