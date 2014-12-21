@@ -238,7 +238,7 @@ Unityの仕様として、「スクリプト」及び「シーン上の各ゲー
 Unityリファレンス：http://docs-jp.unity3d.com/Documentation/Components/class-ScriptExecution.html
 
 ただし、アプリケーションの動作実装や仕様によっては、上記の優先順位を調整する必要が出てくる場合があります。
-それは主に「Script_SpriteStudio_DrawManagerView」の実行順序が対象である場合が多く、表示などに予期しない誤動作などが起こる場合、本スクリプトの実行順位を0ないし（アプリケーションで使用している他のスクリプトより）大きな値に設定したりして、適正な動作順序になるように調整してみてください。
+それは主に「Script_SpriteStudio_DrawManagerView」や「Script_SpriteStudio_PartsInstance」の実行順序が対象である場合が多く、表示などに予期しない誤動作などが起こる場合、本スクリプトの実行順位を0ないし（アプリケーションで使用している他のスクリプトより）大きな値に設定したりして、適正な動作順序になるように調整してみてください。
 
 #### <a name="Caution-Usable-Collider">当たり判定について
 
