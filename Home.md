@@ -11,7 +11,7 @@
 本ソフトウェアは OPTPiX SpriteStudio 5 で作成したアニメーションを Unity 上で
 再生するためのプレイヤープログラムのパッケージです。
 
-## SSPlayer for Unity との主な違い
+## <a name="different-SSPU">SSPlayer for Unity との主な違い
 
 - OPTPiX SpriteStudio 5 形式のデータ(.sspjファイル)を直接インポートします。(エクスポート不要)
 - インポート時に生成されるプレハブ・アセットファイルの保存先フォルダを指定できます。
