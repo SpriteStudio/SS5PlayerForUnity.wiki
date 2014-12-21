@@ -219,7 +219,7 @@ __※保存されていない場合はConsoleを開いてエラー等が出て�
 
 ### ご注意
 
-#### <a name="Script-Order">必要な設定
+#### <a name="Caution-Script-Order">Unity上で必要な設定について
 
  - プロジェクトのウィンドウ上で、SpriteSrtudio/Scriptのフォルダ内にある、どれか一つスクリプトを選択状態にします。
  - スクリプトのインスペクタの上の方にある「Execution Order」のボタンを押します。
@@ -240,7 +240,7 @@ Unityリファレンス：http://docs-jp.unity3d.com/Documentation/Components/cl
 ただし、アプリケーションの動作実装や仕様によっては、上記の優先順位を調整する必要が出てくる場合があります。
 それは主に「Script_SpriteStudio_DrawManagerView」の実行順序が対象である場合が多く、表示などに予期しない誤動作などが起こる場合、本スクリプトの実行順位を0ないし（アプリケーションで使用している他のスクリプトより）大きな値に設定したりして、適正な動作順序になるように調整してみてください。
 
-#### <a name="Usable-Collider">当たり判定について
+#### <a name="Caution-Usable-Collider">当たり判定について
 
 インポートできるパーツの当たり判定の種類は下記になります。
 
@@ -260,7 +260,7 @@ Unityリファレンス：http://docs-jp.unity3d.com/Documentation/Components/cl
   当たり判定用のパーツを別途作成し運用してください。
   SpriteStudio5上でインスタンスパーツに当たり判定を設定できないようにする予定です。
 
-#### 制御用プレハブの更新について
+#### <a name="Caution-Updating-Control-Prefab">制御用プレハブの更新について
 
 - 制御用プレハブの名称が変更されていた場合、更新対象にはなりません。
 - 制御用プレハブの格納場所が変更されていた場合、更新対象にはなりません。
