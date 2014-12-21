@@ -12,15 +12,16 @@
 ### 使い方
 - [インポート手順](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Process-To-Import)
 - [制御用プレハブの役割と使い方](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Memo-Control-Prefab)
-- [再生手順](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#%E5%86%8D%E7%94%9F%E6%89%8B%E9%A0%86)
-- [アニメーションの設定](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E8%A8%AD%E5%AE%9A)
-- [アニメーションの操作](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E6%93%8D%E4%BD%9C)
- - [コールバックの指定](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#%E3%82%B3%E3%83%BC%E3%83%AB%E3%83%90%E3%83%83%E3%82%AF%E3%81%AE%E6%8C%87%E5%AE%9A)
+- [再生手順](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Process-To-Play)
+- [アニメーションの設定](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Setting-Animation)
+- [アニメーションの操作](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Control-Animation)
+ - [コールバックの指定](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Control-Animation-CallBacks)
 
 ### ご注意
 - [Unity上で必要な設定について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Caution-Script-Order)
 - [当たり判定について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Caution-Usable-Collider)
 - [制御用プレハブの更新について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Caution-Updating-Control-Prefab)
+- [アニメーションのラベル名について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Caution-Label-Names)
 
 ### ダウンロード
 - [安定版](https://github.com/SpriteStudio/SS5PlayerForUnity/blob/master/SS5PlayerForUnity_v1.1.9.unitypackage?raw=true)
