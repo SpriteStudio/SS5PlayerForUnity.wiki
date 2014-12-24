@@ -224,13 +224,14 @@ __※保存されていない場合はConsoleを開いてエラー等が出て�
  - プロジェクトのウィンドウ上で、SpriteSrtudio/Scriptのフォルダ内にある、どれか一つスクリプトを選択状態にします。
  - スクリプトのインスペクタの上の方にある「Execution Order」のボタンを押します。
  - インスペクタに「MonoManager」のインスペクタが開きますので、「＋」ボタンを押して、スクリプトを順次加えて・下記の設定を行ってください。
-
- - Script_SpriteStudio_PartsRoot : 1
- - Script_SpriteStudio_PartsInstance : 2
- - Script_SpriteStudio_PartsNULL : 3
- - Script_SpriteStudio_PartsTriangle2 : 4
- - Script_SpriteStudio_PartsTirangle4 : 5
- - Script_SpriteStudio_DrawManagerView : 6
+ ```
+ Script_SpriteStudio_PartsRoot       : 1
+ Script_SpriteStudio_PartsInstance   : 2
+ Script_SpriteStudio_PartsNULL       : 3
+ Script_SpriteStudio_PartsTriangle2  : 4
+ Script_SpriteStudio_PartsTirangle4  : 5
+ Script_SpriteStudio_DrawManagerView : 6
+ ```
 
  - 設定が終わったら「Apply」ボタンを押す
 
