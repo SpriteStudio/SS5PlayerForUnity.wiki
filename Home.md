@@ -633,6 +633,7 @@ public bool AnimationCheckPause()
  - 宛て先はウェブテクノロジの専用アドレス `github-spritestudio@webtech.co.jp` になります。
  - <a href="mailto:github-spritestudio@webtech.co.jp?subject=[SS5PlayerForUnity]Inquiry&body=Issue%20のURL:%0d%0a※issue投稿後のURLをコピーペーストして下さい。">クリックするとメーラーが起動します。</a>
  - **※送信する前に宛先が上記アドレスと相違ないかご確認ください。**
+ - **※重要なデータを含んでいる場合は、.zip を暗号化し、パスワードは別途お知らせください。**
 
 ### <a name="report_issue_question">質問を投稿する
 1. <a href="https://github.com/SpriteStudio/SS5PlayerForUnity/labels/question" target="_blank">こちら</a>で既に同じ内容の質問が無いかご確認ください。  
