@@ -530,7 +530,7 @@ public bool AnimationCheckPause()
     
     デリゲート定義:  
 
-    public delegate void FunctionCallBackUserData(
+    public delegate void FunctionCallBackUserData(  
     　　　　　　　　　　　　　GameObject ObjectControl,   
     　　　　　　　　　　　　　string PartsName,  
     　　　　　　　　　　　　　Library_SpriteStudio.AnimationData AnimationDataParts,  
