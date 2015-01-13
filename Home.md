@@ -531,15 +531,15 @@ public bool AnimationCheckPause()
     デリゲート定義:  
 
     public delegate void FunctionCallBackUserData(
-                             GameObject ObjectControl,   
-                             string PartsName,  
-                             Library_SpriteStudio.AnimationData AnimationDataParts,  
-                             int AnimationNo,  
-                             int FrameNoDecode,  
-                             int FrameNoKeyData,  
-                             Library_SpriteStudio.KeyFrame.ValueUser.Data Data,  
-                             bool FlagWayBack  
-                     );
+    　　　　　　　　　　　　　GameObject ObjectControl,   
+    　　　　　　　　　　　　　string PartsName,  
+    　　　　　　　　　　　　　Library_SpriteStudio.AnimationData AnimationDataParts,  
+    　　　　　　　　　　　　　int AnimationNo,  
+    　　　　　　　　　　　　　int FrameNoDecode,  
+    　　　　　　　　　　　　　int FrameNoKeyData,  
+    　　　　　　　　　　　　　Library_SpriteStudio.KeyFrame.ValueUser.Data Data,  
+    　　　　　　　　　　　　　bool FlagWayBack  
+    　　　　　　　　　　　　　);
     
     引数解説:  
     ObjectControl: コントロール用パーツのゲームオブジェクト  
@@ -550,8 +550,8 @@ public bool AnimationCheckPause()
     FrameNoKeyData: 検知されたユーザーデータが定義されている、パーツ内フレーム番号  
     Data: 検知されたユーザーデータ  
     FlagWayBack: 往復（ピンポン）再生時の行き道か帰り道か  
-           true == 帰り道  
-           false == 行き道  
+    　　　　true == 帰り道  
+    　　　　false == 行き道  
 
     注記:  
     本コールバックは、フレームスキップが起こった場合、スキップされた区間内にあるユーザーデータを全てコールバックします（コールバック順はパーツ毎にフレーム順を守ります）。  
