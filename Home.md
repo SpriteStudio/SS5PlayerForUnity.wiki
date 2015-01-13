@@ -440,9 +440,9 @@ Unity上でレンダリングが行われる際に、複数マテリアルの描
 原則として、スプライトの動きなどの制御は、このコントロール用パーツにスクリプト
 を付加して行う前提です。
 
-
-Script_SpriteStudio_PartsRootを取得するサンプルコード
+制御用PrefabのスクリプトからScript_SpriteStudio_PartsRootを取得するサンプルコード
  ```
+private Script_SpriteStudio_PartsRoot ScriptRoot;
 void Update () {
 	if(null == ScriptRoot)
 	{
