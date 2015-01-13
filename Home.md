@@ -440,6 +440,27 @@ Unity上でレンダリングが行われる際に、複数マテリアルの描
 原則として、スプライトの動きなどの制御は、このコントロール用パーツにスクリプト
 を付加して行う前提です。
 
+
+Script_SpriteStudio_PartsRootを取得するサンプルコード
+ ```
+void Update () {
+	if(null == ScriptRoot)
+	{
+		int Count = transform.childCount;
+		Transform InstanceTransformChild = null;
+		for(int i=0; i<Count; i++)
+		{
+			InstanceTransformChild = transform.GetChild(i);
+			ScriptRoot = InstanceTransformChild.gameObject.GetComponent<Script_SpriteStudio_PartsRoot>();
+			if(null != ScriptRoot)
+			{
+				break;
+			}
+		}
+	}
+}
+ ```
+
 一方、rootパーツに付加されているスクリプトは、インポートしたアニメーションの
 各種設定を参照・変更したり、初期状態を設定するためにあります。  
 コントロール用パーツからアニメーションの再生状態を制御する場合、本rootパーツ
