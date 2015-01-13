@@ -530,13 +530,14 @@ public bool AnimationCheckPause()
     
     デリゲート定義:  
     `public delegate void FunctionCallBackUserData(  
-                           GameObject ObjectControl,  
-                           string PartsName, 
-                           Library_SpriteStudio.SpriteData AnimationDataParts,  
-                           int AnimationNo,  
-                           int FrameNoDecode,  
-                           int FrameNoKeyData,  
-                           Library_SpriteStudio.KeyFrame.ValueUser Data  
+                           GameObject ObjectControl,
+                           string PartsName,
+                           Library_SpriteStudio.AnimationData AnimationDataParts,
+                           int AnimationNo,
+                           int FrameNoDecode,
+                           int FrameNoKeyData,
+                           Library_SpriteStudio.KeyFrame.ValueUser.Data Data,
+                           bool FlagWayBack
     );`
 
     
