@@ -529,6 +529,7 @@ public bool AnimationCheckPause()
     プロパティ名: Script_SpriteStudio_PartsRoot.FunctionUserData
     
     デリゲート定義:  
+
 ```
     public delegate void FunctionCallBackUserData(
                              GameObject ObjectControl, 
@@ -544,13 +545,9 @@ public bool AnimationCheckPause()
     
     引数解説:  
 
-  引数:
-
-```
     ObjectControl: コントロール用パーツのゲームオブジェクト
     PartsName: ユーザーデータが検知されたパーツ名
-    AnimationDataParts: ユーザーデータが検知されたパーツのSpriteStudio
-              アニメーション再生管理情報
+    AnimationDataParts: ユーザーデータが検知されたパーツのSpriteStudioアニメーション再生管理情報
     AnimationNo: ユーザーデータが検知された際のアニメーション番号
     FrameNo: ユーザーデータが検知された、再生時のフレーム数
     FrameNoKeyData: 検知されたユーザーデータが定義されている、パーツ内フレーム番号
@@ -558,7 +555,6 @@ public bool AnimationCheckPause()
     FlagWayBack: 往復（ピンポン）再生時の行き道か帰り道か
            true == 帰り道
            false == 行き道
-```
 
     注記:  
     本コールバックは、フレームスキップが起こった場合、スキップされた区間内にあるユーザーデータを全てコールバックします（コールバック順はパーツ毎にフレーム順を守ります）。  
