@@ -525,7 +525,7 @@ public bool AnimationPlay(
     　　　　　　　　　　　　　string LabelStart = "",  
     　　　　　　　　　　　　　int FrameOffsetStart = int.MinValue,  
     　　　　　　　　　　　　　string LabelEnd = "",  
-    　　　　　　　　　　　　　int FrameOffsetEnd = int.MaxValue
+    　　　　　　　　　　　　　int FrameOffsetEnd = int.MaxValue  
     　　　　　　　　　　　　　)
 
 - アニメーションの再生停止  
