@@ -11,7 +11,7 @@
 本ソフトウェアは OPTPiX SpriteStudio 5 で作成したアニメーションを Unity 上で
 再生するためのプレイヤープログラムのパッケージです。  
   
-※本ドキュメントは、「Ver.1.1.x」を対象に記載されております。
+※本ドキュメントは、原則「Ver.1.1.x」を対象に記載されております。
 
 ## <a name="different-SSPU">SSPlayer for Unity との主な違い
 
