@@ -546,7 +546,7 @@ public void HideSetForce(
     　　　　　　　　　　　　　bool FlagSetInstance=false  
     　　　　　　　　　　　　　)  
 
-- 使用マテリアルの取得
+- 使用マテリアルの取得  
 public Material MaterialGet(  
     　　　　　　　　　　　　　int TextureNo,  
     　　　　　　　　　　　　　Library_SpriteStudio.KindColorOperation Operation  
