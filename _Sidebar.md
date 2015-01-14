@@ -14,6 +14,9 @@
 - [制御用プレハブの役割と使い方](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Memo-Control-Prefab)
 - [再生手順](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Process-To-Play)
 - [アニメーションの設定](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Setting-Animation)
+ - [ルートパーツ用の設定](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Setting-Animation-Root)
+ - [スプライトパーツ用の設定](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Setting-Animation-Sprite)
+ - [View用の設定](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Setting-Animation-View)
 - [アニメーションの操作](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Control-Animation)
  - [コールバックの指定](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Control-Animation-CallBacks)
 
