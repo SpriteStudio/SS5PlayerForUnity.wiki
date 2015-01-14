@@ -316,7 +316,7 @@ Cameraは前述のものでなくともOrthoカメラであれば問題ありま
 
 ## <a name="Setting-Animation">アニメーションの設定
 
-## ルートパーツ用Inspector の情報
+## <a name="Setting-Animation-Root">ルートパーツ用Inspector の情報
 
 アニメーションPrefab の子オブジェクト(ルートパーツに相当)にはScript_SpriteStudio_PartsRootというスクリプトが付加されます。  
 このオブジェクトはインスペクタによって下記の設定項目を参照・変更することができます。  
@@ -414,7 +414,7 @@ SpriteStudio 5 が持つ４種類のカラーブレンド方法を再現する�
 
 	チェックされていると、そのアニメーションを強制的に非表示状態にします。  
 
-## スプライトパーツ用Inspector の情報
+## <a name="Setting-Animation-Sprite">スプライトパーツ用Inspector の情報
 
 ルートパーツの子に存在している個別オブジェクト（各スプライトパーツに相当）には、「Script_SpriteStudio_Triangle2」もしくは「Script_SpriteStudio_Triangle4」というスクリプトが付加されます。  
 このオブジェクトはインスペクタによって下記の設定項目を参照・変更することができます。  
@@ -423,7 +423,7 @@ SpriteStudio 5 が持つ４種類のカラーブレンド方法を再現する�
 
 	チェックされていると、そのスプライトパーツを強制的に非表示状態にします。  
 
-## View用Inspector の情報
+## <a name="Setting-Animation-View">View用Inspector の情報
 
 SS5からインポートしたデータを表示する画面全体の表示制御を行うためのViewオブジェクトにはScript_SpriteStudio_DrawManagerViewというスクリプトが付加されます。  
 このオブジェクトはインスペクタによって下記の設定項目を参照・変更することができます。  
