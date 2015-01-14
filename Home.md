@@ -312,7 +312,7 @@ Cameraは前述のものでなくともOrthoカメラであれば問題ありま
 
 ## <a name="Setting-Animation">アニメーションの設定
 
-## 「Script_SpriteStudio_PartsRoot」用Inspector の情報
+## ルートパーツ用Inspector の情報
 
 アニメーションPrefab の子オブジェクト(ルートパーツに相当)にはScript_SpriteStudio_PartsRootというスクリプトが付加されます。
 このスクリプトによって下記の設定項目を参照・変更することができます。
