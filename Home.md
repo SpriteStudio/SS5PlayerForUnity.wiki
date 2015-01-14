@@ -516,7 +516,10 @@ Script_SpriteStudio_PartsRootを通して行います。
 public int AnimationGetIndexNo(string AnimationName)
 
 - アニメーションの再生開始  
-public bool AnimationPlay(int No, int CountLoop, int StartFrameNo=0, float RateTime=-1.0f)
+public bool AnimationPlay(int No = -1, int TimesPlay = -1, int FrameInitial = -1,  
+	float RateTime = 0.0f, PlayStyle KindStylePlay = PlayStyle.NO_CHANGE,  
+	string LabelStart = "", int FrameOffsetStart = int.MinValue,  
+	string LabelEnd = "", int FrameOffsetEnd = int.MaxValue)
 
 - アニメーションの再生停止  
 public void AnimationStop()
