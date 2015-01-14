@@ -539,6 +539,20 @@ public bool AnimationCheckPlay()
 - アニメーションが一時停止中かの状態取得  
 public bool AnimationCheckPause()
 
+- アニメーションの強制非表示設定  
+public void HideSetForce(  
+    　　　　　　　　　　　　　bool FlagSwitch,  
+    　　　　　　　　　　　　　bool FlagSetChild=false,  
+    　　　　　　　　　　　　　bool FlagSetInstance=false  
+    　　　　　　　　　　　　　)  
+
+- 使用マテリアルの取得
+public Material MaterialGet(  
+    　　　　　　　　　　　　　int TextureNo,  
+    　　　　　　　　　　　　　Library_SpriteStudio.KindColorOperation Operation  
+    　　　　　　　　　　　　　)  
+
+
 ### <a name="Control-Animation-CallBacks">コールバックの指定
 
 本アセットでは後述するいくつかの条件を満たした時にユーザーが指定した関数をコールバックさせることができます。  
