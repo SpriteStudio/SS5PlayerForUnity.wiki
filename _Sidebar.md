@@ -25,6 +25,10 @@
 - [当たり判定について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Caution-Usable-Collider)
 - [制御用プレハブの更新について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Caution-Updating-Control-Prefab)
 - [アニメーションのラベル名について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Caution-Label-Names)
+- [再生フレームの検知について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Caution-Label-GetNowFrame)
+- [コンソールに出る警告について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Caution-Label-Warning)
+- [SS5での非表示方法の違いについて](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Caution-Label-Hide)
+- [別アニメーションの付加について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Caution-Label-Child)
 
 ### ダウンロード
 - [安定版](https://github.com/SpriteStudio/SS5PlayerForUnity/blob/master/SS5PlayerForUnity_v1.1.12.unitypackage?raw=true)
