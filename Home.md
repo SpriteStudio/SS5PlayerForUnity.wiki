@@ -660,7 +660,7 @@ public Material MaterialGet(
     PartsName: ユーザーデータが検知されたパーツ名  
     AnimationDataParts: ユーザーデータが検知されたパーツのSpriteStudioアニメーション再生管理情報  
     AnimationNo: ユーザーデータが検知された際のアニメーション番号  
-    FrameNo: ユーザーデータが検知された、再生時のフレーム数  
+    FrameNoDecode: ユーザーデータが検知された、再生時のフレーム数  
     FrameNoKeyData: 検知されたユーザーデータが定義されている、パーツ内フレーム番号  
     Data: 検知されたユーザーデータ  
     FlagWayBack: 往復（ピンポン）再生時の行き道か帰り道か  
