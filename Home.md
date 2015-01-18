@@ -240,7 +240,7 @@ Unityリファレンス：http://docs-jp.unity3d.com/Documentation/Components/cl
 ただし、アプリケーションの動作実装や仕様によっては、上記の優先順位を調整する必要が出てくる場合があります。
 それは主に「Script_SpriteStudio_DrawManagerView」や「Script_SpriteStudio_PartsInstance」の実行順序が対象である場合が多く、表示などに予期しない誤動作などが起こる場合、本スクリプトの実行順位を0ないし（アプリケーションで使用している他のスクリプトより）大きな値に設定したりして、適正な動作順序になるように調整してみてください。
 
-#### <a name="Caution-Label-ReturnCode">プロジェクトの設定の注意点について
+#### <a name="Caution-Script-ReturnCode">プロジェクトのスクリプト改行設定について
 
 Unity上で本プレーヤーを使用している際に、「プレーヤーの使用方法やアプリケーションのスクリプト記述が間違っていない」にも関わらず、正常な動作が行われない場合があります。
 
