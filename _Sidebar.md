@@ -22,6 +22,7 @@
 
 ### ご注意
 - [Unity上で必要な設定について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Caution-Script-Order)
+- [プロジェクトのスクリプト改行設定について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Caution-Script-ReturnCode)
 - [当たり判定について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Caution-Usable-Collider)
 - [制御用プレハブの更新について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Caution-Updating-Control-Prefab)
 - [アニメーションのラベル名について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Caution-Label-Names)
