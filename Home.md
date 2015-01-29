@@ -39,6 +39,7 @@
 ### プロジェクト(.sspj) をインポートする
 
 本パッケージではアニメーションデータをプロジェクト単位でインポートします。
+[テキストファイルを使用して複数のファイルをインポートするバッチインポート機能も使用可能です。詳しくはこちら。]( https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%83%90%E3%83%83%E3%83%81%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88%E6%A9%9F%E8%83%BD)
 
 まず、UnityのタイトルメニューのTools→SpriteStudio→Import SS5(.sspj)を選択します。
 
