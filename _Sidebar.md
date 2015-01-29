@@ -11,6 +11,7 @@
 
 ### 使い方
 - [インポート手順](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Process-To-Import)
+- [バッチインポート機能]( https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%83%90%E3%83%83%E3%83%81%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88%E6%A9%9F%E8%83%BD)
 - [制御用プレハブの役割と使い方](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Memo-Control-Prefab)
 - [再生手順](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Process-To-Play)
 - [アニメーションの設定](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Setting-Animation)
