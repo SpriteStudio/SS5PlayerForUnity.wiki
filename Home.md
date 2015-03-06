@@ -15,10 +15,12 @@
 
 ## バージョン1.2.0について（重要）
 
-バージョン1.2.0は1.1.18からアニメーションファイルの形式が大きく変わっているため、プレイヤーを更新した場合アニメーションの再コンバートが必要となりますのでご注意ください。
+v1.2.0は1.1.18からアニメーションファイルの形式が大きく変わっているため、プレイヤーを更新した場合アニメーションの再コンバートが必要となりますのでご注意ください。  
+その他の変更点、注意点についてはこちらを参照してください。  
+[v1.1 から v1.2 への移行マニュアル](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/v1.1--%E3%81%8B%E3%82%89--v1.2-%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB)
 
 ## <a name="different-SSPU">SSPlayer for Unity との主な違い  
-[こちらをご覧ください。](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/SSPlayer-for-Unity-%E3%81%A8%E3%81%AE%E4%B8%BB%E3%81%AA%E9%81%95%E3%81%84)
+[こちらを参照してください。](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/SSPlayer-for-Unity-%E3%81%A8%E3%81%AE%E4%B8%BB%E3%81%AA%E9%81%95%E3%81%84)
 
 ## <a name="Process-To-Import">データのインポート手順
 
