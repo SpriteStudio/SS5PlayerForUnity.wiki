@@ -555,7 +555,8 @@ Prefabフォルダに出力されたPrefabでは Script_SpriteStudio_PartsRoot �
 
  ```
 private Script_SpriteStudio_PartsRoot ScriptRoot;
-void Update () {
+void Update () 
+{
 	if(null == ScriptRoot)
 	{
 		int Count = transform.childCount;
