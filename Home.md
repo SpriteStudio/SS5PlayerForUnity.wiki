@@ -557,20 +557,20 @@ Prefabフォルダに出力されたPrefabでは Script_SpriteStudio_PartsRoot �
 private Script_SpriteStudio_PartsRoot ScriptRoot;
 void Update () 
 {
-	if(null == ScriptRoot)
-	{
-		int Count = transform.childCount;
-		Transform InstanceTransformChild = null;
-		for(int i=0; i<Count; i++)
+		if(null == ScriptRoot)
 		{
-			InstanceTransformChild = transform.GetChild(i);
-			ScriptRoot = InstanceTransformChild.gameObject.GetComponent<Script_SpriteStudio_PartsRoot>();
-			if(null != ScriptRoot)
+			int Count = transform.childCount;
+			Transform InstanceTransformChild = null;
+			for(int i=0; i<Count; i++)
 			{
-				break;
+				InstanceTransformChild = transform.GetChild(i);
+				ScriptRoot = InstanceTransformChild.gameObject.GetComponent<Script_SpriteStudio_PartsRoot>();
+				if(null != ScriptRoot)
+				{
+					break;
+				}
 			}
 		}
-	}
 }
 ```
 
