@@ -23,15 +23,15 @@
  - [コールバックの指定](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%86%8D%E7%94%9F#Control-Animation-CallBacks)
 
 ### ご注意
-- [Unity上で必要な設定について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Caution-Script-Order)
-- [プロジェクトのスクリプト改行設定について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Caution-Script-ReturnCode)
-- [当たり判定について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Caution-Usable-Collider)
-- [制御用プレハブの更新について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Caution-Updating-Control-Prefab)
-- [アニメーションのラベル名について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Caution-Label-Names)
-- [再生フレームの検知について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Caution-Label-GetNowFrame)
-- [コンソールに出る警告について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Caution-Label-Warning)
-- [SS5での非表示方法の違いについて](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Caution-Label-Hide)
-- [別アニメーションの付加について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#Caution-Label-Child)
+- [Unity上で必要な設定について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Script-Order)
+- [プロジェクトのスクリプト改行設定について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Script-ReturnCode)
+- [当たり判定について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Usable-Collider)
+- [制御用プレハブの更新について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Updating-Control-Prefab)
+- [アニメーションのラベル名について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Label-Names)
+- [再生フレームの検知について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Label-GetNowFrame)
+- [コンソールに出る警告について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Label-Warning)
+- [SS5での非表示方法の違いについて](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Label-Hide)
+- [別アニメーションの付加について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Label-Child)
 
 ### ダウンロード
 - [安定版](https://github.com/SpriteStudio/SS5PlayerForUnity/blob/master/SS5PlayerForUnity_v1.2.0.unitypackage?raw=true)
