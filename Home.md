@@ -1,6 +1,6 @@
 ==============================================================================
 
-# SS5Player for Unity　1.2.0(Alpha-2)
+# SS5Player for Unity　v1.2.0(Alpha-2)
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
