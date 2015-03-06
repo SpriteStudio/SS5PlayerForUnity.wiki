@@ -552,6 +552,7 @@ Unity上でレンダリングが行われる際に、複数マテリアルの描
 - 制御用PrefabのスクリプトからScript_SpriteStudio_PartsRootを取得するサンプルコード  
 こちらのコードは_Controlが付加されたのPrefab用のスクリプトとなります。  
 Prefabフォルダに出力されたPrefabでは Script_SpriteStudio_PartsRoot の取得に失敗しますのでご注意ください。  
+
  ```
 private Script_SpriteStudio_PartsRoot ScriptRoot;
 void Update () {
