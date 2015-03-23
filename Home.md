@@ -52,7 +52,6 @@ Ver.1.2.0(Alpha-2)については、「一定条件下でのインスタンス�
 
 1. 同じ内容の報告がない場合
  - [New Issue]ボタンを押して新規作成します。
- - ページ右の [Labels] で[bug]を選択します。
  - 概要を Title に記入し、
  - 詳細を Leave a comment に記入します。
   - 同じ欄に、ご利用のSS5Player のバージョンを記載(確認方法:UnityメニューのTools->SpriteStudio->About を選択)
@@ -74,7 +73,6 @@ Ver.1.2.0(Alpha-2)については、「一定条件下でのインスタンス�
 
 1. 同じ内容の質問がない場合
  - [New Issue]ボタンを押して新規作成します。
- - ページ右の [Labels] で[question]を選択します。
  - 概要を Title に記入し、
  - 詳細を Leave a comment に記入して、
  - [Submit new issue] を押して完了です。
@@ -87,7 +85,6 @@ Ver.1.2.0(Alpha-2)については、「一定条件下でのインスタンス�
 
 1. 同じ内容の要望がない場合
  - [New Issue]ボタンを押して新規作成します。
- - ページ右の [Labels] で[request]を選択します。
  - 概要を Title に記入し、
  - 詳細を Leave a comment に記入して、
  - [Submit new issue] を押して完了です。
