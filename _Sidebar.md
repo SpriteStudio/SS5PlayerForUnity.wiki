@@ -4,6 +4,7 @@
 - [v1.1からv1.2への移行マニュアル](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/v1.1--%E3%81%8B%E3%82%89--v1.2-%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB)
 - [v1.0からv1.1への移行マニュアル](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/v1.0--%E3%81%8B%E3%82%89--v1.1-%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB)
 - [実験機能について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/about_experimental_feature)
+- [Ver1.2.3概要](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/v1.2.3%E3%81%AE%E6%A6%82%E8%A6%81)
 
 ### アップデート
 - [更新履歴master](https://github.com/SpriteStudio/SS5PlayerForUnity/commits/master)
