@@ -9,7 +9,9 @@ Unityリファレンス：http://docs-jp.unity3d.com/Documentation/Components/cl
 この仕様のため、「SS5Player for Unity」のスクリプト機能群を使用する上で、下記の設定が必要になります。  
 
  - プロジェクトのウィンドウ上で、SpriteSrtudio/Scriptのフォルダ内にある、どれか一つスクリプトを選択状態にします。
+
  - スクリプトのインスペクタの上の方にある「Execution Order」のボタンを押します。
+
  - インスペクタに「MonoManager」のインスペクタが開きますので、「＋」ボタンを押して、スクリプトを順次加えて・下記の設定を行ってください。
 
 		Script_SpriteStudio_PartsRoot       : 1
