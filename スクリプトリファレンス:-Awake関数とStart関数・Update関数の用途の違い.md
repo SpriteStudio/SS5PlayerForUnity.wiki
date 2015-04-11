@@ -1,4 +1,4 @@
-（いささかSS5Player for Unityの本筋解説とはずれますが）Unityではオブジェクトの動作を制御するために、MonoBehaviourクラスを継承したクラスで行うことが大半ですが、SS5Player for Unityのアニメーションオブジェクトをそれらのクラスで使用する際の注意点について下記致します。  
+（いささかSS5Player for Unityの本筋解説から外れる部分も多いですが）Unityではオブジェクトの動作を制御するために、MonoBehaviourクラスを継承したクラスで行いますが、その際にSS5Player for UnityのアニメーションオブジェクトをMonoBehaviour派生クラスで使用する際の注意点について下記致します。  
 
 - Awake関数:  
 Awake関数はMonoBehaviourクラスを継承したクラスが実体化した一番最初に呼び出される関数です。  
