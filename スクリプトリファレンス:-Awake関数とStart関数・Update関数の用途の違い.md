@@ -11,7 +11,7 @@ Awake関数はMonoBehaviourクラスを継承したクラスが実体化した�
 Start関数はMonoBehaviourクラスを継承したクラスが実体化した後に「そのスクリプトがついているGameObject自体及びそのGameObjectについている他のコンポーネントが初期化（Awake関数の実行）が終了した」状態で呼び出されます。  
 ですので、本関数内で、初めて「そのGameObjectについている他のコンポーネント等を扱う」ことができるようになります。  
 ただし、SS5Player for Unityのアニメーションデータについては、制御用オブジェクトが（Unityの「Prefab in Prefab」問題を解決するために）通常とは異なる方法でRootパーツ以下のGameObjectを実体化する場合がありますので、子GameObjectに設置された「Rootパーツ（Script_SpriteStudio_PartsRootクラス）の取得」などについては（処理の安全性を考慮して）Update関数内で行う方法を推奨いたします（制御オブジェクトを使用せず、独自で設置されたGameObjectをRootパーツの親として用いている場合については、その限りではありません）。  
-※Start関数は「そのスクリプトコンポーネントを含むGameObject全体の全てのAwake関数が終了し、そのGameObjectを総合的に動作開始する」ために呼び出される関数です。
+※Start関数は「そのスクリプトコンポーネントを含むGameObject全体の全てのAwake関数が終了し、そのGameObjectを動作開始する」ために呼び出される関数です。
 
 - Update関数:  
 Start関数が呼び出された後、毎ループ呼び出される関数です。  
