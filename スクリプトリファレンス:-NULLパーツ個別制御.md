@@ -1,4 +1,4 @@
-本アニメーション全体制御関数群は下記で定義されています。  
+本「NULLパーツ個別制御」機能群は下記で定義されています。  
 クラス名: Script_SpriteStudio_PartsNULL  
 スクリプトファイル: SpriteStudio/Script/Script_SpriteStudio_PartsNULL.cs  
   
