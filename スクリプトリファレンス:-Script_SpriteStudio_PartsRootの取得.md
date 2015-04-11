@@ -52,3 +52,6 @@ void Update ()
  
 __※注意:  
 上記サンプルでupdate関数内で処理している理由は、Awake関数やSatrt関数で処理を行った場合「制御ノードの子として展開されるPrefabが、実際に実体化している保証がない」ためです__（Unityでの各オブジェクトや各コンポーネントの実行順序の仕様の問題からです）__。__  
+詳細は、[こちら（スクリプトリファレンス内「Awake関数とStart関数・Update関数の用途の違い」）](
+https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9:-Awake%E9%96%A2%E6%95%B0%E3%81%A8Start%E9%96%A2%E6%95%B0%E3%83%BBUpdate%E9%96%A2%E6%95%B0%E3%81%AE%E7%94%A8%E9%80%94%E3%81%AE%E9%81%95%E3%81%84)をご参照ください。
+
