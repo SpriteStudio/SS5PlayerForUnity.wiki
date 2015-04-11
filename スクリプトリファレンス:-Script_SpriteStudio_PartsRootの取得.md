@@ -7,6 +7,8 @@ Script_SpriteStudio_PartsRootクラスは、インポートしたアニメーシ
 本制御オブジェクトを使用せずに独自でGameObjectなどの下にrootパーツを設置しても構いません。  
 原則、RootパーツはSpriteStudio5上でのルートパーツ（タイムラインの最も上に存在しているパーツ）に相当し、アニメーションデータを保持していますので、スクリプトからTransformなどを設定しても、アニメーションデータの更新で上書きされる可能性が高いため、必ず制御用オブジェクト（もしくはそれに相当するGameObjectを設置して）のTransformなどの制御を行うようにしてください。  
 
+制御用オブジェクトの詳細については、[こちら](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88%E6%89%8B%E9%A0%86#Memo-Control-Prefab)をご参照ください。  
+  
 --
 ### 制御用オブジェクトのスクリプトからScript_SpriteStudio_PartsRootを取得するサンプルコード  
 こちらのコードは_Controlが付加されたのPrefab用のスクリプトとなります。  
