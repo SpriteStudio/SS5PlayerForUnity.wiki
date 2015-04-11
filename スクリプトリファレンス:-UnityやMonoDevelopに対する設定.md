@@ -11,6 +11,7 @@ Unityリファレンス：http://docs-jp.unity3d.com/Documentation/Components/cl
  - プロジェクトのウィンドウ上で、SpriteSrtudio/Scriptのフォルダ内にある、どれか一つスクリプトを選択状態にします。
  - スクリプトのインスペクタの上の方にある「Execution Order」のボタンを押します。
  - インスペクタに「MonoManager」のインスペクタが開きますので、「＋」ボタンを押して、スクリプトを順次加えて・下記の設定を行ってください。
+
 	Script_SpriteStudio_PartsRoot       : 1
 	Script_SpriteStudio_PartsInstance   : 2
 	Script_SpriteStudio_PartsNULL       : 3
