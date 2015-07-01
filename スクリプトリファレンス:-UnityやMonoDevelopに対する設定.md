@@ -14,12 +14,17 @@ Unityリファレンス：http://docs-jp.unity3d.com/Documentation/Components/cl
 
  - インスペクタに「MonoManager」のインスペクタが開きますので、「＋」ボタンを押して、スクリプトを順次加えて・下記の設定を行ってください。
 
-		Script_SpriteStudio_PartsRoot       : 1
-		Script_SpriteStudio_PartsInstance   : 2
-		Script_SpriteStudio_PartsNULL       : 3
-		Script_SpriteStudio_PartsTriangle2  : 4
-		Script_SpriteStudio_PartsTirangle4  : 5
-		Script_SpriteStudio_DrawManagerView : 6
+		Script_SpriteStudio_PartsRoot            : 1
+		Script_SpriteStudio_PartsInstance        : 2
+		Script_SpriteStudio_PartsNULL            : 3
+		Script_SpriteStudio_PartsTriangle2       : 4
+		Script_SpriteStudio_PartsTirangle4       : 5
+		Script_SpriteStudio_DrawManagerView      : 6
+		
+ - また、状況によっては下記の設定を追加で行っておくと良い場合があります。
+
+		Script_SpriteStudio_LinkPrefab           : -2
+		Script_SpriteStudio_AnimationReferenced  : -1
 
  - 設定が終わったら「Apply」ボタンを押す
 
