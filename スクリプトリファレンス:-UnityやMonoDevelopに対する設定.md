@@ -21,7 +21,7 @@ Unityリファレンス：http://docs-jp.unity3d.com/Documentation/Components/cl
 		Script_SpriteStudio_PartsTirangle4       : 5
 		Script_SpriteStudio_DrawManagerView      : 6
 		
- - また、アプリケーションの処理構造によっては下記の設定を追加で行うとより安定性が向上する場合があります。
+ - また、プロジェクトやシーンの構造等によっては、下記の設定を追加で行うとより安定性が向上する場合があります。
 
 		Script_SpriteStudio_LinkPrefab           : -2
 		Script_SpriteStudio_AnimationReferenced  : -1
