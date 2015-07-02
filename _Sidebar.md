@@ -31,7 +31,7 @@
 - [制御用プレハブの更新について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Updating-Control-Prefab)
 - [アニメーションのラベル名について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Label-Names)
 - [再生フレームの検知について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Label-GetNowFrame)
-- [コンソールに出る警告について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Label-Warning)
+- [シーンセーブ時などに出るWarningについて](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Label-Warning)
 - [SS5での非表示方法の違いについて](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Label-Hide)
 - [別アニメーションの付加について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Label-Child)
 
