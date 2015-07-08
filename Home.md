@@ -1,6 +1,6 @@
 ==============================================================================
 
-# SS5Player For Unity　v1.2.16(SS5.3.5対応版)
+# SS5Player For Unity　v1.2.16
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
