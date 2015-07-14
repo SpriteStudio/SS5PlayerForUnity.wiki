@@ -36,6 +36,8 @@ SS5Player For Unity　v1.2.15以前のバージョンでは、インポート時
   
 SpriteStudio5.5の新機能に対応したSS5Player For Unityをv1.3.0としてprefabファイルの互換性のない形で作成する予定です。  
 プロジェクトの都合などでprefabファイルのフォーマットを変更できない場合はSS5Player For Unity　v1.2.16（以降のv1.2.x）を継続して使用する事を検討してください。  
+  
+また、様々な要因から、v.1.2.16への更新もできない場合、[こちら](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/v1.2.x%E3%81%AESS5.5%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88%E5%AF%BE%E5%BF%9C%E3%83%91%E3%83%83%E3%83%81%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)にv.1.2.16と同等のインポートを行うためのパッチを紹介させて頂いております。  
 
 ## <a name="different-SSPU">SSPlayer for Unity との主な違い  
 [こちらを参照してください。](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/SSPlayer-for-Unity-%E3%81%A8%E3%81%AE%E4%B8%BB%E3%81%AA%E9%81%95%E3%81%84)
