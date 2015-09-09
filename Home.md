@@ -71,7 +71,7 @@ SpriteStudio5.5の新機能に対応したSS5Player For Unityをv1.3.0としてp
 
 1. 同じ内容の報告がない場合
  - [New Issue]ボタンを押して新規作成します。
- - 概要を Title に記入し、
+ - 先頭にプレイヤーのバージョン番号をvX.X.Xとつけて概要を Title に記入します。
  - 詳細を Leave a comment に記入します。
   - 同じ欄に、ご利用のSS5Player のバージョンを記載(確認方法:UnityメニューのTools->SpriteStudio->About を選択)
   - 同じ欄に、ご利用のUnity のバージョンを記載(確認方法:UnityメニューのHelp->About Unity...を選択)
@@ -92,7 +92,7 @@ SpriteStudio5.5の新機能に対応したSS5Player For Unityをv1.3.0としてp
 
 1. 同じ内容の質問がない場合
  - [New Issue]ボタンを押して新規作成します。
- - 概要を Title に記入し、
+ - 先頭にプレイヤーのバージョン番号をvX.X.Xとつけて概要を Title に記入し、
  - 詳細を Leave a comment に記入して、
  - [Submit new issue] を押して完了です。
 
@@ -104,7 +104,7 @@ SpriteStudio5.5の新機能に対応したSS5Player For Unityをv1.3.0としてp
 
 1. 同じ内容の要望がない場合
  - [New Issue]ボタンを押して新規作成します。
- - 概要を Title に記入し、
+ - 先頭にプレイヤーのバージョン番号をvX.X.Xとつけて概要を Title に記入し、
  - 詳細を Leave a comment に記入して、
  - [Submit new issue] を押して完了です。
 
