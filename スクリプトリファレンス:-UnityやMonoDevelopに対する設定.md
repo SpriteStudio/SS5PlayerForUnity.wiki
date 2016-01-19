@@ -14,6 +14,14 @@ Unityリファレンス：http://docs-jp.unity3d.com/Documentation/Components/cl
 
  - インスペクタに「MonoManager」のインスペクタが開きますので、「＋」ボタンを押して、スクリプトを順次加えて・下記の設定を行ってください。
 
+Ver.1.2.xの場合
+
+		Script_SpriteStudio_Root                 : 100
+		Script_SpriteStudio_PartEffect           : 101
+		Script_SpriteStudio_ManagerDraw          : 200
+
+Ver.1.2.xの場合
+
 		Script_SpriteStudio_PartsRoot            : 1
 		Script_SpriteStudio_PartsInstance        : 2
 		Script_SpriteStudio_PartsNULL            : 3
