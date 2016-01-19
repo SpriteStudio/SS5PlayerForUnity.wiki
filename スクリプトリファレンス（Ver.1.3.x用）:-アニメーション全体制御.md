@@ -247,7 +247,7 @@ Rootクラスが管理している個別のアニメーションパーツを指�
 --
 ### パーツIDの取得  
 public int IDGetParts(  
-    　　　　　　　　　　　　　string Name
+    　　　　　　　　　　　　　string Name  
     　　　　　　　　　　　　　)
 
 __引数:__
