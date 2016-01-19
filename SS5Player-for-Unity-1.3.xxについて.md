@@ -32,7 +32,7 @@ Ver.1.3では、各種スクリプトファイルやプリセットのプレハ�
 下記に、代表的な対応を記載します。  
 - 「Script_SpriteStudio_PartsRoot」→「Script_SpriteStudio_Root」  
 - 「Script_SpriteStudio_LinkPrefab」→「Script_SpriteStudio_ControlPrefab」  
-- 「Script_SpriteStudio_DrawManagerView」→「Script_SpriteStudio_ManagerDraw」  
+- 「Script_SpriteStudio_DrawManagerView」→「Script_SpriteStudio_ManagerDraw」（※1）  
 - 「Script_SpriteStudio_PartsNULL」→（廃止）  
 - 「Script_SpriteStudio_Triangle2」→（廃止）  
 - 「Script_SpriteStudio_Triangle4」→（廃止）  
@@ -40,6 +40,8 @@ Ver.1.3では、各種スクリプトファイルやプリセットのプレハ�
 
 主に旧「Script_SpriteStudio_Parts～」「Script_SpriteStudio_Triangle～」については、「Script_SpriteStudio_Root」に機能集約された関係から廃止されています。  
 スクリプトから操作する場合のクラス等の各種対応はこちらにあります。  
+
+（※1）機能スクリプトとしては引き継いでいますが、Ver.1.3.0からは「Rendering Setting」の機能は廃止機能となっており、（値は設定できるものの）効果しません。  
 
 ## <a name="different-SSPU">SSPlayer for Unity との主な違い  
 [こちらを参照してください。](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/SSPlayer-for-Unity-%E3%81%A8%E3%81%AE%E4%B8%BB%E3%81%AA%E9%81%95%E3%81%84)
