@@ -39,7 +39,7 @@ Ver.1.3では、各種スクリプトファイルやプリセットのプレハ�
 - 「Script_SpriteStudio_PartsInstance」→（廃止）  
 
 主に旧「Script_SpriteStudio_Parts～」「Script_SpriteStudio_Triangle～」については、「Script_SpriteStudio_Root」に機能集約された関係から廃止されています。  
-スクリプトから操作する場合の各種対応はこちらにあります。  
+スクリプトから操作する場合のクラス等の各種対応はこちらにあります。  
 
 ## <a name="different-SSPU">SSPlayer for Unity との主な違い  
 [こちらを参照してください。](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/SSPlayer-for-Unity-%E3%81%A8%E3%81%AE%E4%B8%BB%E3%81%AA%E9%81%95%E3%81%84)
