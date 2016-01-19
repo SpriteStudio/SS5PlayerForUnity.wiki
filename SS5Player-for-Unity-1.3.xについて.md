@@ -40,6 +40,7 @@ Ver.1.3では、各種スクリプトファイルやプリセットのプレハ�
 - 「Script_SpriteStudio_Triangle2」→（廃止）  
 - 「Script_SpriteStudio_Triangle4」→（廃止）  
 - 「Script_SpriteStudio_PartsInstance」→（廃止）  
+- 「Library_SpriteStudio.Utility～」→「Library_SpriteStudio.Utility.～」  
 
 主に旧「Script_SpriteStudio_Parts～」「Script_SpriteStudio_Triangle～」については、「Script_SpriteStudio_Root」に機能集約された関係から廃止されています。  
 スクリプトから操作する場合のクラス等の各種対応は[こちらを参照ください。](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9-Ver.1.3.x%E7%94%A8)  
