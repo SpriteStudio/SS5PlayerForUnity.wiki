@@ -610,11 +610,11 @@ __デリゲート関数機能解説:__
 --
 ### 「インスタンス」パーツが持つ「インスタンス」オブジェクトの変更  
 public bool InstanceChange(  
-    　　　　　　　　　　　　　int IDParts,
-    　　　　　　　　　　　　　GameObject PrefabNew,
-    　　　　　　　　　　　　　string NameAnimation
-    　　　　　　　　　　　　　)
-  
+    　　　　　　　　　　　　　int IDParts,  
+    　　　　　　　　　　　　　GameObject PrefabNew,  
+    　　　　　　　　　　　　　string NameAnimation  
+    　　　　　　　　　　　　　)  
+    
 __引数:__
 - IDParts: 「インスタンス」パーツのパーツID  
 - PrefabNew: 新しく設定する「インスタンス」オブジェクトのPrefab  
