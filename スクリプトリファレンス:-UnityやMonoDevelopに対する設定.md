@@ -31,6 +31,14 @@ Ver.1.2.xの場合（デフォルト値）
 		
  - また、プロジェクトやシーンの構造等によっては、下記の設定を追加で行うとより安定性が向上する場合があります。
 
+Ver.1.3.xの場合
+		Script_SpriteStudio_ControlPrefab        : -10
+		Script_SpriteStudio_DataCell             : -9
+		Script_SpriteStudio_DataAnimation        : -8
+		Script_SpriteStudio_DataEffect           : -7
+
+Ver.1.2.xの場合
+
 		Script_SpriteStudio_LinkPrefab           : -2
 		Script_SpriteStudio_AnimationReferenced  : -1
 
