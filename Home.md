@@ -14,7 +14,7 @@
 ※本ドキュメントは、原則「Ver.1.2.3」を対象に記載されております（近日中に1.2.16での拡張機能について追記致します）。  
 ご使用する前に右側のメニューにありますご注意の項目をお読みください。  
 
-「Ver.1.3.x」のご使用にあたっては、[こちら]（https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/SS5Player-for-Unity-1.3.xx%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6）を参照してください。  
+「Ver.1.3.x」のご使用にあたっては、[こちらを参照してください。]（https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/SS5Player-for-Unity-1.3.xx%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6）
 
 ## バージョン1.2.16概要
 
