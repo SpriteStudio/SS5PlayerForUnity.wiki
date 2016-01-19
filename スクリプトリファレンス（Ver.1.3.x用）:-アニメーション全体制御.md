@@ -542,13 +542,13 @@ __機能解説:__
 に対応しています。  
   
 __デリゲート型:__ （共通）  
-public delegate void FunctionCallBackCollider(
-    　　　　　　　　　　　　　Script_SpriteStudio_Root InstanceRoot,
-    　　　　　　　　　　　　　string PartsName,
-    　　　　　　　　　　　　　int PartsID,
-    　　　　　　　　　　　　　Collider Self,
-    　　　　　　　　　　　　　Collider Pair
-    　　　　　　　　　　　　　);
+public delegate void FunctionCallBackCollider(  
+    　　　　　　　　　　　　　Script_SpriteStudio_Root InstanceRoot,  
+    　　　　　　　　　　　　　string PartsName,  
+    　　　　　　　　　　　　　int PartsID,  
+    　　　　　　　　　　　　　Collider Self,  
+    　　　　　　　　　　　　　Collider Pair  
+    　　　　　　　　　　　　　);  
   
 __デリゲート関数引数:__
 - InstanceRoot: 接触したコライダを管理しているRootクラス  
@@ -586,13 +586,13 @@ __機能解説:__
 に対応しています。  
   
 __デリゲート型:__ （共通）  
-public delegate void FunctionCallBackCollision(
-    　　　　　　　　　　　　　Script_SpriteStudio_Root InstanceRoot,
-    　　　　　　　　　　　　　string PartsName,
-    　　　　　　　　　　　　　int PartsID,
-    　　　　　　　　　　　　　Collider Self,
-    　　　　　　　　　　　　　Collision Contacts
-    　　　　　　　　　　　　　);
+public delegate void FunctionCallBackCollision(  
+    　　　　　　　　　　　　　Script_SpriteStudio_Root InstanceRoot,  
+    　　　　　　　　　　　　　string PartsName,  
+    　　　　　　　　　　　　　int PartsID,  
+    　　　　　　　　　　　　　Collider Self,  
+    　　　　　　　　　　　　　Collision Contacts  
+    　　　　　　　　　　　　　);  
   
 __デリゲート関数引数:__  
 - InstanceRoot: 接触したコライダを管理しているRootクラス  
