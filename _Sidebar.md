@@ -10,7 +10,7 @@
 - [v1.2.xのSS5.5インポート対応パッチについて](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/v1.2.x%E3%81%AESS5.5%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88%E5%AF%BE%E5%BF%9C%E3%83%91%E3%83%83%E3%83%81%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
 ### Ver.1.3.x以降
-- [v1.3.xについて](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/SS5Player-for-Unity-1.3.xx%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+- [v1.3.xについて](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/SS5Player-for-Unity-1.3.x%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
 ### アップデート
 - [更新履歴master](https://github.com/SpriteStudio/SS5PlayerForUnity/commits/master)
