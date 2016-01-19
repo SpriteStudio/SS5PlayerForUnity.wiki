@@ -2,6 +2,7 @@
 ## <a name="Caution-Script-Order">▼Script_SpriteStudio_PartsRootクラスの取得  
 
 Script_SpriteStudio_PartsRootクラスは、インポートしたアニメーションデータの再生制御などを行うための機能群を提供しています。  
+※Ver.1.3.x以降では、本クラスは「Script_SpriteStudio_Root」クラスに変更になっています。  
 
 SS5Player for Unityは原則インポートしたアニメーションをスクリプトから制御するための専用のGameObject（以降これを「制御用オブジェクト」と呼称します）が、Rootパーツ（インポート時に「Prefab」フォルダ内に出力されるPrefabの最親GameObject）の親として付加されているプレハブを「インポート指定したフォルダのsspj名のフォルダ内（「Prefab」フォルダの親フォルダ）」に出力します。  
 ※インポート時の設定でこの制御用オブジェクトを出力しない設定を行うこともできます。  
@@ -20,7 +21,7 @@ SS5Player for Unityは原則インポートしたアニメーションをスク�
 
 といった事象を指します。
 
-SS5Player for Unityは、「Script_SpriteStudio_LinkPrefab.cs」を使用して間接的にプレハブを管理することで、これらの問題を解消できるよう考慮してあります。
+SS5Player for Unityは、「Script_SpriteStudio_LinkPrefab.cs（Ver.1.2.xまで）」「Script_SpriteStudio_ControlPrefab.cs（Ver.1.3.x以降）」を使用して間接的にプレハブを管理することで、これらの問題を解消できるよう考慮してあります。
 
   
 --
@@ -28,6 +29,18 @@ SS5Player for Unityは、「Script_SpriteStudio_LinkPrefab.cs」を使用して�
 こちらのコードは_Controlが付加されたのPrefab用のスクリプトとなります。  
 インポート時にPrefabフォルダに出力されたPrefabでは Script_SpriteStudio_PartsRootの取得に失敗しますのでご注意ください。  
 
+Ver.1.3.x以降
+ ```
+private Script_SpriteStudio_Root ScriptRoot;
+void Update () 
+{
+		if(null == ScriptRoot)
+		{
+			ScriptRoot = Library_SpriteStudio.Utility.Parts.RootGetChild(gameObject);
+		}
+}
+
+Ver.1.2.xまで
  ```
 private Script_SpriteStudio_PartsRoot ScriptRoot;
 void Update () 
