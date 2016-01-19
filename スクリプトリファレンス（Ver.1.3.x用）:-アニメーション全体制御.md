@@ -155,8 +155,8 @@ LateUpdate内での厳密な処理順序は下記の様になります。
 そのため、本プロパティに定義されたコールバック処理関数では、「その次のフレームで処理すべき情報を設定する」程度に留め、あまり複雑な処理は行わないことを推奨いたします。  
   
 __デリゲート型:__  
-public delegate bool FunctionCallBackPlayEnd(
-    　　　　　　　　　　　　　Script_SpriteStudio_Root InstanceRoot,
+public delegate bool FunctionCallBackPlayEnd(  
+    　　　　　　　　　　　　　Script_SpriteStudio_Root InstanceRoot,  
     　　　　　　　　　　　　　GameObject ObjectControl  
     　　　　　　　　　　　　　);  
   
