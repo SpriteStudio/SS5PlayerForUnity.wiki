@@ -39,6 +39,7 @@ void Update ()
 			ScriptRoot = Library_SpriteStudio.Utility.Parts.RootGetChild(gameObject);
 		}
 }
+```
 
 Ver.1.2.xまで
  ```
@@ -61,8 +62,6 @@ void Update ()
 		}
 }
 ```
- 
-当該処理は、使用機会も少なくないため、「1.2.3」より後の直近の正式バージョンアップで、汎用ユーティリティ関数の一つとして実装する予定となっています。 
  
 __※注意:  
 上記サンプルでUpdate関数内で処理している理由は、Awake関数やSatrt関数で処理を行った場合「制御ノードの子として展開されるPrefabが、実際に実体化している保証がない」ためです__（Unityでの各オブジェクトや各コンポーネントの実行順序の仕様の問題からです）__。__  
