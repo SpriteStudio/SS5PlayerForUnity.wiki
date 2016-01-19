@@ -1,0 +1,40 @@
+本ページでは、「SS5Player for Unity（Ver.1.3.xx）」が各スクリプト（クラス）で提供している、ユーザーが使用可能な関数・変数・プロパティ群について解説を行っています。  
+
+--
+## ▼ご使用の際の諸注意事項について  
+- [UnityやMonoDevelopに対する設定](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9:-Unity%E3%82%84MonoDevelop%E3%81%AB%E5%AF%BE%E3%81%99%E3%82%8B%E8%A8%AD%E5%AE%9A)
+- [制御用GameObject等からのScript_SpriteStudio_PartsRootの取得](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9:-Script_SpriteStudio_PartsRoot%E3%81%AE%E5%8F%96%E5%BE%97)
+- [再生終了や特定フレームの検知](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9:-%E5%86%8D%E7%94%9F%E7%B5%82%E4%BA%86%E3%82%84%E7%89%B9%E5%AE%9A%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%81%AE%E6%A4%9C%E7%9F%A5)
+- [Awake関数とStart関数・Update関数の用途の違い](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9:-Awake%E9%96%A2%E6%95%B0%E3%81%A8Start%E9%96%A2%E6%95%B0%E3%83%BBUpdate%E9%96%A2%E6%95%B0%E3%81%AE%E7%94%A8%E9%80%94%E3%81%AE%E9%81%95%E3%81%84)
+
+--
+## ▼Ver.1.2.xxとの対応クラス概略  
+Ver.1.3.xxではVer.1.2.xxから設計が大きく変更されているため、直接的な互換性はありませんが、大枠下記のようなクラス・構成の対応になっています。  
+- 「Library_SpriteStudio.UtilityMaterial」→「Library_SpriteStudio.Utility.TableMaterial」  
+- 「Script_SpriteStudio_PartsRoot」→「Script_SpriteStudio_Root」  
+- 「Script_SpriteStudio_PartsRoot.ColorBlendOverwrite」→「Library_SpriteStudio.Control.ColorBlendOverwrite」  
+- 「Script_SpriteStudio_PartsNULL」→「Script_SpriteStudio_Root」  
+- 「Script_SpriteStudio_Triangle2」→「Script_SpriteStudio_Root」  
+- 「Script_SpriteStudio_Triangle4」→「Script_SpriteStudio_Root」  
+- 「Script_SpriteStudio_PartsInstance」→「Script_SpriteStudio_Root」  
+
+--
+## ▼各機能提供クラス  
+- アニメーション全体制御: [Script_SpriteStudio_Root](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9:-%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E5%85%A8%E4%BD%93%E5%88%B6%E5%BE%A1)  
+- 関連コンポーネント検索関係: [Library_SpriteStudio.Utility.Parts](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9:-%E6%B1%8E%E7%94%A8%E3%83%A6%E3%83%BC%E3%83%86%E3%82%A3%E3%83%AA%E3%83%86%E3%82%A3)  
+- マテリアルテーブル関係: [Library_SpriteStudio.Utility.TableMaterial](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9:-%E6%B1%8E%E7%94%A8%E3%83%A6%E3%83%BC%E3%83%86%E3%82%A3%E3%83%AA%E3%83%86%E3%82%A3)  
+- 動的オーバーレイカラー関係: [Library_SpriteStudio.Control.ColorBlendOverwrite](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9:-%E6%B1%8E%E7%94%A8%E3%83%A6%E3%83%BC%E3%83%86%E3%82%A3%E3%83%AA%E3%83%86%E3%82%A3)  
+
+--
+### 注意点: 使用を禁止している機能群について
+原則、本リファレンスに記載されている関数・変数・プロパティ以外については、原則として外部からの使用を禁止します（使用した場合の正常動作は保証いたしません他、基本的にはサポートについてもご遠慮ください）。  
+  
+特に、下記の条件にあてはまる関数は使用しないでください。  
+- スコープがpublic以外である（本リファレンスに記載されているものを除く）。
+- 関数の直上に注釈で（doxygen方式での）使用法が記載されていない。
+- 関数の使用法に「Don't use this function.」の記載がある。
+  
+変数・プロパティについても、下記の条件にあてはまるものは使用しないでください。  
+- 「CAUTION!」や「～only」などのアクセスに制限がある内容が注釈で記述がしてある。  
+  
+※できる限り外部から使用不可なものは「protected」「private」などのスコープを使用していますが、一部インスペクタ・インポータとの兼ね合いから「public」で定義されている関数・変数・プロパティが存在しています。そのため「publicスコープであること＝外部から使用可能」ということではありません。    
