@@ -400,7 +400,7 @@ __返値:__
 
 __機能解説:__  
 TableTextureに内包されるIndex番目のテクスチャをDataTextureに差し替えます。  
-Indexは「0 ～ (TextureGetCount() - 1)」の間である必要があり、その範囲外の値を与えると本関数はエラーを返します。  
+Indexは「0 ～ (CountGetTextureTableMaterial() - 1)」の間である必要があり、その範囲外の値を与えると本関数はエラーを返します。  
   
 本関数は、Projectに含まれるマテリアルの元データを書き換えたり、同じマテリアルを使用している他のアニメーションに影響を与えたりしないよう、TableMaterialの該当する箇所のマテリアル（各ターゲット合成方法用の合計4つ）を新規に作成（new）し・TableMaterialの内容を変更します。  
   
