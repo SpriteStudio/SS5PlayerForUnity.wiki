@@ -30,8 +30,8 @@
 --
 #### <a name="View"> 「View (Manager-Draw)」について
 
-「（「Camra2D Pixel」の子にある）View」や「View (Manager-Draw)」は、Ver.1.1.xからあり・Ver.1.2.xまでは「表示範囲を定めるため」のものとして「View3D」の名称で提供されていました。  
-単独でViewを使用する場合のプリセットサンプルは、「Assets/SpriteStudio/Camera/BaseSet_1_3」内「View (Manager-Draw)」です（「Camera2D Pixel」の子の「View」や「View3D」はこのサンプルが元になっています）。  
+「（「Camra2D Pixel」の子にある）View」や「View (Manager-Draw)」は、Ver.1.1.xからあり・Ver.1.2.xまでは「表示範囲を定めるため」のものとして単独では「View3D」のプレハブ名で提供されていました。  
+Ver.1.3.xでの単独でViewを使用する場合のプリセットサンプルは、「Assets/SpriteStudio/Camera/BaseSet_1_3」内「View (Manager-Draw)」です（「Camera2D Pixel」の子の「View」や「View3D」はこのサンプルが元になっています）。  
 
 Ver.1.3.xでは、本「View」の運用上の主目的が若干変わっています。  
 - この「View」とリンクしているSS5Player For Unityのアニメーションオブジェクト群は、実際に描画される時に、この「View」の単位で「メッシュの最適化」が行われる。
