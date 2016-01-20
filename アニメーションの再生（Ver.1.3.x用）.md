@@ -122,57 +122,57 @@ Ver.1.3.x以降の運用では、本Viewを
 	※Unity 上で参照先のイメージを別のイメージへ置き換える場合は、上記4種のマテリアルを一度に入れ替えるようにします。  
 	※スクリプト上からリアルタイムに本テーブルを変更する場合、[スクリプトリファレンス]	(https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)の[Library_SpriteStudio](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9:-%E6%B1%8E%E7%94%A8%E3%83%A6%E3%83%BC%E3%83%86%E3%82%A3%E3%83%AA%E3%83%86%E3%82%A3)・[Script_SpriteStudio_PartsRoot](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9:-%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E5%85%A8%E4%BD%93%E5%88%B6%E5%BE%A1)などをご参照ください。
 
-- Initial/Preview Play Setting内[Hide-Force]  
+- Initial/Preview Play Setting内「Hide-Force」  
 	チェックされていると、そのアニメーションを強制的に非表示状態にします。  
 	「表示しない」だけで、アニメーション管理は動いていることに注意してください。  
 
-- Initial/Preview Play Setting内[Initial Stopping Animation]  
+- Initial/Preview Play Setting内「Initial Stopping Animation」  
 	本チェックをONにしておくと、シーンを再生した時にアニメーションを停止した状態になります。  
 
-- Initial/Preview Play Setting内[Animation Name]  
+- Initial/Preview Play Setting内「Animation Name」  
 	再生するアニメーション名を指定します。  
 	アニメーションが複数含まれる場合は、ここで別のアニメーションを選択し切り替えることができます。
 
-- Initial/Preview Play Setting内[Range Start Label]  
+- Initial/Preview Play Setting内「Range Start Label」  
 	再生するアニメーションの再生範囲の先頭の基準ラベルを選択します。  
 	※「Animation Name」で選択されているアニメーション中にラベルが設定されていると、本項目が現れます。  
 	選択されているアニメーション中にラベルが設定されていない場合、再生範囲の先頭の基準位置は「選択されているアニメーションの先頭」に固定されます。  
 
-- Initial/Preview Play Setting内[Range Start Offset]  
+- Initial/Preview Play Setting内「Range Start Offset」  
 	再生するアニメーションの再生範囲の先頭を「Range Start Label + 本値」の位置にします。  
 	「Range Start Label」のフレーム位置を0とした場合の値になります。  
 	「Range Start Label + 本値」の結果は、「Range Start Label未満のフレーム数になる」「再生範囲の終端位置を超える値」「選択されているアニメーションの終端フレームを超える」ような設定を行うことはできません。  
 
-- Initial/Preview Play Setting内[Range End Label]  
+- Initial/Preview Play Setting内「Range End Label」  
 	再生するアニメーションの再生範囲の終端の基準ラベルを選択します。  
 	※「Animation Name」で選択されているアニメーション中にラベルが設定されていると、本項目が現れます。  
 	選択されているアニメーション中にラベルが設定されていない場合、再生範囲の終端の基準位置は「選択されているアニメーションの終端」に固定されます。  
 
-- Initial/Preview Play Setting内[Range End Offset]  
+- Initial/Preview Play Setting内「Range End Offset」  
 	再生するアニメーションの再生範囲の終端を「Range End Label + 本値」の位置にします。  
 	「Range End Label」のフレーム位置を0とした場合の値になります。  
 	「Range End Label + 本値」の結果は、「Range Start Label未満のフレーム数になる」「再生範囲の終端位置を超える値」「選択されているアニメーションの終端フレームを超える」ような設定を行うことはできません。  
 	
-- Initial/Preview Play Setting内[Initial Start Offset]  
+- Initial/Preview Play Setting内「Initial Start Offset」  
 	再生するアニメーションの「再生開始時」のフレーム位置を設定します。  
 	設定されている再生設定範囲の先頭を0とした場合の値になります。  
 	本値はループ時などには考慮されず、あくまで「再生開始時のフレーム位置」という設定にとどまります。  
 
-- Initial/Preview Play Setting内[Play-Pingpong]  
+- Initial/Preview Play Setting内「Play-Pingpong」  
 	チェックされていると、再生区間を往復（ピンポン）再生します。  
 	チェックされていない場合、再生区間を単方向再生します。  
 
-- Initial/Preview Play Setting内[Rate Time-Progress]  
+- Initial/Preview Play Setting内「Rate Time-Progress」  
 	再生スピードを倍率で指定します。  
 	値は「アニメーションの経過時間に対する係数」であるため、  
 	1.0fで等速・2.0fで倍速・0.5fで半分速になります。  
 	また、マイナスの値を設定すると、逆再生を行います。  
 
-- Initial/Preview Play Setting内[Number of Plays]  
+- Initial/Preview Play Setting内「Number of Plays」  
 	再生回数の指定を行います。  
 	1でループしない（1回のみの再生）・0で無限回数ループになります。  
 
-- Initial/Preview Play Setting内[Reset(Reinitialize)]ボタン  
+- Initial/Preview Play Setting内「Reset(Reinitialize)」ボタン  
 	インポート直後の設定に戻します。  
 
 --
