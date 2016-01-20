@@ -3,11 +3,10 @@
 スクリプトファイル: SpriteStudio/ScriptLibrary/Utility/TableMaterial.cs  
 
 本関数群は、静的（static）関数として提供されているため、（呼出元インスタンスを必要とせず）原則下記の呼び出し方法になります。  
-Library_SpriteStudio.分類名.関数名(....);  
+Library_SpriteStudio.Utility.TableMaterial.関数名(....);  
   
 --
 ## ▼マテリアル関係ユーティリティ関数群
-分類名: Utility.TableMaterial  
   
 本分類内で提供されている関数群は「マテリアルテーブル」の生成や管理が主な役割となっています。  
 特に本関数群で作成した「マテリアルテーブル」は、Script_SpriteStudio_Rootクラスのインスタンス（以降「Rootクラス」と呼称します）のTableMaterialメンバに（マテリアルテーブルの参照を）代入することで、Rootクラスが使用しているマテリアルテーブルを差し替えること等が可能です。  
