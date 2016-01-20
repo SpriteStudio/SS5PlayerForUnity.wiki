@@ -10,6 +10,7 @@
 --
 ## ▼Ver.1.2.xとの対応クラス概略  
 Ver.1.3.xではVer.1.2.xから設計が大きく変更されているため、直接的な互換性はありませんが、大枠下記のようなクラス・構成の対応になっています。  
+※「Ver.1.2.xのクラス名」→「Ver.1.3.xのクラス名」  
 - 「Library_SpriteStudio.UtilityMaterial」→「Library_SpriteStudio.Utility.TableMaterial」  
 - 「Script_SpriteStudio_PartsRoot」→「Script_SpriteStudio_Root」  
 - 「Script_SpriteStudio_PartsRoot.ColorBlendOverwrite」→「Library_SpriteStudio.Control.ColorBlendOverwrite」  
