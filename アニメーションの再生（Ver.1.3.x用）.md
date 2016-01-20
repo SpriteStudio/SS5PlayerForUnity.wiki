@@ -1,9 +1,14 @@
 ## 再生手順
 
 ### シーン(Hierarchy)へ登録する
+インポートしたアニメーションをUnity上で再生するには、下記の作業が必要です。  
+- シーンを作成する
+- [カメラを設置する](#Camera)
+- [Viewを設置する](#View)
+- [アニメーションオブジェクトを設置する](#AnimationObject)
 
 --
-#### カメラの配置
+#### <a name="Camera"> カメラの配置
 
 Assets/SpriteStudio/Cameraの「Camera2D pixel (720p)」「Camera2D pixel (1080p)」をHierarchy 上にドロップしてシーンに登録します。  
 シーンにデフォルトで登録されている Main Camera は通常、本パッケージでは使いませんので、他オブジェクトの表示に使わない場合は削除して頂いて構いません。  
@@ -20,7 +25,7 @@ Assets/SpriteStudio/Cameraの「Camera2D pixel (720p)」「Camera2D pixel (1080p
 この場合、SS5Player for Unityのアニメーションオブジェクトを他の描画オブジェクトとサイズをあわせるために、TransformのScaleを調整してやる必要があります。  
 
 --
-#### 「View (Manager-Draw)」について
+#### <a name="View"> 「View (Manager-Draw)」について
 
 「（「Camra2D Pixel」の子にある）View」や「View (Manager-Draw)」は、Ver.1.1.xからあり・Ver.1.2.xまでは「表示範囲を定めるため」のものとして「View3D」の名称で提供されていました。  
 単独でViewを使用する場合のプリセットサンプルは、「Assets/SpriteStudio/Camera/BaseSet_1_3」内「View (Manager-Draw)」です（「Camera2D Pixel」の子の「View」や「View3D」はこのサンプルが元になっています）。  
@@ -80,7 +85,7 @@ Ver.1.3.x以降の運用では、本Viewを
 	※本項目が設定可能になっているのは、将来的にVer.1.2.xまでの描画順序制御を行わなくてはならない状況が出た時の予備のためで、Ver.1.3.0のリリースからある程度の時間が経過した後で本項目は削除される予定です。  
 
 --
-#### アニメーションの登録と再生
+#### <a name="AnimationObject"> アニメーションの登録と再生
 
 シーンに登録した
 - Camera2Dの子にあるViewの下に、インポートしたアニメーションPrefabをドロップする（Ver.1.2.xまでの方法で、インポートしたアニメーションをすぐに見るような場合にはこの方法が楽です）  
