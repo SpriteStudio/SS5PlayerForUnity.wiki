@@ -70,12 +70,10 @@ Ver.1.3.x以降の運用では、本Viewを
 	※参考  
 	http://docs.unity3d.com/ja/current/Manual/Layers.html （Unityの「レイヤー」の解説）  
 
-- 「"Camera" Setting」
-
+- 「"Camera" Setting」  
 	この中にある「Set "Automatically Finding-Camera"」のボタンを押すと、上記の「Camera」の設定を変更し「None」を設定したのと同じ状態にします（間違って押したりしないよう、階層内にしまいました）。
 
-- 「Renderer Setting」
-
+- 「Renderer Setting」  
 	この機能は「廃止」となりました。  
 	Ver.1.2.xまでと同じ内容を設定できるようにしてありますが、現在機能していません。  
 	※Ver.1.2.xまでは、様々な事情から本機能を使ってレンダリングの際の様々な描画順序を制御していましたが、Ver.1.3.xからはUnityの「カメラのカリングレイヤーやDepth」を使用することで複数のカメラの描画を制御する形に仕様が変更になりました。  
@@ -89,12 +87,10 @@ Ver.1.3.x以降の運用では、本Viewを
 - シーンのツリーの任意の位置にインポートしたアニメーションPrefabをドロップして、インスペクタの「View（Manager-Draw）」にこのオブジェクトを管理するシーン上の「View」をドロップする（Ver.1.3.xからの方法です）  
 
 ことで、アニメーションオブジェクトを描画することが可能です。  
-  
 再生ボタンを押してアニメーションが再生されることを確認してください。  
 
 アニメーションオブジェクトは、原則「SSAEファイル」に対応しており、「1つのSSAEファイルが持っているアニメーション群を内包」しています。  
-アニメーションオブジェクトには「Script_SpriteStudio_Root」というスクリプトコンポーネントがついています。  
-このスクリプトコンポーネントのインスペクタで、アニメーションオブジェクトへの様々な設定が可能です。  
+アニメーションオブジェクトには「Script_SpriteStudio_Root」というスクリプトコンポーネントがついており、インスペクタでアニメーションオブジェクトへの様々な設定が可能です。  
 
 - View (Manager-Draw)  
 	このアニメーションを管理する「View」を設定します。  
@@ -113,10 +109,10 @@ Ver.1.3.x以降の運用では、本Viewを
 	
 	各マテリアルには下記４つのシェーダが割り当てられます。
 	
-	Mix（ミックス）
-	Add（加算）
-	Sub（減算）
-	Mul（乗算）
+	- Mix（ミックス）  
+	- Add（加算）  
+	- Sub（減算）  
+	- Mul（乗算）  
 
 	※Unity 上で参照先のイメージを別のイメージへ置き換える場合は、上記4種のマテリアルを一度に入れ替えるようにします。  
 	※スクリプト上からリアルタイムに本テーブルを変更する場合、[スクリプトリファレンス]	(https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)の[Library_SpriteStudio](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9:-%E6%B1%8E%E7%94%A8%E3%83%A6%E3%83%BC%E3%83%86%E3%82%A3%E3%83%AA%E3%83%86%E3%82%A3)・[Script_SpriteStudio_PartsRoot](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9:-%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E5%85%A8%E4%BD%93%E5%88%B6%E5%BE%A1)などをご参照ください。
