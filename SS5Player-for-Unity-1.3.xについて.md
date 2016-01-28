@@ -35,7 +35,7 @@ __Ver.1.2系を使用している既存プロジェクトへVer.1.3を適用す�
 Unity上のProjectツリーの  
  - Assets/SpriteStudio  
  - Assets/Editor/SpriteStudio  
-
+  
 の内容を消去します。  
 - SS5Player For UnityのVer.1.3をインポートします。  
 - スクリプトのコンパイルエラーを修正します。  
