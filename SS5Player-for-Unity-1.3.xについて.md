@@ -33,9 +33,8 @@ __Ver.1.2系を使用している既存プロジェクトへVer.1.3を適用す�
 既存プロジェクトをVer.1.3に移行する際の基本的な手順は下記になります。  
 - 旧来のSS5Player For Unityのスクリプトを消す  
 Unity上のProjectツリーの  
- - Assets/SpriteStudio  
- - Assets/Editor/SpriteStudio  
-  
+ - Assets/SpriteStudio
+ - Assets/Editor/SpriteStudio
 の内容を消去します。  
 - SS5Player For UnityのVer.1.3をインポートします。  
 - スクリプトのコンパイルエラーを修正します。  
