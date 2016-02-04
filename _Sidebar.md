@@ -2,7 +2,7 @@
 - [ライセンス](https://github.com/SpriteStudio/SS5PlayerForUnity/blob/master/LICENSE)
 
 ### Ver.1.2.x系
-- [1.2系ドキュメント](https://github.com/SpriteStudioArchive?tab=repositories)
+- [1.2系ドキュメントはこちら](https://github.com/SpriteStudioArchive?tab=repositories)
 
 ### Ver.1.3.x以降
 - [v1.3.xについて](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/SS5Player-for-Unity-1.3.x%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
