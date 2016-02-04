@@ -13,7 +13,10 @@
   
 __SS5Player for Unityの本バージョン「Ver.1.3.x」は、先までの「Ver.1.2.x（Ver.1.2系）」とは互換性がありませんので、特に既存プロジェクトへの適用時には注意してください。__  
 本ドキュメントは、原則「Ver.1.3.0」を対象に記載されております。  
-[v1.2系からの移行についてはこちらを参照してください。](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B31.2%E7%B3%BB%E3%81%8B%E3%82%891.3%E7%B3%BB%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+[v1.2系からの移行についてはこちらを参照してください。](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B31.2%E7%B3%BB%E3%81%8B%E3%82%891.3%E7%B3%BB%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)  
+
+V1.2系についてはv1.2ブランチから取得してください。  
+- [1.2系ドキュメントはこちら](https://github.com/SpriteStudioArchive?tab=repositories)
 
 ## bate版について
 
