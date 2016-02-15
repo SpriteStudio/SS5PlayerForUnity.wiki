@@ -219,7 +219,7 @@ SS5Player for Unityでは、インポート時に「Rootパーツの親に空の
 スクリプトからのアニメーションの操作については、「[スクリプトリファレンス](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9-Ver.1.3.x%E7%94%A8)」をご参照ください。
 
 
-## 「エフェクト」の動作について  
+## <a name="AnimationPlay_Effect">「エフェクト」の動作について  
 
 SS5Player For Unity Ver.1.3.xでは、SpriteStudio5.5で追加された「エフェクト」機能をUnity上で再生することが可能です。  
 ただ、その際に注意点が数点ございますので、予めご理解の程お願い致します。  
