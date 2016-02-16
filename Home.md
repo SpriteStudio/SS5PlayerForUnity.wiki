@@ -1,6 +1,6 @@
 ==============================================================================
 
-# SS5Player For Unity　v1.3.0 bata1
+# SS5Player For Unity　v1.3.0 bata2
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
