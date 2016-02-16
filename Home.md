@@ -51,7 +51,7 @@ __Ver.1.2系を使用している既存プロジェクトへVer.1.3を適用す�
 ## <a name="sample">サンプルプログラム
 sample_developブランチ、sample_develop_v1.2ブランチアニメーション制御のサンプルが含まれていますので参考にしてください。  
 
-## ご注意
+## ご注意・プレイヤーの制限
 [こちらを参照してください。](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F)
 
 ## <a name="inquiry">お問い合わせ
