@@ -41,7 +41,7 @@
 - [別アニメーションの付加について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Label-Child)
 
 ### ダウンロード
-- [安定版](https://github.com/SpriteStudio/SS5PlayerForUnity/blob/master/SS5PlayerForUnity_v1.3.0_bata1.unitypackage?raw=true)
+- [安定版](https://github.com/SpriteStudio/SS5PlayerForUnity/blob/master/SS5PlayerForUnity_v1.3.0.unitypackage?raw=true)
 - [最新の開発版](https://github.com/SpriteStudio/SS5PlayerForUnity/archive/develop.zip)
 
 ### [お問い合わせ](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#inquiry)
