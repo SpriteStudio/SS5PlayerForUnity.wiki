@@ -5,7 +5,7 @@
 - [UnityやMonoDevelopに対する設定](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9:-Unity%E3%82%84MonoDevelop%E3%81%AB%E5%AF%BE%E3%81%99%E3%82%8B%E8%A8%AD%E5%AE%9A)
 - [制御用GameObject等からのScript_SpriteStudio_Rootの取得](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9:-Script_SpriteStudio_PartsRoot%E3%81%AE%E5%8F%96%E5%BE%97)
 - [再生終了や特定フレームの検知](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9:-%E5%86%8D%E7%94%9F%E7%B5%82%E4%BA%86%E3%82%84%E7%89%B9%E5%AE%9A%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%81%AE%E6%A4%9C%E7%9F%A5)
-- [Awake関数とStart関数・Update関数の用途の違い](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9:-Awake%E9%96%A2%E6%95%B0%E3%81%A8Start%E9%96%A2%E6%95%B0%E3%83%BBUpdate%E9%96%A2%E6%95%B0%E3%81%AE%E7%94%A8%E9%80%94%E3%81%AE%E9%81%95%E3%81%84)
+- [Awake関数とStart関数・Update関数の用途の違い](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9:-Awake%E9%96%A2%E6%95%B0%E3%81%A8Start%E9%96%A2%E6%95%B0%E3%83%BBUpdate%E9%96%A2%E6%95%B0%E3%81%A7%E3%81%AE%E4%BD%BF%E7%94%A8%E4%B8%8A%E3%81%AE%E6%B3%A8%E6%84%8F%E7%82%B9)
 
 --
 ## ▼Ver.1.2.xとの対応クラス概略  
