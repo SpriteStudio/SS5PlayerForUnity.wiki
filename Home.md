@@ -17,6 +17,7 @@ __SS5Player for Unityの本バージョン「Ver.1.3.x」は、先までの「Ve
 
 v1.2系についてはv1.2ブランチまたはタグから取得してください。  
 [1.2系ドキュメントはこちら](https://github.com/SpriteStudioArchive?tab=repositories)
+[過去のバージョンはこちらから取得できます](https://github.com/SpriteStudio/SS5PlayerForUnity/releases)
 
 ## バージョン1.3.x概要
 
