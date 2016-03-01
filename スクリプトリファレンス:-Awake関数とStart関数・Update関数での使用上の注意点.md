@@ -18,7 +18,7 @@ MonoBehaviourのライフサイクルや各関数の基本的な仕様につい�
 具体的な取得方法については、本リファレンス内「[制御用GameObject等からのScript_SpriteStudio_PartsRootの取得](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9:-Script_SpriteStudio_PartsRoot%E3%81%AE%E5%8F%96%E5%BE%97)」をご参照ください。
 
 ※付記:  
-Unityの各GameObjectは、各GameObjectの実行順序がランダムである場合があります。  
+Unityの各GameObjectは、実行順序がランダムである場合があります。  
 そのため、「親子関係で連結しているから・アルファベット順でソートされて並んでいるから、このオブジェクトは実体化ないし実行されているはず」等の前提で処理を記載することは、思わぬ誤動作を生む場合があることに注意してください。
 
 
