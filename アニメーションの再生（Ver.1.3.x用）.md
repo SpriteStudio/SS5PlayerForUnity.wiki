@@ -221,6 +221,8 @@ SS5Player for Unityでは、インポート時に「Rootパーツの親に空の
 
 ## <a name="AnimationPlay_Effect">「エフェクト」の動作について  
 
+※本項目は、Ver.1.3.xが対象の内容となっており、Ver.1.4.x以降では下記制限がほぼなくなりました。  
+
 SS5Player For Unity Ver.1.3.xでは、SpriteStudio5.5で追加された「エフェクト」機能をUnity上で再生することが可能です。  
 ただ、その際に注意点が数点ございますので、予めご理解の程お願い致します。  
 
