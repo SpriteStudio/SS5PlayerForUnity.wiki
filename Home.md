@@ -15,8 +15,8 @@ __SS5Player for Unityは、「Ver.1.3.0」以降のバージョンは「Ver.1.2.
 本ドキュメントは、原則「Ver.1.4.0」を対象に記載されております。  
 [v1.2系からの移行についてはこちらを参照してください。](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B31.2%E7%B3%BB%E3%81%8B%E3%82%891.3%E7%B3%BB%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)  
 
-v1.3系についてはv1.3ブランチまたはタグから取得してください。  
-v1.2系についてはv1.2ブランチまたはタグから取得してください。  
+v1.3系（最新Ver.1.3.16）についてはv1.3ブランチまたはタグから取得してください。  
+v1.2系（最新Ver.1.2.33）についてはv1.2ブランチまたはタグから取得してください。  
 [1.2系ドキュメントはこちら](https://github.com/SpriteStudioArchive?tab=repositories)  
 [過去のバージョンはこちらから取得できます](https://github.com/SpriteStudio/SS5PlayerForUnity/releases)  
 
