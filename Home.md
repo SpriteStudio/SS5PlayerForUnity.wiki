@@ -1,6 +1,6 @@
 ==============================================================================
 
-# SS5Player For Unity　v1.4.0
+# SS5Player For Unity　v1.4.1
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
