@@ -476,7 +476,7 @@ FlagChangeInstanceにtrueを指定すると、アニメーションが持って�
 FlagChangeEffectにtrueを指定すると、アニメーションが持っている全ての「インスタンス」アニメーションに対してTableMaterialChangeEffectを設定します（「インスタンス」が持つ「エフェクト」以下の階層にも設定します）。  
 ※TableMaterialChangeEffectは、TableMaterialChange/TableMaterialChangeInstanceと異なり、エフェクト機能専用のマテリアルテーブルの形式となりますのでご注意ください。  
   
-本関数は、Vew.1.4.3以降で使用可能です。  
+本関数は、Ver.1.4.3以降で使用可能です。  
 
 --
 ## ▼セルマップ・セル操作関数群  
@@ -501,7 +501,7 @@ __機能解説:__
 FlagConsideringChangedにfalseを設定すると、必ずアニメーションの初期状態（インポート状態で設定されているセルマップ情報）に設定されているセルマップ数を返します（Script_SpriteStudio_Root.DataCellMap.CountGetCellMapと等価です）。  
 一方trueを設定すると、CellMapChange関数を使用して「動的セルマップテーブル変更」が行われている場合には変更されているセルマップテーブルのセルマップ数を返し・変更されていない場合にはfalseと同じ動作をします。  
   
-本関数は、Vew.1.4.3以降で使用可能です。  
+本関数は、Ver.1.4.3以降で使用可能です。  
 
 --
 ### セルマップのインデックス取得  
@@ -523,7 +523,7 @@ Script_SpriteStudio_Root.DataCellMap.IndexGetCellMapと等価です。
 注意点として、CellMapChange関数を使用して「動的セルマップテーブル変更」を行っている場合に、その変更されているもの検索対象ではないということがあります。  
 これは、動的セルマップテーブルのセルマップは、原則的に名称を持っていないために、名称による特定が行えないためです。  
   
-本関数は、Vew.1.4.3以降で使用可能です。  
+本関数は、Ver.1.4.3以降で使用可能です。  
 
 --
 ### セルマップが持つセル数の取得  
@@ -546,7 +546,7 @@ __機能解説:__
 FlagConsideringChangedにfalseを設定すると、必ずアニメーションの初期状態（インポート状態で設定されているセルマップ情報）に設定されているセルマップの持つセル数を返します。  
 一方trueを設定すると、CellMapChange関数を使用して「動的セルマップテーブル変更」が行われている場合には変更されているセルマップテーブルのセルマップが持つセル数を返し・変更されていない場合にはfalseと同じ動作をします。  
   
-本関数は、Vew.1.4.3以降で使用可能です。  
+本関数は、Ver.1.4.3以降で使用可能です。  
  
 --
 ### セルのインデックスの取得  
@@ -572,7 +572,7 @@ FlagConsideringChangedにfalseを設定すると、必ずアニメーション�
 一方trueを設定すると、CellMapChange関数を使用して「動的セルマップテーブル変更」が行われている場合には変更されているセルマップテーブルのセルマップが持つセルを検索し・変更されていない場合にはfalseと同じ動作をします。  
 動的セルマップテーブルを検索した際の注意点として、動的セルマップテーブルに定義されるセルの名前が設定されていない（nullもしくは空文字）場合には、検索対象から除外されます（検索に引っかかりません）。  
   
-本関数は、Vew.1.4.3以降で使用可能です。  
+本関数は、Ver.1.4.3以降で使用可能です。  
  
 --
 ### パーツの参照セルの変更（動的セル変更機能）  
@@ -601,10 +601,50 @@ FlagIgnoreAttributeCellにtrueを設定すると、当該パーツのアニメ�
 IndexCellMapとIndexCellは「動的セルマップテーブル変更」機能を併用している場合、変更後のセルマップテーブルが対象になります。  
   
 この関数で指定したパーツのセルを正常に入れ替えるためには、下記の条件を最低限満たす必要があります。  
-- SS5Player for UnityがVew.1.4.3以降であること。  
+- SS5Player for UnityがVer.1.4.3以降であること。  
 - IDPartsで与えるパーツは、正しく「通常」パーツ（スプライトパーツ）であること。  
 - IndexCellMap/IndexCellで指定されるセルマップとセルが有効なものであること。  
 - 本関数の実行タイミングで、指定するアニメーションが正常に初期化された状態であること（スクリプトやGameObjectの実行順序で、本関数の実行がScript_SpriteStudio_Rootを持つGameObjectのStart関数の実行後でない場合、本関数は正常に動作しません。特にinstantiate直後などのタイミングはご注意ください）。  
+  
+--
+### セルマップテーブルの変更（動的セルマップテーブル変更機能）  
+public bool CellMapChange(  
+    　　Library_SpriteStudio.Control.CellChange[][] InstanceTableCellChange,  
+    　　bool FlagChangeInstance = false,  
+    　　Library_SpriteStudio.Control.CellChange[][] InstanceTableCellChangeInstance = null,  
+    　　bool FlagChangeEffect = false,  
+    　　Library_SpriteStudio.Control.CellChange[][] InstanceTableCellChangeEffect = null  
+    　　)  
+
+__引数:__
+- InstanceTableCellChange: セルマップテーブル  
+- FlagChangeInstance : 「インスタンス」のセルマップテーブルを変更するか？（true:変更する/false:変更しない）  
+- InstanceTableCellChangeInstance : 「インスタンス」用セルマップテーブル  
+- FlagChangeEffect : 「エフェクト」のセルマップテーブルを変更するか？（true:変更する/false:変更しない）  
+- InstanceTableCellChangeEffect : 「エフェクト」用セルマップテーブル  
+
+__返値:__
+- true...成功 / false...失敗（エラー）  
+  
+__機能解説:__  
+現在のアニメーションの指定パーツで使用しているセルマップを変更します。  
+  
+動的セル変更（CellChange）と異なるのは、パーツ単位（アニメーションの一部）ではなく、「そのアニメーションが使用しているセルマップを全て入れ替える」という点です。  
+  
+InstanceTableCellChange/InstanceTableCellChangeInstance/InstanceTableCellChangeEffectは[セルマップ数][各セルマップのセル数]のジャグ配列で、アニメーションが使用しているセル分の情報を不足なく内包（最低限、Script_SpriteStudio_Root.DataCellMapが持つセルマップ数・各セルマップのセル数分の情報を保持）している必要があります。 
+様々な用途の点から、インスタンスとエフェクト用に別個設定ができるようになっていますが、下位のそれらのデータを一斉に入れ替える場合、これらの値は同じ値（ジャグ配列への参照）で構いません。  
+これらの値にnullを与えると、アニメーションに元々設定されていたセルマップ（Script_SpriteStudio_Root.DataCellMap）の情報を使用する設定に戻ります。  
+  
+Library_SpriteStudio.Control.CellChangeの内容はそれぞれ下記の意味を持ちます。  
+- IndexTexture : 参照するマテリアルテーブル中のテクスチャ番号。  
+- DataCellMap : セルマップ情報への参照。動的に生成する場合セルマップ名は定義する必要はありません。  
+- DataCell : セル情報への参照。動的に生成する場合でセル名での検索を行わない場合、セル名は定義する必要はありません。  
+基本的に、マテリアルテーブル上のIndexTextureの番号のテクスチャ上の、DataCellで指定される領域がパーツとして使用されます（DataCellの内包するRectangle・Pivotの情報の単位は「ピクセル」です）。  
+DataCellMapの情報は、IndexTextureで示されているテクスチャがどのような外形（テクスチャサイズ）をしているのか？が必要情報となります。DataCellMap.ListCellと.Nameについては、現在無視されます（値は双方nullのままで構いません）。  
+また、このテーブルの構築次第では、他のセルマップの持つセル情報群を適用したり・異なるSSPJに含まれているテクスチャなどをランタイムで利用できるようになります。  
+ただし、その場合、マテリアルテーブルの変更も併用する必要がある他、ドローコールの増大やドローコールの最適化の阻害・別途に追加で使用するテクスチャなどのリソースの別途管理なども必要になります点については、ご留意ください。
+
+本関数は、Ver.1.4.3以降で使用可能です。  
   
 --
 ## ▼動的オーバーレイ色制御関数群
