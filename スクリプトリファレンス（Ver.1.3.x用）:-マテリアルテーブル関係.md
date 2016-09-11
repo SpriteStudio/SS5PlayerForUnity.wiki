@@ -123,7 +123,7 @@ IndexTextureに負数を与えた場合、本関数はエラーを返します�
 - Mt[Rv + (int)Library_SpriteStudio.KindColorOperationEffect.MIX]  
     　　　　ターゲットへの合成方法が「通常（MIX）」時に使用されるマテリアル  
 - Mt[Rv + (int)Library_SpriteStudio.KindColorOperationEffect.ADD]  
-    　　　　ターゲットへの合成方法が「加算:プリマルチプライドアルファ（ADD）」時に使用されるマテリアル  
+    　　　　ターゲットへの合成方法が「加算:プリマルチプライド（ADD）」時に使用されるマテリアル  
 - Mt[Rv + (int)Library_SpriteStudio.KindColorOperationEffect.ADD2]  
     　　　　ターゲットへの合成方法が「加算:ストレート（ADD2）」時に使用されるマテリアル  
   
