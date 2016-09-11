@@ -475,7 +475,116 @@ TableMaterialChangeにnullを設定すると、マテリアルテーブルの変
 FlagChangeInstanceにtrueを指定すると、アニメーションが持っている全ての「インスタンス」アニメーションに対してTableMaterialChangeInstanceを設定します（「インスタンス」が持つ「インスタンス」以下の階層にも設定します）。  
 FlagChangeEffectにtrueを指定すると、アニメーションが持っている全ての「インスタンス」アニメーションに対してTableMaterialChangeEffectを設定します（「インスタンス」が持つ「エフェクト」以下の階層にも設定します）。  
 ※TableMaterialChangeEffectは、TableMaterialChange/TableMaterialChangeInstanceと異なり、エフェクト機能専用のマテリアルテーブルの形式となりますのでご注意ください。  
+
+--
+## ▼セルマップ・セル操作関数群  
+Rootクラスが管理しているセルマップの基本情報を取得したり、実行時にアニメーションが参照しているセルマップやセルの情報を差し替えたりする（動的セル変更・動的セルマップテーブル変更）ための関数群は、下記のものが提供されています。  
+
+--
+### セルマップ数の取得  
+public int CountGetCellMap(  
+    　　　　　　　　　　　　　bool FlagConsideringChanged=false  
+    　　　　　　　　　　　　　)  
+
+__引数:__
+- FlagConsideringChanged: セルマップテーブル変更を考慮するか？（true: 考慮する/false: 考慮しない）  
+
+__返値:__
+- アニメーションが使用しているセルマップ数  
+-1 ... 失敗（エラー）  
   
+__機能解説:__  
+現在のアニメーションが参照しているセルマップ数を取得します。  
+  
+FlagConsideringChangedにfalseを設定すると、必ずアニメーションの初期状態（インポート状態で設定されているセルマップ情報）に設定されているセルマップ数を返します（Script_SpriteStudio_Root.DataCellMap.CountGetCellMapと等価です）。  
+一方trueを設定すると、CellMapChange関数を使用して「動的セルマップテーブル変更」が行われている場合には変更されているセルマップテーブルのセルマップ数を返し・変更されていない場合にはfalseと同じ動作をします。  
+
+--
+### セルマップのインデックス取得  
+public int IndexGetCellMap(  
+    　　　　　　　　　　　　　string Name  
+    　　　　　　　　　　　　　)  
+
+__引数:__
+- Name: インデックスを取得するセルマップの名前  
+
+__返値:__
+- セルマップのインデックス  
+-1 ... 失敗（エラー）  
+  
+__機能解説:__  
+現在のアニメーションが参照しているセルマップの中から、インデックスで指定されたセルマップが持っているセル数を取得します。  
+  
+Script_SpriteStudio_Root.DataCellMap.IndexGetCellMapと等価です。  
+注意点として、CellMapChange関数を使用して「動的セルマップテーブル変更」を行っている場合に、その変更されているもの検索対象ではないということがあります。  
+これは、動的セルマップテーブルのセルマップは、原則的に名称を持っていないために、名称による特定が行えないためです。  
+
+--
+### セルマップが持つセル数の取得  
+public int CountGetCell(  
+    　　　　　　　　　　　　　int IndexCellMap,  
+    　　　　　　　　　　　　　bool FlagConsideringChanged=false  
+    　　　　　　　　　　　　　)  
+
+__引数:__
+- IndexCellMap: セルマップのインデックス  
+- FlagConsideringChanged: セルマップテーブル変更を考慮するか？（true: 考慮する/false: 考慮しない）  
+
+__返値:__
+- セルマップが持つセル数  
+-1 ... 失敗（エラー）  
+  
+__機能解説:__  
+現在のアニメーションが参照しているセルマップの中から、インデックスで指定されたセルマップが持つセル数を取得します。  
+  
+FlagConsideringChangedにfalseを設定すると、必ずアニメーションの初期状態（インポート状態で設定されているセルマップ情報）に設定されているセルマップの持つセル数を返します。  
+一方trueを設定すると、CellMapChange関数を使用して「動的セルマップテーブル変更」が行われている場合には変更されているセルマップテーブルのセルマップが持つセル数を返し・変更されていない場合にはfalseと同じ動作をします。  
+ 
+--
+### セルのインデックスの取得  
+public int IndexGetCell(  
+    　　　　　　　　　　　　　int IndexCellMap,  
+    　　　　　　　　　　　　　string NameCell,  
+    　　　　　　　　　　　　　bool FlagConsideringChanged=false  
+    　　　　　　　　　　　　　)  
+
+__引数:__
+- IndexCellMap: セルマップのインデックス  
+- NameCell: セルの名称  
+- FlagConsideringChanged: セルマップテーブル変更を考慮するか？（true: 考慮する/false: 考慮しない）  
+
+__返値:__
+- セルマップが持つセル数  
+-1 ... 失敗（エラー）  
+  
+__機能解説:__  
+現在のアニメーションが参照しているセルマップの中から、インデックスで指定されたセルマップが持つセルの中からNameCellの名前のセルのインデックスを取得します。  
+  
+FlagConsideringChangedにfalseを設定すると、必ずアニメーションの初期状態（インポート状態で設定されているセルマップ情報）に設定されているセルマップの持つセルを検索します。  
+一方trueを設定すると、CellMapChange関数を使用して「動的セルマップテーブル変更」が行われている場合には変更されているセルマップテーブルのセルマップが持つセルを検索し・変更されていない場合にはfalseと同じ動作をします。  
+動的セルマップテーブルを検索した際の注意点として、動的セルマップテーブルに定義されるセルの名前が設定されていない（nullもしくは空文字）場合には、検索対象から除外されます（検索に引っかかりません）。  
+ 
+--
+### セルマップが持つセル数の取得  
+public int CountGetCell(  
+    　　　　　　　　　　　　　int IndexCellMap,  
+    　　　　　　　　　　　　　bool FlagConsideringChanged=false  
+    　　　　　　　　　　　　　)  
+
+__引数:__
+- IndexCellMap: セルマップのインデックス  
+- FlagConsideringChanged: セルマップテーブル変更を考慮するか？（true: 考慮する/false: 考慮しない）  
+
+__返値:__
+- セルマップが持つセル数  
+-1 ... 失敗（エラー）  
+  
+__機能解説:__  
+現在のアニメーションが参照しているセルマップの中から、インデックスで指定されたセルマップが持つセル数を取得します。  
+  
+FlagConsideringChangedにfalseを設定すると、必ずアニメーションの初期状態（インポート状態で設定されているセルマップ情報）に設定されているセルマップの持つセル数を返します。  
+一方trueを設定すると、CellMapChange関数を使用して「動的セルマップテーブル変更」が行われている場合には変更されているセルマップテーブルのセルマップが持つセル数を返し・変更されていない場合にはfalseと同じ動作をします。  
+ 
 --
 ## ▼動的オーバーレイ色制御関数群
 動的オーバーレイ色とは、OPTPiX SpriteStudio(5)の「カラーブレンド」をスクリプト側から乗っ取り・動的にオーバーレイ色を変更することができる機能です。  
