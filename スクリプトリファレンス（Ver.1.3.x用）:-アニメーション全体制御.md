@@ -631,7 +631,7 @@ __機能解説:__
   
 動的セル変更（CellChange）と異なるのは、パーツ単位（アニメーションの一部）ではなく、「そのアニメーションが使用しているセルマップを全て入れ替える」という点です。  
   
-InstanceTableCellChange/InstanceTableCellChangeInstance/InstanceTableCellChangeEffectは[セルマップ数][各セルマップのセル数]のジャグ配列で、アニメーションが使用しているセル分の情報を不足なく内包（最低限、Script_SpriteStudio_Root.DataCellMapが持つセルマップ数・各セルマップのセル数分の情報を保持）している必要があります。 
+InstanceTableCellChange/InstanceTableCellChangeInstance/InstanceTableCellChangeEffectは[セルマップ数][各セルマップのセル数]のジャグ配列で、アニメーションが使用しているセル分の情報を不足なく内包（最低限、Script_SpriteStudio_Root.DataCellMapが持つセルマップ数・各セルマップのセル数分の情報を保持）している必要があります。  
 様々な用途の点から、インスタンスとエフェクト用に別個設定ができるようになっていますが、下位のそれらのデータを一斉に入れ替える場合、これらの値は同じ値（ジャグ配列への参照）で構いません。  
 これらの値にnullを与えると、アニメーションに元々設定されていたセルマップ（Script_SpriteStudio_Root.DataCellMap）の情報を使用する設定に戻ります。  
   
