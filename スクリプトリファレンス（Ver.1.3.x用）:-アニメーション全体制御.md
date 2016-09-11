@@ -472,8 +472,8 @@ __返値:__
 __機能解説:__  
 現状使用しているマテリアルテーブルを、新しくTableMaterialChangeに変更します。  
 TableMaterialChangeにnullを設定すると、マテリアルテーブルの変更を行いません。  
-FlagChangeInstanceにtrueを指定すると、アニメーションが持っている全ての「インスタンス」アニメーションに対してTableMaterialChangeInstanceを設定します（孫以降の階層にも設定します）。  
-FlagChangeEffectにtrueを指定すると、アニメーションが持っている全ての「インスタンス」アニメーションに対してTableMaterialChangeEffectを設定します（孫以降の階層にも設定します）。  
+FlagChangeInstanceにtrueを指定すると、アニメーションが持っている全ての「インスタンス」アニメーションに対してTableMaterialChangeInstanceを設定します（「インスタンス」が持つ「インスタンス」以下の階層にも設定します）。  
+FlagChangeEffectにtrueを指定すると、アニメーションが持っている全ての「インスタンス」アニメーションに対してTableMaterialChangeEffectを設定します（「インスタンス」が持つ「エフェクト」以下の階層にも設定します）。  
 ※TableMaterialChangeEffectは、TableMaterialChange/TableMaterialChangeInstanceと異なり、エフェクト機能専用のマテリアルテーブルの形式となりますのでご注意ください。  
   
 --
