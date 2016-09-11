@@ -15,7 +15,12 @@ Library_SpriteStudio.Utility.TableMaterial.関数名(....);
 
 --
 ### マテリアルテーブルの作成  
+・通常アニメーション用  
 public static Material[] Create(  
+    　　　　　　　　　　　　　Texture2D[] TableDataTexture  
+    　　　　　　　　　　　　　)  
+・エフェクトアニメーション用  
+public static Material[] CreateEffect(  
     　　　　　　　　　　　　　Texture2D[] TableDataTexture  
     　　　　　　　　　　　　　)  
   
@@ -36,6 +41,7 @@ TableDataTextureにnullを与えたり・TableDataTextureの配列長が0であ�
 
 --
 ### マテリアルテーブルの複製  
+・通常アニメーション/エフェクトアニメーション共用  
 public static Material[] Copy(  
     　　　　　　　　　　　　　Material[] TableDataMaterial  
     　　　　　　　　　　　　　)  
@@ -57,7 +63,12 @@ TableDataMaterialにnullを与えたり・TableDataMaterialの配列長が0で�
 
 --
 ### マテリアルテーブ中に格納可能なテクスチャ数の取得  
+・通常アニメーション用  
 public static int CountGetTexture(  
+    　　　　　　　　　　　　　Material[] TableDataMaterial  
+    　　　　　　　　　　　　　)  
+・エフェクトアニメーション用  
+public static int CountGetTextureEffect(  
     　　　　　　　　　　　　　Material[] TableDataMaterial  
     　　　　　　　　　　　　　)  
   
@@ -76,7 +87,12 @@ TableDataMaterialにnullを与えたり・TableDataMaterialの配列長が0で�
 
 --
 ### マテリアルテーブルの格納先頭インデックスの取得  
+・通常アニメーション用  
 public static int IndexGetMaterial(  
+    　　　　　　　　　　　　　int IndexTexture  
+    　　　　　　　　　　　　　)  
+・エフェクトアニメーション用  
+public static int IndexGetMaterialEffect(  
     　　　　　　　　　　　　　int IndexTexture  
     　　　　　　　　　　　　　)  
   
@@ -93,6 +109,7 @@ IndexTextureは、「マテリアルテーブル中に定義されている、�
 IndexTextureに負数を与えた場合、本関数はエラーを返します。  
   
 本関数の返値を基準に下記の方法でテクスチャに対応した各個別のマテリアルのインスタンスにアクセス可能です（マテリアルテーブルを「Mt」・本関数の返値を「Rv」として記載してあります）。  
+・通常アニメーション用  
 - Mt[Rv + (int)Library_SpriteStudio.KindColorOperation.MIX]  
     　　　　ターゲットへの合成方法が「通常（MIX）」時に使用されるマテリアル  
 - Mt[Rv + (int)Library_SpriteStudio.KindColorOperation.ADD]  
@@ -102,11 +119,26 @@ IndexTextureに負数を与えた場合、本関数はエラーを返します�
 - Mt[Rv + (int)Library_SpriteStudio.KindColorOperation.MUL]  
     　　　　ターゲットへの合成方法が「乗算（MUL）」時に使用されるマテリアル  
   
+・エフェクトアニメーション用  
+- Mt[Rv + (int)Library_SpriteStudio.KindColorOperationEffect.MIX]  
+    　　　　ターゲットへの合成方法が「通常（MIX）」時に使用されるマテリアル  
+- Mt[Rv + (int)Library_SpriteStudio.KindColorOperationEffect.ADD]  
+    　　　　ターゲットへの合成方法が「加算:プリマルチプライドアルファ（ADD）」時に使用されるマテリアル  
+- Mt[Rv + (int)Library_SpriteStudio.KindColorOperationEffect.ADD2]  
+    　　　　ターゲットへの合成方法が「加算:ストレート（ADD2）」時に使用されるマテリアル  
+  
 注意点として、本関数は実際に格納対象となるマテリアルテーブルの長さを考慮していませんので、格納（ないし変更）先のマテリアルテーブルが格納可能な最大テクスチャ数を（CountGetTexture関数で）事前にチェックしておくことを推奨いたします。  
 
 --
 ### マテリアルテーブル中の1つのテクスチャの差し替え  
+・通常アニメーション用  
 public static bool TextureChange(  
+    　　　　　　　　　　　　　int Index,  
+    　　　　　　　　　　　　　Texture2D DataTexture,  
+    　　　　　　　　　　　　　Material[] TableDataMaterial  
+    　　　　　　　　　　　　　)  
+・エフェクトアニメーション用  
+public static bool TextureChangeEffect(  
     　　　　　　　　　　　　　int Index,  
     　　　　　　　　　　　　　Texture2D DataTexture,  
     　　　　　　　　　　　　　Material[] TableDataMaterial  
@@ -129,7 +161,13 @@ Rootクラスのテクスチャを直接変更する場合、Rootクラスの（
 
 --
 ### マテリアルテーブル中の複数テクスチャの差し替え  
+・通常アニメーション用  
 public static bool TextureChange(  
+    　　　　　　　　　　　　　Texture2D[] TableDataTexture,  
+    　　　　　　　　　　　　　Material[] TableDataMaterial  
+    　　　　　　　　　　　　　)  
+・エフェクトアニメーション用  
+public static bool TextureChangeEffect(  
     　　　　　　　　　　　　　Texture2D[] TableDataTexture,  
     　　　　　　　　　　　　　Material[] TableDataMaterial  
     　　　　　　　　　　　　　)  
@@ -170,7 +208,7 @@ Mt[2]: テクスチャ1番・ターゲット合成「通常（MIX）」用
 Mt[3]: テクスチャ1番・ターゲット合成「加算:プリマルチプライドアルファ（ADD）」用  
 Mt[4]: テクスチャ1番・ターゲット合成「加算:ストレート（ADD2）」用  
 ……  
-※上記は、格納順序が解りやすいように配列の添字を直値で記載していますが、（今後格納順列などが変わる可能性が0ではないため）直接アクセスする場合にはIndexGetMaterial関数の解説にあるように「基準位置 + (int)Library_SpriteStudio.KindColorOperation.XXX」で位置を特定していただくことを推奨いたします。  
+※上記は、格納順序が解りやすいように配列の添字を直値で記載していますが、（今後格納順列などが変わる可能性が0ではないため）直接アクセスする場合にはIndexGetMaterial/IndexGetMaterialEffect関数の解説にあるように「基準位置 + (int)Library_SpriteStudio.KindColorOperation.XXX」・エフェクト用は「基準位置 + (int)Library_SpriteStudio.KindColorOperationEffect.XXX」……で位置を特定していただくことを推奨いたします。  
   
 マテリアルテーブルは、上記のように「テクスチャと使用するシェーダの組み合わせ」が全て定義されていますが、「定義されている全てのマテリアルが描画に使用されるわけではない」ことに注意してください（この中からアニメーションの各クラスで使用されているマテリアルが抽出されて描画に使用されます）。  
   
