@@ -374,6 +374,7 @@ public Material[] TableMaterial
 __機能解説:__  
 アニメーションで使用しているマテリアルテーブル（の参照）です。  
 本値を代入・取得することで、マテリアルテーブルを入れ替えたりすることが可能です。  
+  
 ※Ver.1.4.3以降では、マテリアルテーブルの変更時には「TableMaterialChange」関数を使用することを推奨しています（本値のみの変更ではアニメーション中で使用している「インスタンス」「エフェクト」などに対してテーブルの変更を影響させることができません）。
   
 本マテリアルテーブルと称される「マテリアルの参照の配列」自体は、本クラスのインスタンス毎で持っていますので、本配列の内容（マテリアルの参照値）を書き換えたりしても影響は「単一のインスタンス」の範囲となりますが、本配列に定義されている参照の実体（マテリアルそのもの）を操作してしまうと、対象がProjectなどに格納されていたり・複数のインスタンスで共有されている場合複数のインスタンスに影響が及びますので注意してください。
@@ -451,11 +452,11 @@ Indexは「0 ～ (CountGetTextureTableMaterial() - 1)」の間である必要が
 --
 ### マテリアルテーブルの変更  
 public bool TableMaterialChange(  
-    　　　　　　　　　　　　　Material[] TableMaterialChange,
-    　　　　　　　　　　　　　bool FlagChangeInstance = false,
-    　　　　　　　　　　　　　Material[] TableMaterialChangeInstance = null,
-    　　　　　　　　　　　　　bool FlagChangeEffect = false,
-    　　　　　　　　　　　　　Material[] TableMaterialChangeEffect = null
+    　　　　　　　　　　　　　Material[] TableMaterialChange,  
+    　　　　　　　　　　　　　bool FlagChangeInstance = false,  
+    　　　　　　　　　　　　　Material[] TableMaterialChangeInstance = null,  
+    　　　　　　　　　　　　　bool FlagChangeEffect = false,  
+    　　　　　　　　　　　　　Material[] TableMaterialChangeEffect = null  
     　　　　　　　　　　　　　)  
   
 __引数:__
