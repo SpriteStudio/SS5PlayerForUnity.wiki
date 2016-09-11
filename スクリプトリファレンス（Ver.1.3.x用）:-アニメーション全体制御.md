@@ -374,6 +374,7 @@ public Material[] TableMaterial
 __機能解説:__  
 アニメーションで使用しているマテリアルテーブル（の参照）です。  
 本値を代入・取得することで、マテリアルテーブルを入れ替えたりすることが可能です。  
+※Ver.1.4.3以降では、マテリアルテーブルの変更時には「TableMaterialChange」関数を使用することを推奨しています（本値のみの変更ではアニメーション中で使用している「インスタンス」「エフェクト」などに対してテーブルの変更を影響させることができません）。
   
 本マテリアルテーブルと称される「マテリアルの参照の配列」自体は、本クラスのインスタンス毎で持っていますので、本配列の内容（マテリアルの参照値）を書き換えたりしても影響は「単一のインスタンス」の範囲となりますが、本配列に定義されている参照の実体（マテリアルそのもの）を操作してしまうと、対象がProjectなどに格納されていたり・複数のインスタンスで共有されている場合複数のインスタンスに影響が及びますので注意してください。
 また、マテリアルテーブルには格納規則やドローコール最適化機能などとの関連が存在しますので、操作する際には注意が必要です。  
@@ -447,6 +448,33 @@ Indexは「0 ～ (CountGetTextureTableMaterial() - 1)」の間である必要が
 そのため、複数の本クラスのインスタンスに同じテクスチャを差替指定を行っても「同じ内容の別のマテリアル」が適用されてしまうため、「ドローコール最適化の阻害」が起こる可能性があります。  
 その対策については、Libray_SpriteStudio.Utility.TableMaterialの解説の「付記: ドローコール最適化の阻害について」などをご参照ください。  
 
+--
+### マテリアルテーブルの変更  
+public bool TableMaterialChange(  
+    　　　　　　　　　　　　　Material[] TableMaterialChange,
+    　　　　　　　　　　　　　bool FlagChangeInstance = false,
+    　　　　　　　　　　　　　Material[] TableMaterialChangeInstance = null,
+    　　　　　　　　　　　　　bool FlagChangeEffect = false,
+    　　　　　　　　　　　　　Material[] TableMaterialChangeEffect = null
+    　　　　　　　　　　　　　)  
+  
+__引数:__
+- TableMaterialChange: 適用するマテリアルテーブル  
+- FlagChangeInstance : 「インスタンス」アニメーションに変更を行うか（true: 行う/false: 行わない）  
+- TableMaterialChangeInstance : 「インスタンス」アニメーションに適用するマテリアルテーブル  
+- FlagChangeEffect : 「エフェクト」アニメーションに変更を行うか（true: 行う/false: 行わない）  
+- TableMaterialChangeEffect : 「エフェクト」アニメーションに適用するマテリアルテーブル  
+
+__返値:__
+- true...成功 / false...失敗（エラー）  
+
+__機能解説:__  
+現状使用しているマテリアルテーブルを、新しくTableMaterialChangeに変更します。  
+TableMaterialChangeにnullを設定すると、マテリアルテーブルの変更を行いません。  
+FlagChangeInstanceにtrueを指定すると、アニメーションが持っている全ての「インスタンス」アニメーションに対してTableMaterialChangeInstanceを設定します（孫以降の階層にも設定します）。  
+FlagChangeEffectにtrueを指定すると、アニメーションが持っている全ての「インスタンス」アニメーションに対してTableMaterialChangeEffectを設定します（孫以降の階層にも設定します）。  
+※TableMaterialChangeEffectは、TableMaterialChange/TableMaterialChangeInstanceと異なり、エフェクト機能専用のマテリアルテーブルの形式となりますのでご注意ください。  
+  
 --
 ## ▼動的オーバーレイ色制御関数群
 動的オーバーレイ色とは、OPTPiX SpriteStudio(5)の「カラーブレンド」をスクリプト側から乗っ取り・動的にオーバーレイ色を変更することができる機能です。  
