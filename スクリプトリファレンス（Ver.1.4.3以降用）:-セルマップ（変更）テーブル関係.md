@@ -3,7 +3,7 @@
 スクリプトファイル: SpriteStudio/ScriptLibrary/Utility/TableCellChange.cs  
 
 本関数群は、静的（static）関数として提供されているため、（呼出元インスタンスを必要とせず）原則下記の呼び出し方法になります。  
-Library_SpriteStudio.Utility.TableMaterial.関数名(....);  
+Library_SpriteStudio.Utility.TableCellChange.関数名(....);  
   
 --
 ## ▼セルマップテーブル関係ユーティリティ関数群
@@ -44,7 +44,7 @@ __機能解説:__
 IndexTexture : 使用するテクスチャのインデックス（元になっているセルマップ群のセルマップのインデックスと同値になります）  
 DataCellMap : 元になっているセルマップ群のセルマップデータへの参照  
 DataCell : 元になっているセルマップ群のセルデータへの参照  
-使用するメモリ量は、Copy関数・CopyFull関数と比べて最小で済みますが、上記の値のIndexTexture以外の値（DataCellMapやDataCellの各メンバ）を書き変えてしまうと、元のセルマップ群の情報を書き変えてしまうので注意してください。  
+使用するメモリ量はCopy関数・CopyFull関数と比べて最小で済みますが、上記の値のIndexTexture以外の値（DataCellMapやDataCellの各メンバ）を書き変えてしまうと、元のセルマップ群の情報を書き変えてしまうので注意してください。  
 ※DataCellMapとDataCell自体はそれぞれLibrary_SpriteStudio.Data.CellMapとLibrary_SpriteStudio.Data.Cellクラスへの参照なので、変更しても問題はありません。  
 
 --
@@ -78,9 +78,43 @@ __機能解説:__
 IndexTexture : 使用するテクスチャのインデックス（元になっているセルマップ群のセルマップのインデックスと同値になります）  
 DataCellMap : 元になっているセルマップ群のセルマップデータの内容を複製した情報  
 DataCell : 元になっているセルマップ群のセルデータへの参照  
-使用するメモリ量は、Create関数とCopyFull関数の中間で、上記の値の内DataCellの持つメンバの値をを書き変えてしまうと、元のセルマップ群の情報を書き変えてしまうので注意してください。  
+使用するメモリ量はCreate関数とCopyFull関数の中間で、上記の値の内DataCellの持つメンバの値をを書き変えてしまうと、元のセルマップ群の情報を書き変えてしまうので注意してください。  
 ※DataCell自体はLibrary_SpriteStudio.Data.Cellクラスへの参照なので、変更しても問題はありません。  
 
+--
+### セルマップ（変換）テーブルの作成（全コピー）  
+public static Library_SpriteStudio.Control.CellChange[][] CopyFull(  
+    　　　　　　　　　　　　　Library_SpriteStudio.Script.Root InstanceRoot
+    　　　　　　　　　　　　　)  
+public static Library_SpriteStudio.Control.CellChange[][] CopyFull(  
+    　　　　　　　　　　　　　Library_SpriteStudio.Data.CellMap[] ListCellMap  
+    　　　　　　　　　　　　　)  
+  
+__引数:__
+- InstanceRoot: 元になるセルマップ群を持っているアニメーション  
+- ListCellMap: 元になるセルマップ群  
+
+__返値:__
+- 生成されたセルマップ（変換）テーブル（の参照）  
+null ... 失敗（エラー）  
+
+__機能解説:__  
+この上記の2関数は、引数が異なるだけで、同じ役割をします。  
+※「CopyFull(InstanceRoot)」は「CopyFull(InstanceRoot.DataCellMap.ListDataCellMap)」と等価です。  
+  
+指定されたセルマップ群（もしくはアニメーションが元々持っているセルマップ群）を元に、そのセルマップ群と同じ働きをするセルマップ（変更）テーブルを作成します。  
+※つまり、本関数で作成されたセルマップテーブルを、そのまま（例えば）InstanceRoot.CellMapChange関数に与えても、表示されるアニメーションの動作結果は変わりません。  
+  
+主に、元にあるセルマップ群を元にして、一部だけデータを書き変えたりしたい場合などに使用します。  
+  
+作成されるセルマップ（変更）テーブルは、[セルデータ群の持つセルマップ数][各セルマップの持つセル数]のジャグ配列となっています。  
+似たような機能を持っているCreate関数・Copy関数とは、本関数の返すテーブルは返ってくる配列の要素「Library_SpriteStudio.Data.CellMap」構造体の各メンバに入る値の特性が異なります。  
+IndexTexture : 使用するテクスチャのインデックス（元になっているセルマップ群のセルマップのインデックスと同値になります）  
+DataCellMap : 元になっているセルマップ群のセルマップデータの内容を複製した情報  
+DataCell : 元になっているセルマップ群のセルデータの内容を複製した情報  
+使用するメモリ量はCreate関数・Copy関数よりも大きいですが、内容を複製して保持していますので、値を変更しても元になったセルマップ群のデータには影響を与えません。  
+
+--
 --
 --
 --
