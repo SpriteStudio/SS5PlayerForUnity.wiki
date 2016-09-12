@@ -5,6 +5,8 @@
 本関数群は、静的（static）関数として提供されているため、（呼出元インスタンスを必要とせず）原則下記の呼び出し方法になります。  
 Library_SpriteStudio.Utility.TableCellChange.関数名(....);  
   
+また、本機能群は、SS5Player for UnityのVer.1.4.3以降で使用することが可能です。  
+  
 --
 ## ▼セルマップテーブル関係ユーティリティ関数群
   
