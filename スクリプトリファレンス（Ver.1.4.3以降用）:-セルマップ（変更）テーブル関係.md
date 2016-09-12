@@ -48,7 +48,7 @@ DataCell : 元になっているセルマップ群のセルデータへの参照
 --
 ### セルマップ（変更）テーブルの作成（部分コピー）  
 public static Library_SpriteStudio.Control.CellChange[][] Copy(  
-    　　　　　　　　　　　　　Library_SpriteStudio.Script.Root InstanceRoot
+    　　　　　　　　　　　　　Library_SpriteStudio.Script.Root InstanceRoot  
     　　　　　　　　　　　　　)  
 public static Library_SpriteStudio.Control.CellChange[][] Copy(  
     　　　　　　　　　　　　　Library_SpriteStudio.Data.CellMap[] ListCellMap  
@@ -80,7 +80,7 @@ DataCell : 元になっているセルマップ群のセルデータへの参照
 --
 ### セルマップ（変更）テーブルの作成（全コピー）  
 public static Library_SpriteStudio.Control.CellChange[][] CopyFull(  
-    　　　　　　　　　　　　　Library_SpriteStudio.Script.Root InstanceRoot
+    　　　　　　　　　　　　　Library_SpriteStudio.Script.Root InstanceRoot  
     　　　　　　　　　　　　　)  
 public static Library_SpriteStudio.Control.CellChange[][] CopyFull(  
     　　　　　　　　　　　　　Library_SpriteStudio.Data.CellMap[] ListCellMap  
@@ -111,8 +111,8 @@ DataCell : 元になっているセルマップ群のセルデータの内容を
 --
 ### 単体のセルマップ（変更）テーブルの作成  
 public static Library_SpriteStudio.Control.CellChange[] CellMapCreate(  
-    　　　　　　　　　　　　　Library_SpriteStudio.Data.CellMap InstanceCellMap,
-    　　　　　　　　　　　　　int IndexTexture
+    　　　　　　　　　　　　　Library_SpriteStudio.Data.CellMap InstanceCellMap,  
+    　　　　　　　　　　　　　int IndexTexture  
     　　　　　　　　　　　　　)  
   
 __引数:__
@@ -133,8 +133,8 @@ __機能解説:__
 --
 ### 単体のセルマップ（変更）テーブルの作成（一部コピー）  
 public static Library_SpriteStudio.Control.CellChange[] CellMapCopy(  
-    　　　　　　　　　　　　　Library_SpriteStudio.Data.CellMap InstanceCellMap,
-    　　　　　　　　　　　　　int IndexTexture
+    　　　　　　　　　　　　　Library_SpriteStudio.Data.CellMap InstanceCellMap,  
+    　　　　　　　　　　　　　int IndexTexture  
     　　　　　　　　　　　　　)  
   
 __引数:__
@@ -155,8 +155,8 @@ __機能解説:__
 --
 ### 単体のセルマップ（変更）テーブルの作成（全コピー）  
 public static Library_SpriteStudio.Control.CellChange[] CellMapCopyFull(  
-    　　　　　　　　　　　　　Library_SpriteStudio.Data.CellMap InstanceCellMap,
-    　　　　　　　　　　　　　int IndexTexture
+    　　　　　　　　　　　　　Library_SpriteStudio.Data.CellMap InstanceCellMap,  
+    　　　　　　　　　　　　　int IndexTexture  
     　　　　　　　　　　　　　)  
   
 __引数:__
@@ -246,7 +246,7 @@ __機能解説:__
 --
 ### セルマップ（変更）テーブル中のセルマップ数を取得する  
 public static int CountGetCellMap(  
-    　　　　　　　　　　　　　Library_SpriteStudio.Control.CellChange[][] InstanceTableCellChange,  
+    　　　　　　　　　　　　　Library_SpriteStudio.Control.CellChange[][] InstanceTableCellChange  
     　　　　　　　　　　　　　)  
   
 __引数:__
@@ -282,7 +282,7 @@ __機能解説:__
 public static int IndexGetCell(  
     　　　　　　　　　　　　　Library_SpriteStudio.Control.CellChange[][] InstanceTableCellChange,  
     　　　　　　　　　　　　　int IndexCellMap,  
-    　　　　　　　　　　　　　string Name
+    　　　　　　　　　　　　　string Name  
     　　　　　　　　　　　　　)  
   
 __引数:__
