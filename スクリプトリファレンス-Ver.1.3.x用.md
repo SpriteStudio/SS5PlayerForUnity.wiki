@@ -24,6 +24,7 @@ Ver.1.3.xではVer.1.2.xから設計が大きく変更されているため、�
 - アニメーション全体制御: [Script_SpriteStudio_Root](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88Ver.1.3.x%E7%94%A8%EF%BC%89:-%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E5%85%A8%E4%BD%93%E5%88%B6%E5%BE%A1)  
 - 関連コンポーネント検索関係: [Library_SpriteStudio.Utility.Parts](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88Ver.1.3.x%E7%94%A8%EF%BC%89:-%E9%96%A2%E9%80%A3%E3%82%B3%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%8D%E3%83%B3%E3%83%88%E6%A4%9C%E7%B4%A2%E9%96%A2%E4%BF%82)
 - マテリアルテーブル関係: [Library_SpriteStudio.Utility.TableMaterial](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88Ver.1.3.x%E7%94%A8%EF%BC%89:-%E3%83%9E%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E9%96%A2%E4%BF%82)
+- セルマップ（変更）テーブル関係: [Library_SpriteStudio.Utility.TableCellChange](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88Ver.1.4.3%E4%BB%A5%E9%99%8D%E7%94%A8%EF%BC%89:-%E3%82%BB%E3%83%AB%E3%83%9E%E3%83%83%E3%83%97%EF%BC%88%E5%A4%89%E6%9B%B4%EF%BC%89%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E9%96%A2%E4%BF%82)
 
 --
 ### 注意点: 使用を禁止している機能群について
