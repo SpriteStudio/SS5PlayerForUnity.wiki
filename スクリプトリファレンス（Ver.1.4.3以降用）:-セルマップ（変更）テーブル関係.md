@@ -14,31 +14,80 @@ Library_SpriteStudio.Utility.TableMaterial.関数名(....);
 また、セルマップ（変更）テーブルのフォーマットの詳細については、各関数解説の後にある「※付記: セルマップ（変更）テーブルのフォーマットについて」を参照してください。  
 
 --
-### マテリアルテーブルの作成  
-・通常アニメーション用  
-public static Material[] Create(  
-    　　　　　　　　　　　　　Texture2D[] TableDataTexture  
+### セルマップ（変換）テーブルの作成  
+public static Library_SpriteStudio.Control.CellChange[][] Create(  
+    　　　　　　　　　　　　　Library_SpriteStudio.Script.Root InstanceRoot
     　　　　　　　　　　　　　)  
-・エフェクトアニメーション用  
-public static Material[] CreateEffect(  
-    　　　　　　　　　　　　　Texture2D[] TableDataTexture  
+public static Library_SpriteStudio.Control.CellChange[][] Create(  
+    　　　　　　　　　　　　　Library_SpriteStudio.Data.CellMap[] ListCellMap  
     　　　　　　　　　　　　　)  
   
 __引数:__
-- TableDataTexture: テクスチャのテーブル  
+- InstanceRoot: 元になるセルマップ群を持っているアニメーション  
+- ListCellMap: 元になるセルマップ群  
 
 __返値:__
-- 生成されたマテリアルテーブル（の参照）  
+- 生成されたセルマップ（変換）テーブル（の参照）  
 null ... 失敗（エラー）  
 
 __機能解説:__  
-テクスチャのテーブルを格納したマテリアルテーブルを新規に作成します。  
-TableDataTextureにnullを与えたり・TableDataTextureの配列長が0である場合に、本関数はエラーを返します。  
+この上記の2関数は、引数が異なるだけで、同じ役割をします。  
+※「Create(InstanceRoot)」は「Create(InstanceRoot.DataCellMap.ListDataCellMap)」と等価です。  
   
-注意点として、同じTableDataTextureを与えて本関数を複数回呼び出した場合に取得できる各マテリアルテーブルは「設定内容が同じだけの、インスタンスは別々のマテリアルテーブル」になります。  
-そしてそれらを、別々のRootクラスに与える（TableMaterialに代入する）と、ドローコールの増大を招くことになります（内容は同じでも別々のマテリアルになるため、同一のマテリアルとみなされずにドローコールの最適化を阻害します）。  
-本件については、後述の「付記: ドローコール最適化の阻害について」を参照してください。  
+指定されたセルマップ群（もしくはアニメーションが元々持っているセルマップ群）を元に、そのセルマップ群と同じ働きをするセルマップ（変更）テーブルを作成します。  
+※つまり、本関数で作成されたセルマップテーブルを、そのまま（例えば）InstanceRoot.CellMapChange関数に与えても、表示されるアニメーションの動作結果は変わりません。  
+  
+主に、元にあるセルマップ群を元にして、一部だけデータを書き変えたりしたい場合などに使用します。  
+  
+作成されるセルマップ（変更）テーブルは、[セルデータ群の持つセルマップ数][各セルマップの持つセル数]のジャグ配列となっています。  
+似たような機能を持っているCopy関数・CopyFull関数とは、本関数の返すテーブルは返ってくる配列の要素「Library_SpriteStudio.Data.CellMap」構造体の各メンバに入る値の特性が異なります。  
+IndexTexture : 使用するテクスチャのインデックス（元になっているセルマップ群のセルマップのインデックスと同値になります）  
+DataCellMap : 元になっているセルマップ群のセルマップデータへの参照  
+DataCell : 元になっているセルマップ群のセルデータへの参照  
+使用するメモリ量は、Copy関数・CopyFull関数と比べて最小で済みますが、上記の値のIndexTexture以外の値（DataCellMapやDataCellの各メンバ）を書き変えてしまうと、元のセルマップ群の情報を書き変えてしまうので注意してください。  
+※DataCellMapとDataCell自体はそれぞれLibrary_SpriteStudio.Data.CellMapとLibrary_SpriteStudio.Data.Cellクラスへの参照なので、変更しても問題はありません。  
 
+--
+### セルマップ（変換）テーブルの作成（部分コピー）  
+public static Library_SpriteStudio.Control.CellChange[][] Copy(  
+    　　　　　　　　　　　　　Library_SpriteStudio.Script.Root InstanceRoot
+    　　　　　　　　　　　　　)  
+public static Library_SpriteStudio.Control.CellChange[][] Copy(  
+    　　　　　　　　　　　　　Library_SpriteStudio.Data.CellMap[] ListCellMap  
+    　　　　　　　　　　　　　)  
+  
+__引数:__
+- InstanceRoot: 元になるセルマップ群を持っているアニメーション  
+- ListCellMap: 元になるセルマップ群  
+
+__返値:__
+- 生成されたセルマップ（変換）テーブル（の参照）  
+null ... 失敗（エラー）  
+
+__機能解説:__  
+この上記の2関数は、引数が異なるだけで、同じ役割をします。  
+※「Copy(InstanceRoot)」は「Copy(InstanceRoot.DataCellMap.ListDataCellMap)」と等価です。  
+  
+指定されたセルマップ群（もしくはアニメーションが元々持っているセルマップ群）を元に、そのセルマップ群と同じ働きをするセルマップ（変更）テーブルを作成します。  
+※つまり、本関数で作成されたセルマップテーブルを、そのまま（例えば）InstanceRoot.CellMapChange関数に与えても、表示されるアニメーションの動作結果は変わりません。  
+  
+主に、元にあるセルマップ群を元にして、一部だけデータを書き変えたりしたい場合などに使用します。  
+  
+作成されるセルマップ（変更）テーブルは、[セルデータ群の持つセルマップ数][各セルマップの持つセル数]のジャグ配列となっています。  
+似たような機能を持っているCreate関数・CopyFull関数とは、本関数の返すテーブルは返ってくる配列の要素「Library_SpriteStudio.Data.CellMap」構造体の各メンバに入る値の特性が異なります。  
+IndexTexture : 使用するテクスチャのインデックス（元になっているセルマップ群のセルマップのインデックスと同値になります）  
+DataCellMap : 元になっているセルマップ群のセルマップデータの内容を複製した情報  
+DataCell : 元になっているセルマップ群のセルデータへの参照  
+使用するメモリ量は、Create関数とCopyFull関数の中間で、上記の値の内DataCellの持つメンバの値をを書き変えてしまうと、元のセルマップ群の情報を書き変えてしまうので注意してください。  
+※DataCell自体はLibrary_SpriteStudio.Data.Cellクラスへの参照なので、変更しても問題はありません。  
+
+--
+--
+--
+--
+--
+--
+--
 --
 ### マテリアルテーブルの複製  
 ・通常アニメーション/エフェクトアニメーション共用  
