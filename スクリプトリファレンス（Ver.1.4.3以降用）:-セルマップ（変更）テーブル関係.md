@@ -14,7 +14,7 @@ Library_SpriteStudio.Utility.TableCellChange.関数名(....);
 また、セルマップ（変更）テーブルのフォーマットの詳細については、各関数解説の後にある「※付記: セルマップ（変更）テーブルのフォーマットについて」を参照してください。  
 
 --
-### セルマップ（変換）テーブルの作成  
+### セルマップ（変更）テーブルの作成  
 public static Library_SpriteStudio.Control.CellChange[][] Create(  
     　　　　　　　　　　　　　Library_SpriteStudio.Script.Root InstanceRoot
     　　　　　　　　　　　　　)  
@@ -27,7 +27,7 @@ __引数:__
 - ListCellMap: 元になるセルマップ群  
 
 __返値:__
-- 生成されたセルマップ（変換）テーブル（の参照）  
+- 生成されたセルマップ（変更）テーブル  
 null ... 失敗（エラー）  
 
 __機能解説:__  
@@ -36,8 +36,6 @@ __機能解説:__
   
 指定されたセルマップ群（もしくはアニメーションが元々持っているセルマップ群）を元に、そのセルマップ群と同じ働きをするセルマップ（変更）テーブルを作成します。  
 ※つまり、本関数で作成されたセルマップテーブルを、そのまま（例えば）InstanceRoot.CellMapChange関数に与えても、表示されるアニメーションの動作結果は変わりません。  
-  
-主に、元にあるセルマップ群を元にして、一部だけデータを書き変えたりしたい場合などに使用します。  
   
 作成されるセルマップ（変更）テーブルは、[セルデータ群の持つセルマップ数][各セルマップの持つセル数]のジャグ配列となっています。  
 似たような機能を持っているCopy関数・CopyFull関数とは、本関数の返すテーブルは返ってくる配列の要素「Library_SpriteStudio.Data.CellMap」構造体の各メンバに入る値の特性が異なります。  
@@ -48,7 +46,7 @@ DataCell : 元になっているセルマップ群のセルデータへの参照
 ※DataCellMapとDataCell自体はそれぞれLibrary_SpriteStudio.Data.CellMapとLibrary_SpriteStudio.Data.Cellクラスへの参照なので、変更しても問題はありません。  
 
 --
-### セルマップ（変換）テーブルの作成（部分コピー）  
+### セルマップ（変更）テーブルの作成（部分コピー）  
 public static Library_SpriteStudio.Control.CellChange[][] Copy(  
     　　　　　　　　　　　　　Library_SpriteStudio.Script.Root InstanceRoot
     　　　　　　　　　　　　　)  
@@ -61,7 +59,7 @@ __引数:__
 - ListCellMap: 元になるセルマップ群  
 
 __返値:__
-- 生成されたセルマップ（変換）テーブル（の参照）  
+- 生成されたセルマップ（変更）テーブル  
 null ... 失敗（エラー）  
 
 __機能解説:__  
@@ -70,8 +68,6 @@ __機能解説:__
   
 指定されたセルマップ群（もしくはアニメーションが元々持っているセルマップ群）を元に、そのセルマップ群と同じ働きをするセルマップ（変更）テーブルを作成します。  
 ※つまり、本関数で作成されたセルマップテーブルを、そのまま（例えば）InstanceRoot.CellMapChange関数に与えても、表示されるアニメーションの動作結果は変わりません。  
-  
-主に、元にあるセルマップ群を元にして、一部だけデータを書き変えたりしたい場合などに使用します。  
   
 作成されるセルマップ（変更）テーブルは、[セルデータ群の持つセルマップ数][各セルマップの持つセル数]のジャグ配列となっています。  
 似たような機能を持っているCreate関数・CopyFull関数とは、本関数の返すテーブルは返ってくる配列の要素「Library_SpriteStudio.Data.CellMap」構造体の各メンバに入る値の特性が異なります。  
@@ -82,7 +78,7 @@ DataCell : 元になっているセルマップ群のセルデータへの参照
 ※DataCell自体はLibrary_SpriteStudio.Data.Cellクラスへの参照なので、変更しても問題はありません。  
 
 --
-### セルマップ（変換）テーブルの作成（全コピー）  
+### セルマップ（変更）テーブルの作成（全コピー）  
 public static Library_SpriteStudio.Control.CellChange[][] CopyFull(  
     　　　　　　　　　　　　　Library_SpriteStudio.Script.Root InstanceRoot
     　　　　　　　　　　　　　)  
@@ -95,7 +91,7 @@ __引数:__
 - ListCellMap: 元になるセルマップ群  
 
 __返値:__
-- 生成されたセルマップ（変換）テーブル（の参照）  
+- 生成されたセルマップ（変更）テーブル  
 null ... 失敗（エラー）  
 
 __機能解説:__  
@@ -105,8 +101,6 @@ __機能解説:__
 指定されたセルマップ群（もしくはアニメーションが元々持っているセルマップ群）を元に、そのセルマップ群と同じ働きをするセルマップ（変更）テーブルを作成します。  
 ※つまり、本関数で作成されたセルマップテーブルを、そのまま（例えば）InstanceRoot.CellMapChange関数に与えても、表示されるアニメーションの動作結果は変わりません。  
   
-主に、元にあるセルマップ群を元にして、一部だけデータを書き変えたりしたい場合などに使用します。  
-  
 作成されるセルマップ（変更）テーブルは、[セルデータ群の持つセルマップ数][各セルマップの持つセル数]のジャグ配列となっています。  
 似たような機能を持っているCreate関数・Copy関数とは、本関数の返すテーブルは返ってくる配列の要素「Library_SpriteStudio.Data.CellMap」構造体の各メンバに入る値の特性が異なります。  
 IndexTexture : 使用するテクスチャのインデックス（元になっているセルマップ群のセルマップのインデックスと同値になります）  
@@ -115,243 +109,227 @@ DataCell : 元になっているセルマップ群のセルデータの内容を
 使用するメモリ量はCreate関数・Copy関数よりも大きいですが、内容を複製して保持していますので、値を変更しても元になったセルマップ群のデータには影響を与えません。  
 
 --
---
---
---
---
---
---
---
---
-### マテリアルテーブルの複製  
-・通常アニメーション/エフェクトアニメーション共用  
-public static Material[] Copy(  
-    　　　　　　　　　　　　　Material[] TableDataMaterial  
+### 単体のセルマップ（変更）テーブルの作成  
+public static Library_SpriteStudio.Control.CellChange[] CellMapCreate(  
+    　　　　　　　　　　　　　Library_SpriteStudio.Data.CellMap InstanceCellMap,
+    　　　　　　　　　　　　　int IndexTexture
     　　　　　　　　　　　　　)  
   
 __引数:__
-- TableDataMaterial: 複製元のマテリアルテーブル  
+- InstanceCellMap: 元になるセルマップ（1つ）  
+- IndexTexture: 設定するテクスチャ番号  
 
 __返値:__
-- 複製されたマテリアルテーブル（の参照）  
+- 生成された単体のセルマップ（変更）テーブル  
 null ... 失敗（エラー）  
 
 __機能解説:__  
-TableDataMaterialを複製したマテリアルテーブルを新規に作成します。  
-TableDataMaterialにnullを与えたり・TableDataMaterialの配列長が0である場合に、本関数はエラーを返します。  
+指定された1つのセルマップ情報（概念的には1つのSSCEファイル）から、そのセルマップと同じ働きをするセルマップ1つ分の（変更）テーブルを作成します。  
   
-注意点として、本関数はTableDataMaterialを「複製した新規のマテリアルテーブルを作成」する機能のため、取得したマテリアルテーブルは「設定内容が同じだけの、インスタンスは別々のマテリアルテーブル」になります。  
-そしてそれらを、別々のRootクラスに与える（TableMaterialに代入する）と、ドローコールの増大を招くことになります（内容は同じでも別々のマテリアルになるため、同一のマテリアルとみなされずにドローコールの最適化を阻害します）。  
-本件については、後述の「付記: ドローコール最適化の阻害について」を参照してください。  
+作成されるセルマップ（変更）テーブルは、[セルマップの持つセル数]の配列になっています。  
+似たような機能を持っているCellMapCopy関数・CellMapCopyFull関数とは、本関数の返すテーブルは返ってくる配列の要素「Library_SpriteStudio.Data.CellMap」構造体の各メンバに入る値の特性が異なります。  
+その差異については、Create/Copy/CopyFull関数の違いと同じです（本関数はCreate関数と同じ特性です）。  
 
 --
-### マテリアルテーブ中に格納可能なテクスチャ数の取得  
-・通常アニメーション用  
-public static int CountGetTexture(  
-    　　　　　　　　　　　　　Material[] TableDataMaterial  
-    　　　　　　　　　　　　　)  
-・エフェクトアニメーション用  
-public static int CountGetTextureEffect(  
-    　　　　　　　　　　　　　Material[] TableDataMaterial  
+### 単体のセルマップ（変更）テーブルの作成（一部コピー）  
+public static Library_SpriteStudio.Control.CellChange[] CellMapCopy(  
+    　　　　　　　　　　　　　Library_SpriteStudio.Data.CellMap InstanceCellMap,
+    　　　　　　　　　　　　　int IndexTexture
     　　　　　　　　　　　　　)  
   
 __引数:__
-- TableDataMaterial: マテリアルテーブル  
+- InstanceCellMap: 元になるセルマップ（1つ）  
+- IndexTexture: 設定するテクスチャ番号  
 
 __返値:__
-- 格納可能なテクスチャ数  
-0 ... 失敗（エラー）  
+- 生成された単体のセルマップ（変更）テーブル  
+null ... 失敗（エラー）  
 
 __機能解説:__  
-TableDataMaterialに格納可能なテクスチャ数を取得します。  
-TableDataMaterialにnullを与えたり・TableDataMaterialの配列長が0である場合に、本関数はエラーを返します。  
+指定された1つのセルマップ情報（概念的には1つのSSCEファイル）から、そのセルマップと同じ働きをするセルマップ1つ分の（変更）テーブルを作成します。  
   
-注意点として、本関数はTableDataMaterialの内容をチェックしているわけではありませんので、TableDataMaterialで与えるマテリアルテーブルは、確実に（後述の）マテリアルテーブルのフォーマットに遵守している必要があり、それに則っていない場合間違った値を返します（TableCreateMaterial関数で作成したり・インポートしたデータのRootクラスのTableMaterialなどは、生成後に間違った内容改変を行っていない限りフォーマットに則っております）。  
+作成されるセルマップ（変更）テーブルは、[セルマップの持つセル数]の配列になっています。  
+似たような機能を持っているCellMapCreate関数・CellMapCopyFull関数とは、本関数の返すテーブルは返ってくる配列の要素「Library_SpriteStudio.Data.CellMap」構造体の各メンバに入る値の特性が異なります。  
+その差異については、Create/Copy/CopyFull関数の違いと同じです（本関数はCopy関数と同じ特性です）。  
 
 --
-### マテリアルテーブルの格納先頭インデックスの取得  
-・通常アニメーション用  
-public static int IndexGetMaterial(  
-    　　　　　　　　　　　　　int IndexTexture  
-    　　　　　　　　　　　　　)  
-・エフェクトアニメーション用  
-public static int IndexGetMaterialEffect(  
-    　　　　　　　　　　　　　int IndexTexture  
+### 単体のセルマップ（変更）テーブルの作成（全コピー）  
+public static Library_SpriteStudio.Control.CellChange[] CellMapCopyFull(  
+    　　　　　　　　　　　　　Library_SpriteStudio.Data.CellMap InstanceCellMap,
+    　　　　　　　　　　　　　int IndexTexture
     　　　　　　　　　　　　　)  
   
 __引数:__
-- IndexTexture: テクスチャのインデックス  
+- InstanceCellMap: 元になるセルマップ（1つ）  
+- IndexTexture: 設定するテクスチャ番号  
 
 __返値:__
-- 対応したマテリアルテーブルの格納先頭インデックス  
+- 生成された単体のセルマップ（変更）テーブル  
+null ... 失敗（エラー）  
+
+__機能解説:__  
+指定された1つのセルマップ情報（概念的には1つのSSCEファイル）から、そのセルマップと同じ働きをするセルマップ1つ分の（変更）テーブルを作成します。  
+  
+作成されるセルマップ（変更）テーブルは、[セルマップの持つセル数]の配列になっています。  
+似たような機能を持っているCellMapCreate関数・CellMapCopy関数とは、本関数の返すテーブルは返ってくる配列の要素「Library_SpriteStudio.Data.CellMap」構造体の各メンバに入る値の特性が異なります。  
+その差異については、Create/Copy/CopyFull関数の違いと同じです（本関数はCopyFull関数と同じ特性です）。  
+
+--
+### セルマップ（変更）テーブルのインデックスが正常かを判定する  
+public static bool TableCheckValidIndex(  
+    　　　　　　　　　　　　　Library_SpriteStudio.Control.CellChange[][] InstanceTableCellChange,  
+    　　　　　　　　　　　　　int IndexCellMap,  
+    　　　　　　　　　　　　　int IndexCell  
+    　　　　　　　　　　　　　)  
+  
+__引数:__
+- InstanceTableCellChange: セルマップ（変更）テーブル  
+- IndexCellMap: セルマップのインデックス  
+- IndexCell  : セルのインデックス  
+
+__返値:__
+- true ... 正常 / false ... 不正（エラー）  
+
+__機能解説:__  
+指定されたセルマップ（変更）テーブルに、IndexCellMapのセルマップにIndexCellのセルが存在するかを判定します。  
+  
+ただし、インデックスの妥当性（InstanceTableCellChange[IndexCellMap][IndexCell]が配列的に存在しているか）しか判定せず、その内容についての整合性は問いませんので、ご注意ください。  
+
+--
+### セルマップ（変更）テーブル中の指定セルの情報を取得する  
+public static bool CellGet(  
+    　　　　　　　　　　　　　ref Library_SpriteStudio.Control.CellChange Output,  
+    　　　　　　　　　　　　　Library_SpriteStudio.Control.CellChange[][] InstanceTableCellChange,  
+    　　　　　　　　　　　　　int IndexCellMap,  
+    　　　　　　　　　　　　　int IndexCell  
+    　　　　　　　　　　　　　)  
+  
+__引数:__
+- Output: 値の出力先
+- InstanceTableCellChange: セルマップ（変更）テーブル  
+- IndexCellMap: セルマップのインデックス  
+- IndexCell  : セルのインデックス  
+
+__返値:__
+- true ... 正常 / false ... 不正（エラー）  
+
+__機能解説:__  
+指定されたセルマップ（変更）テーブルの中のIndexCellMapのセルマップ内IndexCellのセルの情報を取得します。  
+
+--
+### セルマップ（変更）テーブル中の指定セルの情報を設定する  
+public static bool CellSetFull(  
+    　　　　　　　　　　　　　Library_SpriteStudio.Control.CellChange[][] InstanceTableCellChange,  
+    　　　　　　　　　　　　　int IndexCellMap,  
+    　　　　　　　　　　　　　int IndexCell,  
+    　　　　　　　　　　　　　int IndexTexture,  
+    　　　　　　　　　　　　　Library_SpriteStudio.Data.CellMap InstanceCellMap,  
+    　　　　　　　　　　　　　Library_SpriteStudio.Data.Cell InstanceCell  
+    　　　　　　　　　　　　　)  
+  
+__引数:__
+- InstanceTableCellChange: セルマップ（変更）テーブル  
+- IndexCellMap: セルマップのインデックス  
+- IndexCell  : セルのインデックス  
+- IndexTexture: 設定する使用テクスチャのインデックス  
+- InstanceCellMap: 設定するセルマップ情報  
+- InstanceCell  : 設定するセル情報  
+
+__返値:__
+- true ... 正常 / false ... 不正（エラー）  
+
+__機能解説:__  
+指定されたセルマップ（変更）テーブルの中のIndexCellMapのセルマップ内IndexCellのセルに情報を内容をコピーして設定します。  
+  
+内容をコピーして設定するので、本関数実行後にInstanceCellMapの内容やInstanceCellの内容を書き変えても、設定後の値が変わることはありません。  
+
+--
+### セルマップ（変更）テーブル中のセルマップ数を取得する  
+public static int CountGetCellMap(  
+    　　　　　　　　　　　　　Library_SpriteStudio.Control.CellChange[][] InstanceTableCellChange,  
+    　　　　　　　　　　　　　)  
+  
+__引数:__
+- InstanceTableCellChange: セルマップ（変更）テーブル  
+
+__返値:__
+- セルマップ数  
 -1 ... 失敗（エラー）  
 
 __機能解説:__  
-IndexTextureに対応したマテリアルテーブル内の配列添字を取得します。  
-IndexTextureは、「マテリアルテーブル中に定義されている、何番目のテクスチャか」を表し、0を開始値とした正数になります。  
-IndexTextureに負数を与えた場合、本関数はエラーを返します。  
-  
-本関数の返値を基準に下記の方法でテクスチャに対応した各個別のマテリアルのインスタンスにアクセス可能です（マテリアルテーブルを「Mt」・本関数の返値を「Rv」として記載してあります）。  
-・通常アニメーション用  
-- Mt[Rv + (int)Library_SpriteStudio.KindColorOperation.MIX]  
-    　　　　ターゲットへの合成方法が「通常（MIX）」時に使用されるマテリアル  
-- Mt[Rv + (int)Library_SpriteStudio.KindColorOperation.ADD]  
-    　　　　ターゲットへの合成方法が「加算（ADD）」時に使用されるマテリアル  
-- Mt[Rv + (int)Library_SpriteStudio.KindColorOperation.SUB]  
-    　　　　ターゲットへの合成方法が「減算（SUB）」時に使用されるマテリアル  
-- Mt[Rv + (int)Library_SpriteStudio.KindColorOperation.MUL]  
-    　　　　ターゲットへの合成方法が「乗算（MUL）」時に使用されるマテリアル  
-  
-・エフェクトアニメーション用  
-- Mt[Rv + (int)Library_SpriteStudio.KindColorOperationEffect.MIX]  
-    　　　　ターゲットへの合成方法が「通常（MIX）」時に使用されるマテリアル  
-- Mt[Rv + (int)Library_SpriteStudio.KindColorOperationEffect.ADD]  
-    　　　　ターゲットへの合成方法が「加算:プリマルチプライド（ADD）」時に使用されるマテリアル  
-- Mt[Rv + (int)Library_SpriteStudio.KindColorOperationEffect.ADD2]  
-    　　　　ターゲットへの合成方法が「加算:ストレート（ADD2）」時に使用されるマテリアル  
-  
-注意点として、本関数は実際に格納対象となるマテリアルテーブルの長さを考慮していませんので、格納（ないし変更）先のマテリアルテーブルが格納可能な最大テクスチャ数を（CountGetTexture関数で）事前にチェックしておくことを推奨いたします。  
+指定されたセルマップ（変更）テーブルに存在するセルマップ数を取得します（InstanceTableCellChange.Lengthと等価です）。  
 
 --
-### マテリアルテーブル中の1つのテクスチャの差し替え  
-・通常アニメーション用  
-public static bool TextureChange(  
-    　　　　　　　　　　　　　int Index,  
-    　　　　　　　　　　　　　Texture2D DataTexture,  
-    　　　　　　　　　　　　　Material[] TableDataMaterial  
-    　　　　　　　　　　　　　)  
-・エフェクトアニメーション用  
-public static bool TextureChangeEffect(  
-    　　　　　　　　　　　　　int Index,  
-    　　　　　　　　　　　　　Texture2D DataTexture,  
-    　　　　　　　　　　　　　Material[] TableDataMaterial  
+### セルマップ（変更）テーブル中のセルマップが持つセル数を取得する  
+public static int CountGetCell(  
+    　　　　　　　　　　　　　Library_SpriteStudio.Control.CellChange[][] InstanceTableCellChange,  
+    　　　　　　　　　　　　　int IndexCellMap  
     　　　　　　　　　　　　　)  
   
 __引数:__
-- Index: テクスチャのインデックス  
-- DataTexture: テクスチャ（の参照）  
-- TableDataMaterial: 差替対象のマテリアルテーブル  
+- InstanceTableCellChange: セルマップ（変更）テーブル  
+- IndexCellMap: セルマップのインデックス  
 
 __返値:__
-- true ... 成功 / false ... 失敗（エラー）  
+- セル数  
+-1 ... 失敗（エラー）  
 
 __機能解説:__  
-マテリアルテーブル内のテクスチャ格納番号に該当するマテリアル群のテクスチャをDataTextureで指定されるテクスチャに置き換えます。  
-TableDataMaterialにnullを与えたり・TableDataMaterialの配列長が0である場合に、本関数はエラーを返します。  
-  
-注意点として、本関数はマテリアルテーブルに設定されているマテリアルの内容を直接書き換えますので、TableDataMaterialがProject内に含まれていたりする（TableCreateMaterial関数などでランタイムで生成されていないマテリアルの）場合、Project内のマテリアルを書き換えてしまうため、十分に注意してください（特にRootクラスのTableMaterialを本関数に直接与えたりすると、その状態が起こり、Project内の元データの破壊につながります）。  
-Rootクラスのテクスチャを直接変更する場合、Rootクラスの（Script_SpriteStudio_Rootの）TextureChange関数を使用するか・後述の「付記: ドローコール最適化の阻害について」で紹介している方法で書き換えるようにしてください。  
+指定されたセルマップ（変更）テーブルに存在する指定セルマップの持つセル数を取得します（InstanceTableCellChange[IndexCellMap].Lengthと等価です）。  
 
 --
-### マテリアルテーブル中の複数テクスチャの差し替え  
-・通常アニメーション用  
-public static bool TextureChange(  
-    　　　　　　　　　　　　　Texture2D[] TableDataTexture,  
-    　　　　　　　　　　　　　Material[] TableDataMaterial  
-    　　　　　　　　　　　　　)  
-・エフェクトアニメーション用  
-public static bool TextureChangeEffect(  
-    　　　　　　　　　　　　　Texture2D[] TableDataTexture,  
-    　　　　　　　　　　　　　Material[] TableDataMaterial  
+### セルマップ（変更）テーブル中のセルマップ内のセルのインデックスを取得する  
+public static int IndexGetCell(  
+    　　　　　　　　　　　　　Library_SpriteStudio.Control.CellChange[][] InstanceTableCellChange,  
+    　　　　　　　　　　　　　int IndexCellMap,  
+    　　　　　　　　　　　　　string Name
     　　　　　　　　　　　　　)  
   
 __引数:__
-- TableDataTexture: テクスチャのテーブル  
-- TableDataMaterial: 差替対象のマテリアルテーブル  
+- InstanceTableCellChange: セルマップ（変更）テーブル  
+- IndexCellMap: セルマップのインデックス  
+- Name: セルの名前  
 
 __返値:__
-- true ... 成功 / false ... 失敗（エラー）  
+- セルのインデックス  
+-1 ... 失敗（エラー）  
 
 __機能解説:__  
-マテリアルテーブル内の先頭からマテリアルのテクスチャをTableDataTextureで指定されるテクスチャ群に置き換えます。  
-TableDataTextureの要素数は、原則書き換えるマテリアルテーブルのTextureGetCountの値と同じであることが必要です（もしTableDataTextureの要素数が少ない場合は要素数分に該当するマテリアルのみを書き換え、TextureDataTextureの要素数が多い場合はオーバーしている分のテクスチャはマテリアルテーブルには反映されません）。  
-TableDataMaterial・TableDataTextureにnullを与えたり・TableDataMaterial・TableDataTextureの配列長が0である場合に、本関数はエラーを返します。  
-  
-注意点として、本関数はマテリアルテーブルに設定されているマテリアルの内容を直接書き換えますので、TableDataMaterialがProject内に含まれていたりする（TableCreateMaterial関数などでランタイムで生成されていないマテリアルの）場合、Project内のマテリアルを書き換えてしまうため、十分に注意してください（特にRootクラスのTableMaterialを本関数に直接与えたりすると、その状態が起こり、Project内の元データの破壊につながります）。  
-Rootクラスのテクスチャを直接変更する場合、Rootクラスの（Script_SpriteStudio_Rootの）TextureChange関数を使用するか・後述の「付記: ドローコール最適化の阻害について」で紹介している方法で書き換えるようにしてください。  
+指定されたセルマップ（変更）テーブルに存在する指定セルマップ内（InstanceTableCellChange[IndexCellMap]）の指定名称を持つセルのインデックスを返します。  
+同じセル名が同じセルマップ内に同じ名称のセルが存在した場合、一番最初に見つかったもの（一番若いインデックス）を返します。  
 
 --
-### ※付記: マテリアルテーブルのフォーマットについて  
-RootクラスのTableMaterialで使用しているマテリアルテーブルは、下記のフォーマットである必要があります（Mtはマテリアルの配列です）。  
-Mt[0]: テクスチャ0番・ターゲット合成「通常（MIX）」用  
-Mt[1]: テクスチャ0番・ターゲット合成「加算（ADD）」用  
-Mt[2]: テクスチャ0番・ターゲット合成「減算（SUB）」用  
-Mt[3]: テクスチャ0番・ターゲット合成「乗算（MUL）」用  
-Mt[4]: テクスチャ1番・ターゲット合成「通常（MIX）」用  
-Mt[5]: テクスチャ1番・ターゲット合成「加算（ADD）」用  
-Mt[6]: テクスチャ1番・ターゲット合成「減算（SUB）」用  
-Mt[7]: テクスチャ1番・ターゲット合成「乗算（MUL）」用  
-Mt[8]: テクスチャ2番・ターゲット合成「通常（MIX）」用  
+### ※付記: セルマップ（変更）テーブルのフォーマットについて  
+セルマップ（変更）テーブルは、下記のフォーマットである必要があります（CCtはLibrary_SpriteStudio.Control.CellChangeの配列です）。  
+CCt[0][0]: セルマップ0番・セル0番の情報  
+CCt[0][1]: セルマップ0番・セル1番の情報  
 ……  
-また、RootEffect（「エフェクト」アニメーション用）クラスのTableMaterialで使用しているマテリアルテーブルは、下記のフォーマットである必要があります（Mtはマテリアルの配列です）。  
-Mt[0]: テクスチャ0番・ターゲット合成「通常（MIX）」用  
-Mt[1]: テクスチャ0番・ターゲット合成「加算:プリマルチプライドアルファ（ADD）」用  
-Mt[2]: テクスチャ0番・ターゲット合成「加算:ストレート（ADD2）」用  
-Mt[2]: テクスチャ1番・ターゲット合成「通常（MIX）」用  
-Mt[3]: テクスチャ1番・ターゲット合成「加算:プリマルチプライドアルファ（ADD）」用  
-Mt[4]: テクスチャ1番・ターゲット合成「加算:ストレート（ADD2）」用  
+CCt[0][n]: セルマップ0番・セルn番の情報  
+CCt[1][0]: セルマップ1番・セル0番の情報  
+CCt[1][1]: セルマップ1番・セル1番の情報  
 ……  
-※上記は、格納順序が解りやすいように配列の添字を直値で記載していますが、（今後格納順列などが変わる可能性が0ではないため）直接アクセスする場合にはIndexGetMaterial/IndexGetMaterialEffect関数の解説にあるように「基準位置 + (int)Library_SpriteStudio.KindColorOperation.XXX」・エフェクト用は「基準位置 + (int)Library_SpriteStudio.KindColorOperationEffect.XXX」……で位置を特定していただくことを推奨いたします。  
+CCt[1][m]: セルマップ1番・セルn番の情報  
+……  
+CCt[x][0]: セルマップx番・セル0番の情報  
+CCt[x][1]: セルマップx番・セル1番の情報  
+……  
+CCt[x][p]: セルマップx番・セルp番の情報  
+……  
+このセルマップ（変更）テーブルには、必ず「セルマップ（変更）テーブルが適用されるアニメーションが使用するセルを不足なく含んでいなくてはならない」という規則があります。  
+SpriteStudio5ではセルはSSCEファイル名とセルの名前によって特定されますが、SS5Player for Unityではインポート時に「セルマップとセルは、それぞれ名前からインデックス」に変換されるため、使用しているセルだけを搭載すればよいわけではありません。  
+原則としては、「そのアニメーションをインポートした際のSSPJが持っていた全てのセルマップとセルを持つ」ことが妥当であり、それは「そのアニメーションにインポート時に定義されたセルマップ情報（Script_SpriteStudio_Root.DataCellMap.ListDataCellMap）が持っている情報を不足なく・同じ順列で持つ」ということに他なりません。  
   
-マテリアルテーブルは、上記のように「テクスチャと使用するシェーダの組み合わせ」が全て定義されていますが、「定義されている全てのマテリアルが描画に使用されるわけではない」ことに注意してください（この中からアニメーションの各クラスで使用されているマテリアルが抽出されて描画に使用されます）。  
+その前提の上で、「過不足なく」ではなく「不足なく」と書いたのは、セルマップ（変更）テーブルを構成する際に、独自にセルマップやセルを追加することを許容しているためです。  
+このセルやセルマップが拡張可能なことは、その拡張したセルマップやセルをScript_SpriteStudio_Root.CellChange関数などを併用することで使用することが可能になったりするという、アプリケーション実装への拡張性の提供ということを意味します（例えば、アバターなどのキャラクタを扱ったりする場合などに特に有用になるはずです）。  
   
-また、定義されているテクスチャ数と順番は、インポートした際の「sspjファイル内にcellmapNamesタグで記録されている、ssceファイルの順序・数と同一」です。  
-つまり、「同じテクスチャを使用したセルマップ（ssce）が複数存在している」場合などは、同じ内容のマテリアルがマテリアルテーブルの複数位置に定義されている点にご注意ください。  
-※そのようなケースの場合、Ver.1.1.18以前ではデータの構造によっては同一のテクスチャを使用していても異なるマテリアルがインポート時に生成される場合がありましたが、Ver.1.2.0以降のバージョンではそういったケースではマテリアルの実体は共有して・マテリアルテーブル上に同じマテリアルへの参照が複数定義される形にインポート時に最適化されるように変更されています。  
-  
---
-### ※付記: ドローコール最適化の阻害について  
-SS5Player for Unityでは、使用しているマテリアルと描画順序を考慮してドローコールを最小限にする機構が存在しています（この機能を本リファレンス・本Wiki内では「描画マネージャ」と呼称している場合があります）。  
-その際に、「同じマテリアルである」と判断しているのは「マテリアルへの参照が同一である」場合になっています（「マテリアルの設定内容が同一」ではないことに注意してください）。  
-つまり、「同じ設定内容のマテリアル」であっても、「インスタンスが異なる（参照が同一ではない）」場合には「異なるマテリアルである」と判断され、ドローコールが増加してしまいます。  
-これを「ドローコール最適化の阻害」と本リファレンス中では呼称しています。  
-  
-特に、本関数群を使用して動的に作成したマテリアルを複数のRootクラスに割り当てる場合、それぞれのRootクラスに対してそれぞれ別々にTableCreateMaterial関数などを使用して作成したマテリアルテーブルを割り当てると、それぞれのマテリアルとマテリアルテーブルのインスタンスが異なり、ドローコール最適化の阻害が起こります。  
-  
-その症状は、  
-「複数のRootクラスで共用されるマテリアルテーブルなら、1回のTableCreateMaterial関数で作成したマテリアルテーブルを各Rootクラスに設定する」  
-ことで解消することができます。  
-  
-また、テクスチャを動的に差し替える場合でも、複数のRootクラスで同一のテクスチャに差し替える場合などについては、ちょっとした工夫が必要になります。  
-RootクラスのTextureChange（Script_SpriteStudio_Rootの提供関数）を使用すると「そのインスタンスのみの影響にとどめる（プロジェクト内のデータを破損しない）」ために、「差し替え部分のマテリアルを新しく生成してTableMaterialに設定しなおす」という処理をします。  
-これを複数のRootクラスについて、同じテクスチャを指定してTextureChangeを使用しても、それぞれのRootクラスで異なるマテリアルの実体が生成されてしまい、結果ドローコール最適化の阻害を起こします。  
-そのような場合、以下のサンプルリストのような方法をとることで、ドローコール最適化の阻害を抑制することが可能です。  
+このセルマップ（変更）テーブルの要素である、Library_SpriteStudio.Control.CellChangeの内容はそれぞれ下記の意味を持ちます。  
+- IndexTexture : 参照するマテリアルテーブル中のテクスチャ番号。  
+- DataCellMap : セルマップ情報への参照。動的に生成する場合セルマップ名は定義する必要はありません。  
+- DataCell : セル情報への参照。動的に生成する場合でセル名での検索を行わない場合、セル名は定義する必要はありません。  
 
-		/* MEMO: MaterialTableChangeは「Material[]」型で、静的に確保されている必要があります。                    */
-		/*       変数がstaticである必要はありませんが、関数内ローカル変数であってはなりません。                   */
-		/*       クラスのメンバ変数などとして確保してください。                                                   */
-		/* MEMO: TextureChangeは差替先のテクスチャです（Texture2D型である必要があります）。                       */
-		/* MEMO: InstancePartsRootXは差替先のRootクラス群です（Script_SpriteStudio_Root型である必要があります）。 */
-	
-		Material[] MaterialTableRootParts = null;
-		int IndexTableMaterial;
-	
-		/* 差替マテリアルテーブルを作成 */
-		/* MEMO: マテリアルテーブルが作成されていない場合の初期値がnullである場合を想定しています */
-		if(null == MaterialTableChange)
-		{
-			/* MEMO: 仮にここでは1つのテクスチャのみを差し替える場合で決め打ちしています */
-			Texture2D[] TableTextureChange = new Texture2D[1];
-			TableTextureChange[0] = TextureChange;
-			MaterialTableChange = Library_SpriteStudio.Utility.TableMaterial.TableCreateMaterial(TableTextureChange);
-		}
-	
-		/* 差し替え先のRootクラス（0番）のTableMaterialを書き換える */
-		/* MEMO: ここではテクスチャ番号1番を差し替えています */
-		IndexTableMaterial = Library_SpriteStudio.Utility.TableMaterial.IndexGetMaterial(1);
-		MaterialTableRootParts = InstancePartsRoot0.TableMaterial;
-		for(int i=0; i<Library_SpriteStudio.Utility.TableMaterial.CountTextureBlock; i++)
-		{
-			MaterialTableRootParts[IndexTableMaterial + i] = MaterialTableChange[i];
-		}
-	
-		/* 差し替え先のRootクラス（1番）のTableMaterialを書き換える */
-		/* MEMO: ここではテクスチャ番号3番を差し替えています */
-		IndexTableMaterial = Library_SpriteStudio.Utility.TableMaterial.IndexGetMaterial(3);
-		MaterialTableRootParts = InstancePartsRoot1.TableMaterial;
-		for(int i=0; i<Library_SpriteStudio.Utility.TableMaterial.CountTextureBlock; i++)
-		{
-			MaterialTableRootParts[IndexTableMaterial + i] = MaterialTableChange[i];
-		}
-
-これらの処理については、アプリケーションの各種都合などで実装が変わると思われるため、上記例を応用して仕様等に最適な方法を採っていただけますようお願いいたします。  
+基本的に、マテリアルテーブル上のIndexTextureの番号のテクスチャ上の、DataCellで指定される領域がパーツとして使用されます（DataCellの内包するRectangle・Pivotの情報の単位は「ピクセル」です）。  
+DataCellMapの情報は、IndexTextureで示されているテクスチャがどのような外形（テクスチャサイズ）をしているのか？が必要情報となります。DataCellMap.ListCellと.Nameについては、現在無視されます（値は双方nullのままで構いません）。  
+また、このテーブルの構築次第では、他のセルマップの持つセル情報群を適用したり・異なるSSPJに含まれているテクスチャなどをランタイムで利用できるようになります。  
+ただし、その場合、マテリアルテーブルの変更も併用する必要がある他、ドローコールの増大やドローコールの最適化の阻害・別途に追加で使用するテクスチャなどのリソースの別途管理なども必要になります点については、ご留意ください。  
+また、このセルマップテーブルは、動作中に書き変えることも可能ですが、その時に変更する情報の先がScriptableObject（例えば最初にアニメーションデータに設定してあったScript_SpriteStudio_Root.DataCellMap中に含まれるセルマップやセルデータ群など）であった場合、Unityのプロジェクト内のデータを直接書き変えてしまうので、ご注意ください。  
+ 
