@@ -1,10 +1,20 @@
 ==============================================================================
 
-# SS5Player For Unity　v1.5.11
+# SS5Player For Unity　v1.5.13
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
 ==============================================================================
+## v1.5.13への更新特記
+
+v1.5.11以前のバージョンからv1.5.13へのバージョンアップ時には、データの再インポートが必要になります。  
+各種事情等でデータの再インポートを行えない場合、  
+Assets/SpriteStudio/ScriptLibrary/Library_SpriteStudio.cs  
+Assets/SpriteStudio/Script/Script_SpriteStudio_Root.cs  
+の冒頭にある  
+#define DRAWPARTS_ORDER_CALCULATEINADVANCE  
+を注釈化して、ソートの事前計算を行わないで下さい。  
+※このラベルを未定義にすると、ソートをパーツの優先度アトリビュートでリアルタイムで行います。  
 
 ## はじめに
 
