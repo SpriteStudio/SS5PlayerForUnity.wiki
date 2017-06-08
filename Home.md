@@ -14,7 +14,7 @@ Assets/SpriteStudio/Script/Script_SpriteStudio_Root.cs
 の冒頭にある  
 #define DRAWPARTS_ORDER_CALCULATEINADVANCE  
 を注釈化して、ソートの事前計算を行わないで下さい。  
-※このラベルを未定義にすると、ソートをパーツの優先度アトリビュートでリアルタイムで行います。  
+※このラベルを未定義にすると、ソートをパーツの優先度アトリビュートでリアルタイムに行います。  
 
 ## はじめに
 
