@@ -47,9 +47,6 @@
 
 ### [お問い合わせ](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#inquiry)
 - [FAQ](https://github.com/SpriteStudio/SS5PlayerForUnity/labels/question)
-- [不具合を報告する]
-(https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#report_issue_bug)
-- [質問を投稿する]
-(https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#report_issue_question)
-- [要望を投稿する]
-(https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#report_issue_request)
+- [不具合を報告する](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#report_issue_bug)
+- [質問を投稿する](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#report_issue_question)
+- [要望を投稿する](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#report_issue_request)
