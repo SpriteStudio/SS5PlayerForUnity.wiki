@@ -46,7 +46,7 @@
 - [過去のバージョン](https://github.com/SpriteStudio/SS5PlayerForUnity/releases)
 
 ### [お問い合わせ](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#inquiry)
-- <a href="https://github.com/SpriteStudio/SS5PlayerForUnity/labels/question" target="_blank">FAQ</a>
+- [FAQ](https://github.com/SpriteStudio/SS5PlayerForUnity/labels/question)
 - [不具合を報告する]
 (https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#report_issue_bug)
 - [質問を投稿する]
