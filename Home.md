@@ -35,15 +35,15 @@ v1.2系（最新Ver.1.2.33）についてはv1.2ブランチまたはタグか�
 [過去のバージョンはこちらから取得できます](https://github.com/SpriteStudio/SS5PlayerForUnity/releases)  
 
 ## Unityの対応バージョンの変更について  
-以前から、SS5Player for Unityが対応するUnityのバージョンについて、変更を行う可能性について示唆してまりましたが、SS5Player for Unityについては対応するUnityのバージョンを変更しない旨、お知らせいたします。  
-SS5Player for Unityについては、従来どおり変更なく、Unity3.57～Unity5.6に対応いたします。  
+以前から、SS5PlayerForUnityが対応するUnityのバージョンについて、変更を行う可能性について示唆してまりましたが、SS5PlayerForUnityについては対応するUnityのバージョンを変更しない旨、お知らせいたします。  
+SS5PlayerForUnityについては、従来どおり変更なく、Unity3.57～Unity5.6に対応いたします。  
   
-ただ、本プレーヤーの後継的な位置づけとなる「SS6Player for Unity」については、Unity2017以降のUnityへの対応になる予定です。  
-SS6Player for Unityについては、（SS5Player for Unityでインポート可能だったデータについては極力対応する予定ですが）SpriteStudio6のプレーヤーとして新造されることもあり、本SS5Player for Unityとは様々な面で互換性がありません他、（本リポジトリでの公開ではなく）別リポジトリで公開される予定となっております。  
+ただ、本プレーヤーの後継的な位置づけとなる「SS6PlayerForUnity」は、Unity2017以降のUnityへの対応になる予定です。  
+また、SS6PlayerForUnityは、（SS5PlayerForUnityでインポート可能だったデータについては極力対応する予定ですが）SpriteStudio6のプレーヤーとして新造されることもあり、本SS5PlayerForUnityとは様々な面で互換性がありません他、（本リポジトリでの公開ではなく）別リポジトリで公開される予定となっております。  
 
-SS6Player for Unityのリリース後は、原則、本SS5Player for Unityの機能拡張などは行われない予定ですが、バグ改修やサポートは一定期間続行いたします（サポートを行う日程などについては、明確に決まり次第、追記いたします）。  
+SS6PlayerForUnityのリリース後は、原則、本SS5PlayerForUnityの機能拡張などは行われない予定ですが、バグ改修やサポートは一定期間続行いたします（サポートを行う日程などについては、明確に決まり次第、追記いたします）。  
   
-そのため、特に現在運営中もしくは開発中のプロジェクトにおかれましては、（後にSS6Player for Unityがリリースされた後に）乗換え等については慎重にご判断いただきたく、お願い申し上げます。  
+そのため、特に現在運営中もしくは開発中のプロジェクトにおかれましては、（後にSS6PlayerForUnityがリリースされた後の）乗換え等については慎重にご判断いただきたく、お願い申し上げます。  
   
 ## Unity5.5.0について  
 Unity5.5.0を使用する場合SS5PlayerForUnity1.4.8以降を使用してください。  
