@@ -37,8 +37,12 @@ v1.2系（最新Ver.1.2.33）についてはv1.2ブランチまたはタグか�
 ## SS5Player for UnityのUnity対応バージョンの変更について  
 以前から、SS5Player for Unityが対応するUnityのバージョンについて、変更を行う可能性について示唆してまりましたが、SS5Player for Unityについては対応するUnityのバージョンを変更しない旨、お知らせいたします。  
 SS5Player for Unityについては、従来どおり、UNity3.57～Unity5.6に対応いたします。  
+  
 ただ、本プレーヤーの後継となる「SS6Player for Unity」については、Unity2017以降の対応になる予定です。  
-また、SS6Player for Unityについては、SpriteStudio6の新機能への対応含めてプレーヤー自体が新造されることもあり、本SS5Player for Unityとは様々な面で互換性がありません他、リポジトリも別にして公開される予定となっております（本リポジトリでSS6Player for Unityがリリースされることはない予定です）。  
+SS6Player for Unityについては、SpriteStudio6の新機能への対応含めてプレーヤー自体が新造されることもあり、本SS5Player for Unityとは様々な面で互換性がありません他、リポジトリも別にして公開される予定となっております（本リポジトリでSS6Player for Unityがリリースされることはない予定です）。  
+
+SS6Player for Unityのリリース後は、原則、本SS5Player for Unityの機能拡張などは行われない予定です（Ver.1.5系のバグサポートなどは一定期間続ける予定でおります）。  
+  
 そのため、特に現在運営中もしくは開発中のプロジェクトにおかれましては、（後にSS6Player for Unityがリリースされた後に）乗換え等については慎重にご判断いただきたく、お願い申し上げます。  
   
 ## Unity5.5.0について  
