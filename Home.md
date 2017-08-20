@@ -37,7 +37,7 @@ v1.2系（最新Ver.1.2.33）についてはv1.2ブランチまたはタグか�
 SS5PlayerForUnityについては、従来どおり変更なく、Unity3.57～Unity5.6に対応いたします。  
   
 ただ、本プレーヤーの後継的な位置づけとなる「SS6PlayerForUnity」は、Unity2017以降への対応になる予定です。  
-また、SS6PlayerForUnityは、（SS5PlayerForUnityでインポート可能だったデータについては極力対応する予定ですが）SpriteStudio6のプレーヤーとして新造されることもあり、本SS5PlayerForUnityとは様々な面で互換性がありません他、（本リポジトリでの公開ではなく）別リポジトリで公開される予定となっております。  
+また、SS6PlayerForUnityは、（SS5PlayerForUnityでインポート可能だったSpriteStudio5データについては極力対応する予定ですが）SpriteStudio6のプレーヤーとして新造されることもあり、本SS5PlayerForUnityとは様々な面で互換性がありません他、（本リポジトリでの公開ではなく）別リポジトリで公開される予定となっております。  
 
 SS6PlayerForUnityのリリース後は、原則、本SS5PlayerForUnityの機能拡張などは行われない予定ですが、バグ改修やサポートは一定期間続行いたします（サポートを行う日程などについては、明確に決まり次第、追記いたします）。  
   
