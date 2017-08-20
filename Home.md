@@ -9,6 +9,15 @@
 
 本ソフトウェアは OPTPiX SpriteStudio 5 で作成したアニメーションを Unity 上で
 再生するためのプレイヤープログラムのパッケージです。  
+
+__「Ver1.5.11」以前のバージョンから「Ver1.5.13」以降へのバージョンアップ時には、データの再インポートが必要になります__。  
+各種事情等でデータの再インポートを行えない場合、  
+Assets/SpriteStudio/ScriptLibrary/Library_SpriteStudio.cs  
+Assets/SpriteStudio/Script/Script_SpriteStudio_Root.cs  
+の冒頭にある  
+#define DRAWPARTS_ORDER_CALCULATEINADVANCE  
+を注釈化して、ソートの事前計算を行わないで下さい。  
+※このラベルを未定義にすると、ソートをパーツの優先度アトリビュートでリアルタイムに行います。  
   
 __SS5Player for Unityは、「Ver.1.5.0」以降のバージョンは「Ver.1.4.x（Ver.1.4系）」とはインポート後のデータの互換性がありませんので、特に既存プロジェクトへの適用時には注意してください。__   
 ※スクリプトなどからの操作仕様についてはVer.1.4系との互換性を保っていますが、アニメーションデータの格納方法やプライオリティのインポート時解決などの仕様が異なっているため、データの再インポートが必要になります。  
@@ -50,16 +59,6 @@ SS5PlayerForUnity1.4.8ではUnity5.5.0で使用した場合に
   
 マルチプラットフォームを前提に作成する場合、テクスチャは正方形で作成しておく方がよいかと思います。  
 
-## v1.5.11以前からv1.5.13以降へのバージョンアップ時の注意点
-v1.5.11以前のバージョンからv1.5.13以降へのバージョンアップ時には、__データの再インポートが必要になります__。  
-各種事情等でデータの再インポートを行えない場合、  
-Assets/SpriteStudio/ScriptLibrary/Library_SpriteStudio.cs  
-Assets/SpriteStudio/Script/Script_SpriteStudio_Root.cs  
-の冒頭にある  
-#define DRAWPARTS_ORDER_CALCULATEINADVANCE  
-を注釈化して、ソートの事前計算を行わないで下さい。  
-※このラベルを未定義にすると、ソートをパーツの優先度アトリビュートでリアルタイムに行います。  
-  
 ## バージョン1.5.x概要
 SS5Player for Unityの本バージョンは、先までのVer.1.4系と比較して下記の点の仕様が変更されております。  
 - 「Calculate In Advance」オプション設定時のデータの格納方法（圧縮方法）が変わり、Ver.1.4.xよりも圧縮効率が向上しています（従来の変化点抽出に加え、GoF-Flyweightパターンでの容量軽量化）。  
