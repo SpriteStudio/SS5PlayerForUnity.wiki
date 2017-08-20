@@ -5,17 +5,6 @@
   Copyright(C) Web Technology Corp. All rights reserved.
 
 ==============================================================================
-## 重要特記
-
-v1.5.11以前のバージョンからv1.5.13以降へのバージョンアップ時には、__データの再インポートが必要になります__。  
-各種事情等でデータの再インポートを行えない場合、  
-Assets/SpriteStudio/ScriptLibrary/Library_SpriteStudio.cs  
-Assets/SpriteStudio/Script/Script_SpriteStudio_Root.cs  
-の冒頭にある  
-#define DRAWPARTS_ORDER_CALCULATEINADVANCE  
-を注釈化して、ソートの事前計算を行わないで下さい。  
-※このラベルを未定義にすると、ソートをパーツの優先度アトリビュートでリアルタイムに行います。  
-
 ## はじめに
 
 本ソフトウェアは OPTPiX SpriteStudio 5 で作成したアニメーションを Unity 上で
@@ -60,6 +49,16 @@ SS5PlayerForUnity1.4.8ではUnity5.5.0で使用した場合に
     圧縮が行われないためテクスチャサイズが大きくなります。  
   
 マルチプラットフォームを前提に作成する場合、テクスチャは正方形で作成しておく方がよいかと思います。  
+
+## v1.5.11以前からv1.5.13以降へのバージョンアップ時の注意点
+v1.5.11以前のバージョンからv1.5.13以降へのバージョンアップ時には、__データの再インポートが必要になります__。  
+各種事情等でデータの再インポートを行えない場合、  
+Assets/SpriteStudio/ScriptLibrary/Library_SpriteStudio.cs  
+Assets/SpriteStudio/Script/Script_SpriteStudio_Root.cs  
+の冒頭にある  
+#define DRAWPARTS_ORDER_CALCULATEINADVANCE  
+を注釈化して、ソートの事前計算を行わないで下さい。  
+※このラベルを未定義にすると、ソートをパーツの優先度アトリビュートでリアルタイムに行います。  
   
 ## バージョン1.5.x概要
 SS5Player for Unityの本バージョンは、先までのVer.1.4系と比較して下記の点の仕様が変更されております。  
