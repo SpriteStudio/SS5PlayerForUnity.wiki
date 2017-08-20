@@ -34,7 +34,7 @@ v1.2系（最新Ver.1.2.33）についてはv1.2ブランチまたはタグか�
 [1.2系ドキュメントはこちら](https://github.com/SpriteStudioArchive?tab=repositories)  
 [過去のバージョンはこちらから取得できます](https://github.com/SpriteStudio/SS5PlayerForUnity/releases)  
 
-## SS5Player for UnityのUnity対応バージョンの変更について  
+## Unityの対応バージョンの変更について  
 以前から、SS5Player for Unityが対応するUnityのバージョンについて、変更を行う可能性について示唆してまりましたが、SS5Player for Unityについては対応するUnityのバージョンを変更しない旨、お知らせいたします。  
 SS5Player for Unityについては、従来どおり、UNity3.57～Unity5.6に対応いたします。  
   
