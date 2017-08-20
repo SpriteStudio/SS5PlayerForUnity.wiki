@@ -41,7 +41,7 @@ SS5Player for Unityについては、従来どおり変更なく、Unity3.57～U
 ただ、本プレーヤーの後継的な位置づけとなる「SS6Player for Unity」については、Unity2017以降のUnityへの対応になる予定です。  
 SS6Player for Unityについては、（SpriteStudio5.xのデータにも極力対応する予定ですが）SpriteStudio6のプレーヤーとして新造されることもあり、本SS5Player for Unityとは様々な面で互換性がありません他、（本リポジトリでの公開ではなく）別リポジトリで公開される予定となっております。  
 
-SS6Player for Unityのリリース後は、原則、本SS5Player for Unityの機能拡張などは行われない予定ですが、バグ改修やサポートなどは一定期間続ける予定でおります。  
+SS6Player for Unityのリリース後は、原則、本SS5Player for Unityの機能拡張などは行われない予定ですが、バグ改修やサポートは一定期間続行いたします（サポートを行う日程などについては、明確に決まり次第、追記いたします）。  
   
 そのため、特に現在運営中もしくは開発中のプロジェクトにおかれましては、（後にSS6Player for Unityがリリースされた後に）乗換え等については慎重にご判断いただきたく、お願い申し上げます。  
   
