@@ -114,7 +114,7 @@ bata1ではエフェクト再現が完全でない部分があります。現在
 投稿方法についてはページの下部にあります質問、不具合、要望を投稿する方法を参照してください。  
 
 ## <a name="Process-To-Import">データのインポート手順
-[【Ver.5.8】Unityにアニメーションを表示する | OPTPiX Help Center](http://www.webtech.co.jp/help/ja/spritestudio/guide/output/unity/)
+[【Ver.5.8】Unityにアニメーションを表示する | OPTPiX Help Center](http://www.webtech.co.jp/help/ja/spritestudio/guide/output/unity/)  
 [各機能の詳細はこちらを参照してください。](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88%E6%89%8B%E9%A0%86)
 
 ## <a name="Process-To-Play">アニメーションの再生
