@@ -11,7 +11,8 @@
 再生するためのプレイヤープログラムのパッケージです。  
 ### SS5Plyer For Unityは開発を終了しました。  
 [現在開発中のSS6Player For Unityはこちらです。](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki)  
-
+　  
+　  
 __「Ver1.5.11」以前のバージョンから「Ver1.5.13」以降へのバージョンアップ時には、データの再インポートが必要になります__。  
 各種事情等でデータの再インポートを行えない場合、  
 Assets/SpriteStudio/ScriptLibrary/Library_SpriteStudio.cs  
