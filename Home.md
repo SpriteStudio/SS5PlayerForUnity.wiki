@@ -48,6 +48,7 @@ Ver.1.6.0からUnity5.2.0以降対応となったことや、後継的位置づ�
 - SSPlayer for Unity 1.5.17（SpriteStudio5.8・Unity3.57～Unity5.6対応）
 - SSPlayer for Unity 1.6.0（SpriteStudio5.8・Unity5.2～Unity5.6対応）
 - SS6Player for Unity（SpriteStudio6・Unity2017.1～対応）
+
 のいずれを使用するかをご判断くださいますようお願い致します。  
 ※Ver.1.5.17とVer.1.6.0の違いは、（描画マネージャの）メッシュバッチングの処理に違いがあるため、速度や使用メモリなどが若干変更になっている以外は、同じ仕様になります。  
   
