@@ -11,6 +11,7 @@
 再生するためのプレイヤープログラムのパッケージです。  
 ### SS5Plyer For Unityは開発を終了しました。  
 [現在開発中のSS6Player For Unityはこちらです。](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki)  
+SS5Player For Unityの今後のサポート等については、[こちらを参照してください](#After-Support)。
 　  
 　  
 __「Ver1.6.0」から「Unity5.2.0」以降対応になります。__  
@@ -38,7 +39,7 @@ v1.2系（最新Ver.1.2.33）についてはv1.2ブランチまたはタグか�
 [1.2系ドキュメントはこちら](https://github.com/SpriteStudioArchive?tab=repositories)  
 [過去のバージョンはこちらから取得できます](https://github.com/SpriteStudio/SS5PlayerForUnity/releases)  
 
-## サポート予定について
+## <a name="After-Support">サポート予定について
 冒頭の通り、SS5Player for Unityは開発が終了いたしました。  
 そのため、2017年12月10日以降、新規機能などは実装されません。  
 Ver.1.6.0からUnity5.2.0以降対応となったことや、後継的位置づけの[SS6Player for Unity](https://github.com/SpriteStudio/SS6PlayerForUnity/)がSpriteStudio5のデータを（互換性の問題から）インポートすることができないため、一定期間（バグ改修などの）メンテナンスは続行いたします。  
