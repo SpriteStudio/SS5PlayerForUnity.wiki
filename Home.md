@@ -45,8 +45,8 @@ Ver.1.6.0からUnity5.2.0以降対応となったことや、後継的位置づ�
 対象バージョンとしては、Ver.1.6.0及び（Unity5.1.x以前対応最終版の）Ver.1.5.17になります。  
   
 そのため、特に開発中のプロジェクトにおかれましては、Unityのバージョン・SpriteStudioのバージョンなどをご考慮いただいた上で、
-- SSPlayer for Unity 1.5.17（SpriteStudio5.8・Unity3.57～Unity5.6対応）
-- SSPlayer for Unity 1.6.0（SpriteStudio5.8・Unity5.2～Unity5.6対応）
+- SS5Player for Unity 1.5.17（SpriteStudio5.8・Unity3.57～Unity5.6対応）
+- SS5Player for Unity 1.6.0（SpriteStudio5.8・Unity5.2～Unity5.6対応）
 - SS6Player for Unity（SpriteStudio6・Unity2017.1～対応）
 
 のいずれを使用するかをご判断くださいますようお願い致します。  
