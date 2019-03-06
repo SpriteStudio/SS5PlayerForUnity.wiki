@@ -17,8 +17,9 @@
 __「Ver1.6.0」は「Unity5.2.0」～「Unity 2017.2」対応です。__  
 Unity5.1.x以前のバージョンをお使いの場合、SS5Player for Unityは1.5.17以前のバージョンをご使用ください。  
 ※Ver.1.6.0とVer.1.5.17の違いは、描画マネージャでメッシュをバッチングする際の処理がUnity5.2以降に最適化されているため、使用メモリや実行速度に違いがある以外、仕様は同じです。  
-Unity 2017.2 以降でご使用される場合は、バージョンに合わせた調整を行っていただく必要があります。
-SpriteStudio Ver.6 / [SS6Player for Unity](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki) のご使用もご検討ください。 
+Unity 2017.2 以降でご使用される場合は、バージョンに合わせた調整を行っていただく必要があります。  
+次期バージョンの SpriteStudio Ver.6 / [SS6Player for Unity](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki) のご使用もご検討ください。
+
 　  
 __「Ver1.5.11」以前のバージョンから「Ver1.5.13」以降へのバージョンアップ時には、データの再インポートが必要になります__。  
 各種事情等でデータの再インポートを行えない場合、  
